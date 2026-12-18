@@ -123,9 +123,15 @@ Expected (doctrine) vs actual (this repo). Status: open unless marked.
      **half-formatted** — and the store is the product. A single `save()` is not
      the problem: a pure validator check plus one write, with no store read
      feeding the decision.
-   - Status: open. (The original ticket read this as "repository methods want an
-     optional `uow`" — wrong; the contract is correct as it stands. Sharpened
-     2026-11-27 by reading the command.)
+   - Status: **part 1 closed 2026-12-18, part 2 open.** The compare landed:
+     `format` (dry run) now puts the intended bytes in hand and compares them
+     with the stored bytes — `canonical` / `would-write`, non-zero exit on drift
+     — through `canonicalText` / `storedText` on the datasource, with a shared
+     contract suite for both adapters and a `store-format` task under
+     `melos run gate`. The seam this item is named for is still absent: a bulk
+     `--apply` remains a loop of single writes. (The original ticket read this as
+     "repository methods want an optional `uow`" — wrong; the contract is correct
+     as it stands. Sharpened 2026-11-27 by reading the command.)
 7. **The SDK floor cannot be met by the sanctioned boundary tool** — every
    `pubspec.yaml`
    - Expected (§2.1, §RULES): `sdk: '>=3.10.0 <4.0.0'` in every pubspec.
