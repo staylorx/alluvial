@@ -67,12 +67,36 @@ final class YamlFolderDatasource implements StoryDatasource {
   }
 
   @override
-  TaskEither<DatasourceFailure, String> storedText(String slug) {
+  TaskEither<DatasourceFailure, String> storedText(String slug) =>
+      rawText(slug).map((text) => text ?? '');
+
+  @override
+  TaskEither<DatasourceFailure, String?> rawText(String slug) {
     final yamlFile = File(p.join(directory, '$slug.yaml'));
-    if (yamlFile.existsSync()) return _readText(yamlFile);
+    if (yamlFile.existsSync()) {
+      return _readText(yamlFile).map<String?>((text) => text);
+    }
     final jsonFile = File(p.join(directory, '$slug.json'));
-    if (jsonFile.existsSync()) return _readText(jsonFile);
-    return _right('');
+    if (jsonFile.existsSync()) {
+      return _readText(jsonFile).map<String?>((text) => text);
+    }
+    return _right<DatasourceFailure, String?>(null);
+  }
+
+  @override
+  TaskEither<DatasourceFailure, Unit> writeRaw(String slug, String? text) {
+    final target = p.join(directory, '$slug.yaml');
+    if (text == null) {
+      return TaskEither<DatasourceFailure, Unit>.tryCatch(() async {
+        final file = File(target);
+        if (file.existsSync()) await file.delete();
+        return unit;
+      }, (error, stack) => DocumentUnwritable(target, '$error'));
+    }
+    final temp = File('$target.writing');
+    return _ensureDirectory(directory)
+        .flatMap((_) => _writeFile(temp, text))
+        .flatMap((_) => _replace(temp, target));
   }
 
   TaskEither<DatasourceFailure, Unit> _ensureDirectory(String path) =>

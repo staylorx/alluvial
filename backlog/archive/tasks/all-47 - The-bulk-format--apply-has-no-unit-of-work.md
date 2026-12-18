@@ -1,10 +1,10 @@
 ---
 id: ALL-47
 title: The bulk `format --apply` has no unit of work
-status: In Progress
+status: Done
 assignee: []
 created_date: '2026-11-08T18:51:00Z'
-updated_date: '2026-12-18T20:22:38Z'
+updated_date: '2026-12-18T20:42:13Z'
 labels:
   - deviation
 dependencies: []
@@ -83,7 +83,7 @@ this should not be taken as one lump:
 - [x] #2 A drifted story makes the dry run report would-write and exit non-zero
 - [x] #3 Both store adapters answer the two byte-level questions under one shared contract suite
 - [x] #4 melos run gate includes a store-format check that fails on a drifted store
-- [ ] #5 A bulk format --apply is one unit of work: a failure partway leaves the store exactly as it was
+- [x] #5 A bulk format --apply is one unit of work: a failure partway leaves the store exactly as it was
 <!-- AC:END -->
 
 ## Implementation Notes
@@ -97,3 +97,17 @@ What remains (part 2, this card's headline): a bulk `format --apply` is still a 
 
 Note for whoever picks up part 2: the two parts were said to share the compare code. They now share MORE than that — the write path already goes through `canonicalText`, so a buffering unit of work has the intended bytes for every story before it writes the first one. The remaining work is the commit/rollback: the folder store writes each file by temp-and-rename, so all-or-nothing means capturing each file's prior text and restoring it if a later write fails (a `rawText` / `writeRaw` pair on StoryDatasource, plus the buffering UnitOfWork wired at the composition root).
 <!-- SECTION:NOTES:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Both halves are done, and the seam is now named for what it was missing.
+
+PART 1 — the compare. `alluvial format` (dry run) puts the intended bytes in hand and compares them with the stored bytes: `canonical` / `would-write`, non-zero exit on drift. The two byte-level questions live on StoryDatasource (`canonicalText`, `storedText`) with the repository contract left plain, a new shared contract suite holds both adapters to it, and a `store-format` melos task joins analyze + test under `melos run gate` — verified to FAIL on an injected drift, not pass vacuously. It found real drift on its first run: the-tao-of-steve.yaml carried a hand-added `score: null` the canonical writer would not produce. Dropped; a null score is already absent to the model and score_note carries the meaning.
+
+PART 2 — the unit of work. A bulk `--apply` is no longer a loop of single saves. Writes are buffered with their intended bytes in hand and committed together through a `UnitOfWork`: a required constructor dependency on the OPERATION (§5.5), with the repository contract plain. The composition root is where the choice is stated — the folder store cannot roll back, so it is wired with `bufferingUnitOfWork`, which captures each key's previous text before touching it and puts it back if a write fails partway (§5.6). `noOpUnitOfWork` is the honest alternative for a store that cannot do better.
+
+The tests assert the contrast rather than claim it: a batch whose SECOND write fails leaves all three files byte-for-byte as they were, a key that did not exist is absent again after a rollback, and the no-op unit does leave the half-write — which is exactly the state the buffered unit exists to prevent.
+
+Gate: analyze clean, store 36/36 canonical, every suite passing.
+<!-- SECTION:FINAL_SUMMARY:END -->

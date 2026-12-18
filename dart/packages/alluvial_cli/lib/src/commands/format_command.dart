@@ -26,8 +26,8 @@ import '../views.dart';
 /// refused, unreadable, or — on a dry run — not canonical. So the dry run IS
 /// the gate: `alluvial format --store stories`.
 final class FormatCommand extends StoreCommand {
-  /// Creates the verb over a store factory.
-  FormatCommand(super.repository) {
+  /// Creates the verb over a store factory and the transaction seam.
+  FormatCommand(super.repository, this.unitOfWork) {
     argParser.addFlag(
       'apply',
       help: 'Write the canonical form. Without it, compare and report only.',
@@ -37,6 +37,12 @@ final class FormatCommand extends StoreCommand {
 
   @override
   String get name => 'format';
+
+  /// The unit of work a write pass runs in, built over the store it writes to.
+  ///
+  /// Which store can roll back, and which emulates, is decided at the
+  /// composition root and arrives here already chosen.
+  final UnitOfWork Function(StoryDatasource datasource) unitOfWork;
 
   @override
   String get description =>
@@ -50,6 +56,7 @@ final class FormatCommand extends StoreCommand {
       open(),
       const StoryDocumentCodec(),
       datasource,
+      unitOfWork(datasource),
     ).call(keys: keys, apply: apply);
 
     final failure = result.getLeft().toNullable();

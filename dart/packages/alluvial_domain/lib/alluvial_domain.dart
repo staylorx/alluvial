@@ -10,6 +10,7 @@ export 'src/codec/story_document_codec.dart';
 export 'src/contracts/story_codec.dart';
 export 'src/contracts/story_datasource.dart';
 export 'src/contracts/story_repository.dart';
+export 'src/contracts/unit_of_work.dart';
 export 'src/entities/appearance.dart';
 export 'src/entities/beat.dart';
 export 'src/entities/beat_kind.dart';

@@ -25,10 +25,20 @@ const alluvialVersion = '0.1.0';
 /// throwaway store.
 final class AlluvialCli {
   /// Creates the CLI over [repository], defaulting to a folder of YAML files.
-  AlluvialCli({DocumentStoryRepository Function(String directory)? repository})
-    : _repository = repository ?? _folder;
+  AlluvialCli({
+    DocumentStoryRepository Function(String directory)? repository,
+    UnitOfWork Function(StoryDatasource datasource)? unitOfWork,
+  }) : _repository = repository ?? _folder,
+       _unitOfWork = unitOfWork ?? bufferingUnitOfWork;
 
   final DocumentStoryRepository Function(String directory) _repository;
+
+  /// The transaction seam every bulk write runs in.
+  ///
+  /// This is the composition root, so this is the one place that states whether
+  /// the store can roll back: the folder store cannot, so it gets
+  /// [bufferingUnitOfWork], which emulates by committing whole.
+  final UnitOfWork Function(StoryDatasource datasource) _unitOfWork;
 
   /// Runs [args] and returns the process exit code.
   ///
@@ -60,7 +70,7 @@ final class AlluvialCli {
         ..addCommand(ValidateCommand(_repository))
         ..addCommand(TimelineCommand(_repository))
         ..addCommand(RoundtripCommand(_repository))
-        ..addCommand(FormatCommand(_repository))
+        ..addCommand(FormatCommand(_repository, _unitOfWork))
         ..addCommand(ChartCommand(_repository))
         ..addCommand(VersionCommand(alluvialVersion));
 

@@ -73,5 +73,59 @@ void storyDatasourceContract({
             .be(intended.getRight().toNullable()!);
       },
     );
+
+    test(
+      'Given nothing stored, when the raw text is asked for, then it is null rather than empty',
+      () async {
+        // "was empty" and "was not there" restore to different stores, so the
+        // undo cannot work from a spelling that collapses them.
+        final raw = await open().rawText('nobody').run();
+
+        raw.isRight().should.be(true);
+        (raw.getRight().toNullable() == null).should.be(true);
+      },
+    );
+
+    test(
+      'Given a stored key, when its old text is put back, then the store holds exactly that text',
+      () async {
+        final datasource = open();
+        final first = <String, Object?>{'slug': 'a-sample', 'title': 'First'};
+        await datasource.write('a-sample', first).run();
+        final original = (await datasource
+                .rawText('a-sample')
+                .run())
+            .getRight()
+            .toNullable()!;
+
+        await datasource.write('a-sample', {
+          'slug': 'a-sample',
+          'title': 'Second',
+        }).run();
+        await datasource.writeRaw('a-sample', original).run();
+
+        (await datasource.rawText('a-sample').run())
+            .getRight()
+            .toNullable()!
+            .should
+            .be(original);
+      },
+    );
+
+    test(
+      'Given a stored key, when null is put back, then the key is gone',
+      () async {
+        final datasource = open();
+        await datasource
+            .write('a-sample', <String, Object?>{'slug': 'a-sample'})
+            .run();
+
+        await datasource.writeRaw('a-sample', null).run();
+
+        final gone = await datasource.rawText('a-sample').run();
+
+        (gone.getRight().toNullable() == null).should.be(true);
+      },
+    );
   });
 }

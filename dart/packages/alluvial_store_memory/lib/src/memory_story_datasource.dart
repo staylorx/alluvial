@@ -56,12 +56,33 @@ final class MemoryStoryDatasource implements StoryDatasource {
   );
 
   @override
-  TaskEither<DatasourceFailure, String> storedText(String slug) {
+  TaskEither<DatasourceFailure, String> storedText(String slug) =>
+      rawText(slug).map((text) => text ?? '');
+
+  @override
+  TaskEither<DatasourceFailure, String?> rawText(String slug) {
     final document = documents[slug];
-    return TaskEither<DatasourceFailure, String>(
-      () async => Either.right(document == null ? '' : jsonEncode(document)),
+    return TaskEither<DatasourceFailure, String?>(
+      () async => Either.right(document == null ? null : jsonEncode(document)),
     );
   }
+
+  /// This store's bytes are JSON text, so putting text back is decoding it —
+  /// the undo of a buffered commit reads and writes the same encoding a
+  /// [write] would have produced.
+  @override
+  TaskEither<DatasourceFailure, Unit> writeRaw(String slug, String? text) =>
+      TaskEither<DatasourceFailure, Unit>(() async {
+        if (text == null) {
+          documents.remove(slug);
+          return Either.right(unit);
+        }
+        final decoded = jsonDecode(text) as Map<Object?, Object?>;
+        documents[slug] = _copy({
+          for (final entry in decoded.entries) '${entry.key}': entry.value,
+        });
+        return Either.right(unit);
+      });
 }
 
 /// Copies a document deeply enough that a caller cannot reach into the store.

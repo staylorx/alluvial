@@ -53,7 +53,19 @@ changes — belong here.
   unchanged. Both adapters are held to it by a new shared datasource contract
   suite. A `store-format` melos task joins `analyze` and `test` under
   `melos run gate`, verified to fail on an injected drift rather than pass
-  vacuously. Part 2 — making a bulk write all-or-nothing — is still open.
+  vacuously.
+- A bulk `format --apply` is now ONE UNIT OF WORK (ALL-47, part 2). The writes
+  were a loop of single saves, so a failure partway — disk full, permissions —
+  left the store **half-formatted**, and the store is the product. They are now
+  buffered with their intended bytes in hand and committed together through a
+  `UnitOfWork`, a required constructor dependency on the operation (§5.5) with
+  the repository contract left plain. The folder store cannot roll back, so it
+  is wired with `bufferingUnitOfWork`, which captures each key's previous text
+  and puts it back if a write fails (§5.6); the composition root is where that
+  choice is stated, and `noOpUnitOfWork` is the honest alternative for a store
+  that cannot do better. The tests assert both: that a batch failing on its
+  second write leaves the store **exactly as it was**, and that the no-op unit
+  leaves the half-write precisely so the contrast is not a claim but a fact.
 - `stories/the-tao-of-steve.yaml` dropped an explicit `score: null`. The new
   compare found it: it is the one file in 36 the canonical writer would have
   written differently. A null score is already absent to the model and

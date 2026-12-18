@@ -37,4 +37,19 @@ abstract interface class StoryDatasource {
   /// The text [slug] holds right now, or the empty string when it holds
   /// nothing. The other half of the compare [canonicalText] starts.
   TaskEither<DatasourceFailure, String> storedText(String slug);
+
+  /// The exact text at [slug], or null when nothing is stored there.
+  ///
+  /// [storedText] is this answer with absence collapsed to the empty string. A
+  /// batch that has to PUT A FILE BACK cannot work from that: "was empty" and
+  /// "was not there" restore to different stores. So the undo asks this.
+  TaskEither<DatasourceFailure, String?> rawText(String slug);
+
+  /// Puts [text] at [slug] exactly, or removes [slug] when [text] is null.
+  ///
+  /// The undo of a buffered commit (§5.6) and nothing else. It writes bytes a
+  /// caller already holds, so it deliberately does not re-derive them from a
+  /// document — that would make the undo depend on the very encoding the commit
+  /// was changing.
+  TaskEither<DatasourceFailure, Unit> writeRaw(String slug, String? text);
 }
