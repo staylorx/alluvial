@@ -32,10 +32,12 @@ Two halves of one thing:
 - `cd dart && melos run gate` — the workspace gate: analyze clean, then every
   package's suite. The workspace root is not a package, so `dart test` there
   exits 65; `melos run <task>` is the one entry point (§2.1, §11).
-- `python3 dart/tool/render_reference.py <dir>` + `number_corpus.py <dir>` —
+- `python dart/tool/render_reference.py <dir>` + `number_corpus.py <dir>` —
   generate the reference corpus the renderer gate compares against. The Dart
-  side SKIPS when it is absent; it never invents a reference.
-- `python3 scripts/stories_yaml.py validate` — the Python-side store gate.
+  side SKIPS when it is absent; it never invents a reference. (Spelled `python`,
+  not `python3`: the Windows dev host's `python3` is a pyenv-win shim with no
+  version selected, so it fails as written; use `python3` on POSIX.)
+- `python scripts/stories_yaml.py validate` — the Python-side store gate.
 - Never `git add -A` here: a parallel session can leave unrelated edits in the
   tree. Stage by path.
 
