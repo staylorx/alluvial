@@ -2,7 +2,9 @@ import 'package:equatable/equatable.dart';
 
 import 'appearance.dart';
 import 'beat.dart';
+import 'beat_kind.dart';
 import 'character.dart';
+import 'entity_kind.dart';
 import 'presence_state.dart';
 import 'story_shape.dart';
 import 'expression.dart';
@@ -33,6 +35,77 @@ final class Story extends Equatable {
     this.appearances = const [],
     this.extra = const {},
   });
+
+  /// A starter story, as `alluvial new` writes it.
+  ///
+  /// The smallest thing that PASSES the validator, because a scaffold the store
+  /// would refuse is no scaffold at all: two lanes and six beats are a braid's
+  /// floor, every beat carries the required `loc` and exactly two caption lines,
+  /// and the last beat puts the two leads in separate clusters so the file does
+  /// not trip the rule that a romance whose leads share a lane in every beat has
+  /// lost its split. Every value is a placeholder meant to be replaced.
+  static Story scaffold({required String slug, required String title}) {
+    const lea = Character(
+      id: 'lea',
+      name: 'Lea',
+      kind: EntityKind.person,
+      weight: 30,
+      colour: '#1b57c4',
+    );
+    const sam = Character(
+      id: 'sam',
+      name: 'Sam',
+      kind: EntityKind.person,
+      weight: 26,
+      colour: '#c4601b',
+    );
+    const locations = [
+      '≈ 0–15 min',
+      '≈ 15–30 min',
+      '≈ 30–45 min',
+      '≈ 45–60 min',
+      '≈ 60–75 min',
+      '≈ 75–90 min',
+    ];
+
+    final beats = <Beat>[];
+    final appearances = <Appearance>[];
+    for (var i = 0; i < locations.length; i++) {
+      final number = i + 1;
+      final id = 'beat-$number';
+      final apart = number == locations.length;
+      beats.add(
+        Beat(
+          id: id,
+          name: 'BEAT $number',
+          kind: BeatKind.beat,
+          order: number,
+          at: locations[i],
+          caption: ['Beat $number — what happens', 'and what it costs'],
+        ),
+      );
+      appearances
+        ..add(Appearance(characterId: 'lea', beatId: id, order: 1, party: 1))
+        ..add(
+          Appearance(
+            characterId: 'sam',
+            beatId: id,
+            order: 2,
+            party: apart ? 2 : 1,
+          ),
+        );
+    }
+
+    return Story(
+      slug: slug,
+      title: title,
+      shape: StoryShape.braid,
+      laneOrder: const ['lea', 'sam'],
+      characters: const [lea, sam],
+      beats: beats,
+      appearances: appearances,
+    );
+  }
 
   /// Stable key; also the store filename.
   final String slug;

@@ -49,6 +49,8 @@ cd packages/alluvial_cli
 
 dart run bin/alluvial.dart list     --store ../../../stories      # every story
 dart run bin/alluvial.dart validate --store ../../../stories      # what is wrong
+dart run bin/alluvial.dart new my-story --store /tmp/store        # scaffold from the store's own shape
+dart run bin/alluvial.dart format   --store ../../../stories      # is the store canonical?
 dart run bin/alluvial.dart chart when-harry-met-sally \
       --store ../../../stories --out /tmp/when-harry-met-sally.svg
 dart run bin/alluvial.dart chart --out-dir /tmp/charts --store ../../../stories
@@ -56,7 +58,8 @@ dart run bin/alluvial.dart chart --out-dir /tmp/charts --store ../../../stories
 
 JSON is the default on stdout (`--output text` for prose) because the primary
 caller is an agent. Exit codes: `0` fine, `1` the operation failed, `64` the
-arguments were unusable. Nothing is written without `--out`/`--out-dir`.
+arguments were unusable. Nothing is written without `--out`/`--out-dir`, `new`,
+or `format --apply` — and `format` without `--apply` is a question, not a write.
 
 ```bash
 # --- the Python side (the baseline the port is measured against)

@@ -14,6 +14,14 @@ changes — belong here.
 
 ### Added
 
+- `alluvial new <slug> --store <dir>` (ALL-66): scaffolds a story file from the
+  store's OWN shape rather than from a pasted template. The body comes from the
+  codec and the writer and the header from the store's own authoring block, so a
+  scaffold cannot become a second shape in a store whose whole gate is that
+  there is only one. The starter story is the smallest the validator accepts —
+  two lanes, six beats, one separation — so `new` never writes a file the store
+  would refuse, and the store-format gate stays green behind it. It refuses a
+  key that already exists: `new` starts a story, it never replaces one.
 - `CHANGELOG.md` (this file). The repository had `BACKLOG.md` but no change log.
 - The Windows-lane build and standards audit: `BACKLOG.md` gains an
   "Audit — Windows lane build & bible comparison (2026-09-24)" section holding
@@ -97,6 +105,13 @@ changes — belong here.
 
 ### Fixed
 
+- All 36 story headers spelled the store's own validate command `python3`, which
+  does not run on the Windows dev host. ALL-35 fixed the README and AGENTS.md but
+  read them as the only places the interpreter was spelled — the header of every
+  story file carried the same command, and it is the same documented-command
+  defect. Corrected to `python` in all 36 (and in the template `new` copies, so a
+  scaffold matches its neighbours). The header is opaque to the writer, so the
+  store's bytes are otherwise unmoved and the store-format gate stayed green.
 - The `alluvial_render` byte-identity gate now runs and passes. Three harness
   defects had made it unreliable: the parity test rebuilt file keys with a
   POSIX-only `split('/')` (so on Windows it compared nothing and failed only on

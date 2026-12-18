@@ -7,6 +7,7 @@ import 'package:args/command_runner.dart';
 import 'commands/chart_command.dart';
 import 'commands/format_command.dart';
 import 'commands/list_command.dart';
+import 'commands/new_command.dart';
 import 'commands/roundtrip_command.dart';
 import 'commands/show_command.dart';
 import 'commands/timeline_command.dart';
@@ -71,6 +72,7 @@ final class AlluvialCli {
         ..addCommand(TimelineCommand(_repository))
         ..addCommand(RoundtripCommand(_repository))
         ..addCommand(FormatCommand(_repository, _unitOfWork))
+        ..addCommand(NewCommand(_repository))
         ..addCommand(ChartCommand(_repository))
         ..addCommand(VersionCommand(alluvialVersion));
 

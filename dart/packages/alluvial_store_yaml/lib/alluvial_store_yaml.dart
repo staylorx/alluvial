@@ -6,5 +6,6 @@
 library;
 
 export 'src/folder_story_repository.dart';
+export 'src/scaffold.dart';
 export 'src/yaml_folder_datasource.dart';
 export 'src/yaml_writer.dart';

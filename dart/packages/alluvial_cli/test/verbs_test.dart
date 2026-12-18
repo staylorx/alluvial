@@ -290,6 +290,82 @@ void main() {
   );
 
   test(
+    'Given a fresh slug, when the new verb is driven, then the scaffold validates and is already canonical',
+    () async {
+      final created = await drive([
+        'new',
+        'a-new-film',
+        '--store',
+        store.path,
+        '--output',
+        'json',
+      ]);
+
+      created.exitCode.should.be(0);
+      final answer = jsonOf(created);
+      answer['key'].should.be('a-new-film');
+      answer['title'].should.be('A New Film');
+      answer['chars'].should.be(2);
+      answer['beats'].should.be(6);
+
+      // The whole point: a scaffold is not a second shape. It carries the
+      // store's own header and the writer's own body.
+      final file = File('${store.path}/a-new-film.yaml');
+      file.existsSync().should.be(true);
+      file.readAsStringSync().should.contain('# Editing notes:');
+      file.readAsStringSync().should.contain('clusters:');
+
+      final validated = await drive([
+        'validate',
+        '--store',
+        store.path,
+        '--output',
+        'json',
+      ]);
+      validated.exitCode.should.be(0);
+
+      final formatted = await drive([
+        'format',
+        '--store',
+        store.path,
+        '--output',
+        'json',
+      ]);
+      formatted.exitCode.should.be(0);
+      jsonOf(formatted)['refused'].should.be(0);
+    },
+  );
+
+  test(
+    'Given a key the store already holds, when the new verb is driven, then it refuses and writes nothing',
+    () async {
+      final before = File('${store.path}/a-sample.yaml').readAsStringSync();
+
+      final result = await drive([
+        'new',
+        'a-sample',
+        '--store',
+        store.path,
+        '--output',
+        'json',
+      ]);
+
+      result.exitCode.should.be(1);
+      jsonOf(result)['error'].should.be('story-exists');
+      File('${store.path}/a-sample.yaml').readAsStringSync().should.be(before);
+    },
+  );
+
+  test(
+    'Given no slug at all, when the new verb is driven, then it is a usage error',
+    () async {
+      final result = await drive(['new', '--store', store.path]);
+
+      result.exitCode.should.be(64);
+    },
+  );
+
+  test(
     'Given a story, when charted, then the SVG lands where the caller asked',
     () async {
       final out = File('${store.path}/chart.svg');

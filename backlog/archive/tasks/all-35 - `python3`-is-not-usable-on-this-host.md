@@ -4,7 +4,7 @@ title: '`python3` is not usable on this host'
 status: Done
 assignee: []
 created_date: '2026-11-08T18:51:00Z'
-updated_date: '2026-12-18T20:12:51Z'
+updated_date: '2026-12-18T20:48:42Z'
 labels:
   - defect
 dependencies: []
@@ -38,4 +38,6 @@ README quick-start fixed to `python` (commit 8387af8). The AGENTS.md line still 
 
 <!-- SECTION:FINAL_SUMMARY:BEGIN -->
 Fixed in the docs, not in code: the host is fine, the spelling was wrong. README quick-start and AGENTS.md item 4's command list now run the Python side as `python`, each with the reason inline — on the Windows dev host `python3` is a pyenv-win shim with no version selected, so it fails as written; `python` (3.11.16, PyYAML 6.0.3) runs it, and POSIX readers are pointed at `python3`. Human-facing docs only; CHANGELOG keeps its historical spelling. Commits 8387af8 (README) and this one (AGENTS.md). This is also the last place the repo spelled the interpreter wrong — a point ALL-81 makes moot by removing Python entirely.
+
+CORRECTION 2026-12-18: the receipt above said this was "the last place the repo spelled the interpreter wrong". It was not. All 36 files in stories/ carried the same command in their authoring header — '# Schema: … (enforced — run: python3 scripts/stories_yaml.py validate)' — which is exactly the 'documented commands (python3 scripts/…)' this card names. Corrected to `python` in all 36. The header is opaque to the writer, so the store is still 36/36 canonical and the store-format gate is unmoved; the check that caught this was asking the header question while building the ALL-66 scaffold, which copies a neighbour's header.
 <!-- SECTION:FINAL_SUMMARY:END -->
