@@ -1,10 +1,12 @@
 ---
 id: ALL-35
 title: '`python3` is not usable on this host'
-status: To Do
+status: In Progress
 assignee: []
 created_date: '2026-11-08T18:51:00Z'
-labels: ["defect"]
+updated_date: '2026-12-18T17:38:46Z'
+labels:
+  - defect
 dependencies: []
 ordinal: 35000
 ---
@@ -18,3 +20,9 @@ ordinal: 35000
       `python3 scripts/...`) fail as written. `python` (3.11.16, PyYAML 6.0.3)
       runs them fine. The two corpus generators needed only that rename.
 <!-- SECTION:DESCRIPTION:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+README quick-start fixed to `python` (commit 8387af8). The AGENTS.md line still says python3 — that edit is awaiting explicit approval (protected file). Card closes when AGENTS.md lands.
+<!-- SECTION:NOTES:END -->
