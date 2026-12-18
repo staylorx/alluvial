@@ -60,9 +60,12 @@ arguments were unusable. Nothing is written without `--out`/`--out-dir`.
 
 ```bash
 # --- the Python side (the baseline the port is measured against)
-python3 scripts/stories_yaml.py validate         # the authored schema gate
-python3 scripts/story_chart.py notting-hill     # one film's chart, as the page embeds it
-python3 dart/tool/render_reference.py          # the byte-identity reference corpus
+# `python`, not `python3`: on the Windows dev host `python3` is a pyenv-win shim
+# with no version selected ("No global/local python version has been set"), so it
+# fails as written. Use `python3` on POSIX, where `python` may not exist.
+python scripts/stories_yaml.py validate         # the authored schema gate
+python scripts/story_chart.py notting-hill     # one film's chart, as the page embeds it
+python dart/tool/render_reference.py          # the byte-identity reference corpus
 ```
 
 ## The store
