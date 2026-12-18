@@ -1,10 +1,12 @@
 ---
 id: ALL-47
-title: 'The bulk `format --apply` has no unit of work'
-status: To Do
+title: The bulk `format --apply` has no unit of work
+status: In Progress
 assignee: []
 created_date: '2026-11-08T18:51:00Z'
-labels: ["deviation"]
+updated_date: '2026-12-18T20:22:38Z'
+labels:
+  - deviation
 dependencies: []
 ordinal: 47000
 ---
@@ -74,3 +76,24 @@ this should not be taken as one lump:
 - Cost: about half a day with tests, no new dependencies, no user-visible change.
   It is infrastructure, not a feature.
 <!-- SECTION:DESCRIPTION:END -->
+
+## Acceptance Criteria
+<!-- AC:BEGIN -->
+- [x] #1 A dry run compares the intended bytes with the stored bytes, reporting canonical when nothing would change
+- [x] #2 A drifted story makes the dry run report would-write and exit non-zero
+- [x] #3 Both store adapters answer the two byte-level questions under one shared contract suite
+- [x] #4 melos run gate includes a store-format check that fails on a drifted store
+- [ ] #5 A bulk format --apply is one unit of work: a failure partway leaves the store exactly as it was
+<!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+PART 1 SHIPPED 2026-12-18 (commit fb15812). The compare is in, and it earned its keep on the first run: it found stories/the-tao-of-steve.yaml carrying a hand-added `score: null` that the canonical writer would not produce — the drift the card predicted, now fixed and gated.
+
+What landed: `alluvial format` (dry run) puts the intended bytes in hand and compares them with the stored bytes, reporting `canonical` / `would-write` and exiting non-zero on drift; the two byte-level questions sit on StoryDatasource (`canonicalText`, `storedText`), the repository contract unchanged; a new shared datasource contract suite holds both adapters to it; and a `store-format` melos task joins analyze + test under `melos run gate`, verified to fail on an injected drift rather than pass vacuously.
+
+What remains (part 2, this card's headline): a bulk `format --apply` is still a loop of single writes, so a failure partway leaves the store half-formatted. Per the card's own sequencing that is the low-severity half — the store is git-tracked and the write is cosmetic — but it is the unit of work the title names, so the card stays open until the seam is on the operation.
+
+Note for whoever picks up part 2: the two parts were said to share the compare code. They now share MORE than that — the write path already goes through `canonicalText`, so a buffering unit of work has the intended bytes for every story before it writes the first one. The remaining work is the commit/rollback: the folder store writes each file by temp-and-rename, so all-or-nothing means capturing each file's prior text and restoring it if a later write fails (a `rawText` / `writeRaw` pair on StoryDatasource, plus the buffering UnitOfWork wired at the composition root).
+<!-- SECTION:NOTES:END -->
