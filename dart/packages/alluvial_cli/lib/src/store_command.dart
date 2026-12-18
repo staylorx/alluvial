@@ -36,7 +36,7 @@ abstract class StoreCommand extends Command<int> {
   }
 
   /// Builds a repository over a store directory.
-  final StoryRepository Function(String directory) repository;
+  final DocumentStoryRepository Function(String directory) repository;
 
   String? _directory;
   OutputFormat _format = OutputFormat.json;
@@ -49,6 +49,13 @@ abstract class StoreCommand extends Command<int> {
 
   /// The repository for this run.
   StoryRepository open() => repository(directory);
+
+  /// The mechanical I/O under [open].
+  ///
+  /// A verb needs this only when it has to ask about BYTES rather than about
+  /// stories — `format` does, because "would a write change anything?" is a
+  /// question about the stored text.
+  StoryDatasource get datasource => repository(directory).datasource;
 
   @override
   Future<int> run() async {

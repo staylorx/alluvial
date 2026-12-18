@@ -20,4 +20,21 @@ abstract interface class StoryDatasource {
     String slug,
     Map<String, Object?> document,
   );
+
+  /// The exact text [write] would put at [slug], without writing it.
+  ///
+  /// For a store that keeps authored files this is the canonical layout with
+  /// the file's own leading comment block preserved — the same body [write]
+  /// computes. Comparing it with [storedText] is the honest answer to "would a
+  /// write change anything?", which is what `format` reports and what the
+  /// canonical-store gate reads. It lives on the datasource because this is the
+  /// only layer that can see bytes; the repository contract stays plain.
+  TaskEither<DatasourceFailure, String> canonicalText(
+    String slug,
+    Map<String, Object?> document,
+  );
+
+  /// The text [slug] holds right now, or the empty string when it holds
+  /// nothing. The other half of the compare [canonicalText] starts.
+  TaskEither<DatasourceFailure, String> storedText(String slug);
 }

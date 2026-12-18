@@ -46,16 +46,33 @@ final class YamlFolderDatasource implements StoryDatasource {
   TaskEither<DatasourceFailure, Unit> write(
     String slug,
     Map<String, Object?> document,
+  ) => canonicalText(slug, document).flatMap((text) {
+    final target = p.join(directory, '$slug.yaml');
+    final temp = File('$target.writing');
+    return _ensureDirectory(directory)
+        .flatMap((_) => _writeFile(temp, text))
+        .flatMap((_) => _replace(temp, target));
+  });
+
+  @override
+  TaskEither<DatasourceFailure, String> canonicalText(
+    String slug,
+    Map<String, Object?> document,
   ) {
     final target = File(p.join(directory, '$slug.yaml'));
     final header = target.existsSync()
         ? leadingCommentBlock(_textOrNull(target))
         : const <String>[];
-    final text = writeYamlDocument(document, header: header);
-    final temp = File('${target.path}.writing');
-    return _ensureDirectory(directory)
-        .flatMap((_) => _writeFile(temp, text))
-        .flatMap((_) => _replace(temp, target.path));
+    return _right(writeYamlDocument(document, header: header));
+  }
+
+  @override
+  TaskEither<DatasourceFailure, String> storedText(String slug) {
+    final yamlFile = File(p.join(directory, '$slug.yaml'));
+    if (yamlFile.existsSync()) return _readText(yamlFile);
+    final jsonFile = File(p.join(directory, '$slug.json'));
+    if (jsonFile.existsSync()) return _readText(jsonFile);
+    return _right('');
   }
 
   TaskEither<DatasourceFailure, Unit> _ensureDirectory(String path) =>

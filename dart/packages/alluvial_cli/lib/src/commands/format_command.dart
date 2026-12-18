@@ -10,17 +10,27 @@ import '../views.dart';
 
 /// `alluvial format [key...] [--apply]` — write stories back in canonical form.
 ///
-/// Without `--apply` it reports what a write would do and touches nothing; with
-/// it, each story that passes the validator is rewritten. The write goes
-/// through the repository, so a story with errors is refused rather than
-/// written — that guard is the whole reason this verb is safe to point at a
-/// store someone else authored.
+/// Without `--apply` it COMPARES — the intended bytes against the stored bytes —
+/// and reports what would change, touching nothing. That is the difference that
+/// makes this verb answerable: a report of `would-write` for every story that
+/// merely validates cannot say whether the store is canonical, and the store is
+/// hand-authored, so nothing else stops a hand-edit from drifting it into a
+/// second shape.
+///
+/// With `--apply`, only the stories whose bytes actually change are written.
+/// The write goes through the repository, so a story with errors is refused
+/// rather than written — that guard is the whole reason this verb is safe to
+/// point at a store someone else authored.
+///
+/// $ exit: 0 when the store is canonical (or was made so); 1 when a story is
+/// refused, unreadable, or — on a dry run — not canonical. So the dry run IS
+/// the gate: `alluvial format --store stories`.
 final class FormatCommand extends StoreCommand {
   /// Creates the verb over a store factory.
   FormatCommand(super.repository) {
     argParser.addFlag(
       'apply',
-      help: 'Write the canonical form. Without it, report only.',
+      help: 'Write the canonical form. Without it, compare and report only.',
       negatable: false,
     );
   }
@@ -36,85 +46,61 @@ final class FormatCommand extends StoreCommand {
   Future<int> execute() async {
     final apply = argResults!['apply'] as bool;
     final keys = argResults!.rest;
-    final repository = open();
-    final listed = await ListStories(repository).call();
-    if (listed.isLeft()) {
-      stdout.writeln(jsonEncode(failureJson(listed.getLeft().toNullable()!)));
+    final result = await FormatStories(
+      open(),
+      const StoryDocumentCodec(),
+      datasource,
+    ).call(keys: keys, apply: apply);
+
+    final failure = result.getLeft().toNullable();
+    if (failure != null) {
+      stdout.writeln(jsonEncode(failureJson(failure)));
       return 1;
     }
-    final wanted = keys.isEmpty
-        ? listed.getRight().toNullable()!.map((summary) => summary.key).toList()
-        : keys;
-
-    final results = <Map<String, Object?>>[];
-    var refused = 0;
-    for (final key in wanted) {
-      final loaded = await LoadStory(repository).call(slug: key);
-      final failure = loaded.getLeft().toNullable();
-      if (failure != null) {
-        refused++;
-        results.add({
-          'key': key,
-          'outcome': 'unreadable',
-          'detail': failure.describe,
-        });
-        continue;
-      }
-      if (!apply) {
-        final findings = const StoryValidator().validate(
-          loaded.getRight().toNullable()!,
-        );
-        final errors = findings.where((finding) => !finding.isWarning).toList();
-        if (errors.isEmpty) {
-          results.add({'key': key, 'outcome': 'would-write'});
-        } else {
-          refused++;
-          results.add({
-            'key': key,
-            'outcome': 'would-refuse',
-            'detail': errors.first.describe,
-          });
-        }
-        continue;
-      }
-      final saved = await SaveStory(
-        repository,
-      ).call(story: loaded.getRight().toNullable()!, key: key);
-      final writeFailure = saved.getLeft().toNullable();
-      if (writeFailure == null) {
-        results.add({'key': key, 'outcome': 'written'});
-      } else {
-        refused++;
-        results.add({
-          'key': key,
-          'outcome': 'refused',
-          'detail': writeFailure.describe,
-        });
-      }
-    }
+    final reports = result.getRight().toNullable()!;
+    final refused = reports
+        .where(
+          (report) =>
+              report.outcome == FormatOutcome.refused ||
+              report.outcome == FormatOutcome.wouldRefuse ||
+              report.outcome == FormatOutcome.unreadable,
+        )
+        .length;
+    final drift = reports.where((report) => report.outcome.isDrift).length;
+    final canonical = reports
+        .where((report) => report.outcome == FormatOutcome.canonical)
+        .length;
 
     if (format == OutputFormat.json) {
       stdout.writeln(
         jsonEncode({
           'store': directory,
           'applied': apply,
-          'count': results.length,
+          'count': reports.length,
+          'canonical': canonical,
           'refused': refused,
-          'stories': results,
+          'stories': [
+            for (final report in reports)
+              {
+                'key': report.key,
+                'outcome': report.outcome.label,
+                if (report.detail != null) 'detail': report.detail,
+              },
+          ],
         }),
       );
     } else {
-      for (final result in results) {
+      for (final report in reports) {
         stdout.writeln(
-          '${result['outcome']}  ${result['key']}'
-          '${result['detail'] == null ? '' : ' — ${result['detail']}'}',
+          '${report.outcome.label}  ${report.key}'
+          '${report.detail == null ? '' : ' — ${report.detail}'}',
         );
       }
       stdout.writeln(
-        '${results.length} stories, $refused refused'
+        '${reports.length} stories, $refused refused, $drift not canonical'
         '${apply ? '' : ' (dry run — pass --apply to write)'}',
       );
     }
-    return refused == 0 ? 0 : 1;
+    return refused == 0 && drift == 0 ? 0 : 1;
   }
 }

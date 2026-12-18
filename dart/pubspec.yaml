@@ -41,5 +41,12 @@ melos:
       run: melos exec --dir-exists=test -- dart test
     format:
       exec: dart format .
+    # The store is HAND-AUTHORED, so nothing else stops a hand-edit from
+    # drifting it into a second shape — which would leave the byte-identity
+    # parity gate comparing against a moving target. The dry run now COMPARES
+    # the intended bytes with the stored ones, so this fails exactly when a
+    # story is not canonical (ALL-47, part 1).
+    store-format:
+      run: dart run alluvial_cli:alluvial format --store ../stories
     gate:
-      run: melos run analyze && melos run test
+      run: melos run analyze && melos run store-format && melos run test

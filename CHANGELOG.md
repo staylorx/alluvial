@@ -41,6 +41,24 @@ changes — belong here.
 
 ### Changed
 
+- `alluvial format` now COMPARES before it writes (ALL-47, part 1). The dry run
+  used to report `would-write` for every story that merely validated, which
+  cannot answer "is this store canonical?", and the store is hand-authored, so
+  nothing else stopped a hand-edit from drifting it into a second shape. It now
+  puts the intended bytes in hand and compares them with the stored bytes:
+  `canonical` when nothing would change, `would-write` and a non-zero exit when
+  a story has drifted. The two byte-level questions live on `StoryDatasource` —
+  `canonicalText` (what a write would put there) and `storedText` (what is there
+  now) — because only the store can see bytes; the repository contract is
+  unchanged. Both adapters are held to it by a new shared datasource contract
+  suite. A `store-format` melos task joins `analyze` and `test` under
+  `melos run gate`, verified to fail on an injected drift rather than pass
+  vacuously. Part 2 — making a bulk write all-or-nothing — is still open.
+- `stories/the-tao-of-steve.yaml` dropped an explicit `score: null`. The new
+  compare found it: it is the one file in 36 the canonical writer would have
+  written differently. A null score is already absent to the model and
+  `score_note` carries the author's meaning, so nothing moved — but it is
+  exactly the hand-edit drift the store had no gate against.
 - The backlog board was triaged 2026-11-27. It had been seeded by pouring both
   retired `BACKLOG.md` files into tasks, so most entries were captured state,
   rules or proofs rather than work: 38 tasks were archived (12 already true in

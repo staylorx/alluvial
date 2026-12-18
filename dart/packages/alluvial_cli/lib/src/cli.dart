@@ -25,10 +25,10 @@ const alluvialVersion = '0.1.0';
 /// throwaway store.
 final class AlluvialCli {
   /// Creates the CLI over [repository], defaulting to a folder of YAML files.
-  AlluvialCli({StoryRepository Function(String directory)? repository})
+  AlluvialCli({DocumentStoryRepository Function(String directory)? repository})
     : _repository = repository ?? _folder;
 
-  final StoryRepository Function(String directory) _repository;
+  final DocumentStoryRepository Function(String directory) _repository;
 
   /// Runs [args] and returns the process exit code.
   ///
@@ -74,7 +74,8 @@ final class AlluvialCli {
     return !runner.commands.containsKey(verb);
   }
 
-  static StoryRepository _folder(String directory) => FolderStoryRepository(
-    datasource: YamlFolderDatasource(directory: directory),
-  );
+  static DocumentStoryRepository _folder(String directory) =>
+      FolderStoryRepository(
+        datasource: YamlFolderDatasource(directory: directory),
+      );
 }

@@ -4,4 +4,5 @@
 /// (`Future<Either<DomainFailure, T>>`) that every store adapter presents.
 library;
 
+export 'src/story_datasource_contract.dart';
 export 'src/story_repository_contract.dart';

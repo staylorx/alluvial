@@ -20,6 +20,11 @@ void main() {
     ).write(slug, document).run().then((_) {}),
   );
 
+  storyDatasourceContract(
+    adapterName: 'in-memory store',
+    open: () => MemoryStoryDatasource(documents),
+  );
+
   group('MemoryStoryRepository specifics', () {
     test(
       'Given a document written straight into the store, when read, then the caller cannot mutate the store',

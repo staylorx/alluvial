@@ -26,6 +26,11 @@ void main() {
     ).write(slug, document).run().then((_) {}),
   );
 
+  storyDatasourceContract(
+    adapterName: 'folder of YAML files',
+    open: () => YamlFolderDatasource(directory: store.path),
+  );
+
   group('FolderStoryRepository specifics', () {
     test(
       'Given a story written to disk, when the raw file is read, then it is YAML with a canonical layout',

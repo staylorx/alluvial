@@ -206,7 +206,7 @@ void main() {
   );
 
   test(
-    'Given the format verb without apply, when driven, then it reports and changes nothing',
+    'Given a canonical store, when format is driven without apply, then it says so and changes nothing',
     () async {
       final before = File('${store.path}/a-sample.yaml').readAsStringSync();
 
@@ -221,10 +221,40 @@ void main() {
       result.exitCode.should.be(0);
       final answer = jsonOf(result);
       answer['applied'].should.be(false);
+      answer['canonical'].should.be(1);
       final entry = (answer['stories']! as List).single;
       (entry as Map<String, Object?>)['key'].should.be('a-sample');
-      entry['outcome'].should.be('would-write');
+      entry['outcome'].should.be('canonical');
       File('${store.path}/a-sample.yaml').readAsStringSync().should.be(before);
+    },
+  );
+
+  test(
+    'Given a hand-edited store, when format is driven without apply, then it names the drift and fails',
+    () async {
+      // Same story, different bytes: a quoting change is exactly the drift a
+      // hand-edit introduces, and it is invisible to the validator.
+      final file = File('${store.path}/a-sample.yaml');
+      final edited = file.readAsStringSync().replaceAll(
+        "colour: '#1b57c4'",
+        'colour: "#1b57c4"',
+      );
+      file.writeAsStringSync(edited);
+
+      final result = await drive([
+        'format',
+        '--store',
+        store.path,
+        '--output',
+        'json',
+      ]);
+
+      result.exitCode.should.be(1);
+      final answer = jsonOf(result);
+      answer['canonical'].should.be(0);
+      final entry = (answer['stories']! as List).single;
+      (entry as Map<String, Object?>)['outcome'].should.be('would-write');
+      file.readAsStringSync().should.be(edited);
     },
   );
 
@@ -244,6 +274,18 @@ void main() {
       final text = File('${store.path}/a-sample.yaml').readAsStringSync();
       text.should.contain('slug: a-sample');
       text.should.contain("colour: '#1b57c4'");
+
+      // The pass is now a fixed point: a second dry run has nothing to report.
+      final again = await drive([
+        'format',
+        '--store',
+        store.path,
+        '--output',
+        'json',
+      ]);
+
+      again.exitCode.should.be(0);
+      jsonOf(again)['canonical'].should.be(1);
     },
   );
 

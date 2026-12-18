@@ -4,8 +4,10 @@
 /// `Future<Either<DomainFailure, T>>`. A failure is a value, never a throw.
 library;
 
+export 'src/format_stories.dart';
 export 'src/list_stories.dart';
 export 'src/load_story.dart';
+export 'src/models/format_report.dart';
 export 'src/models/roundtrip_report.dart';
 export 'src/models/story_report.dart';
 export 'src/models/timeline.dart';

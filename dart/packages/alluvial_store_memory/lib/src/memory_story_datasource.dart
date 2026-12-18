@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:alluvial_domain/alluvial_domain.dart';
 import 'package:fpdart/fpdart.dart';
 
@@ -42,6 +44,24 @@ final class MemoryStoryDatasource implements StoryDatasource {
     documents[slug] = _copy(document);
     return Either.right(unit);
   });
+
+  /// This store's bytes are its documents written as JSON, so the compare a
+  /// dry run makes is exact for it without a file ever being touched.
+  @override
+  TaskEither<DatasourceFailure, String> canonicalText(
+    String slug,
+    Map<String, Object?> document,
+  ) => TaskEither<DatasourceFailure, String>(
+    () async => Either.right(jsonEncode(document)),
+  );
+
+  @override
+  TaskEither<DatasourceFailure, String> storedText(String slug) {
+    final document = documents[slug];
+    return TaskEither<DatasourceFailure, String>(
+      () async => Either.right(document == null ? '' : jsonEncode(document)),
+    );
+  }
 }
 
 /// Copies a document deeply enough that a caller cannot reach into the store.
