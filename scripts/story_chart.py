@@ -24,7 +24,7 @@ for p in (HERE, os.path.join(HERE, "..", "web")):
     if p not in sys.path:
         sys.path.insert(0, p)
 
-from alluvial_vlib import render_v, width_fonts     # noqa: E402
+from alluvial_vlib import render_v, width_fonts, OKABE_ITO     # noqa: E402
 import rubric27                                     # noqa: E402
 from build_page import lane_rows, events_for        # noqa: E402  (shared derived-events logic)
 
@@ -120,7 +120,12 @@ def wrap(text: str, width: int = CAP_CHARS) -> list[str]:
     return lines or [""]
 
 
-def spec_for(film: dict, cb: bool = False, mini: bool = False) -> dict:
+def spec_for(film: dict, cb: bool = False, mini: bool = False,
+             ito: bool = False) -> dict:
+    """The layout for a story. `cb` is the colour-blind treatment (symbols +
+    darkness); `ito` is the opt-in colour-blind-ITO treatment, which is the same
+    treatment with each strand's fill swapped to an Okabe-Ito palette colour."""
+    colourblind = cb or ito
     order = list(film["order"]) if film.get("order") else [c["id"] for c in film["chars"]]
     char = {c["id"]: (c["name"], c["width"], c["colour"]) for c in film["chars"]}
     known = set(char)
@@ -175,6 +180,10 @@ def spec_for(film: dict, cb: bool = False, mini: bool = False) -> dict:
     if cb:
         notes.append(("Colour-blind mode: each strand carries its own symbol; the darker the "
                       "ribbon, the heavier the character. Hue is decoration only.", "note"))
+    if ito:
+        notes.append(("Ito colour-blind mode: each strand carries its own symbol and an "
+                      "Okabe\u2013Ito hue; the darker the ribbon, the heavier the character.",
+                      "note"))
 
     counted = f"{len(cols)} beats, {len(order)} lanes"
     if expr == "film":
@@ -185,14 +194,16 @@ def spec_for(film: dict, cb: bool = False, mini: bool = False) -> dict:
         sub_line = (f"{counted}. {FORMS.get(expr, 'A ' + expr)} \u2014 the anchors are "
                     f"{ANCHORS.get(expr, 'its own divisions')}, not minutes.")
 
-    return dict(
+    spec = dict(
         char=char, order=order, cols=cols, ys=ys, dashed=film.get("dashed", {}),
-        cb_safe=cb, scale=0.55, origin=330.0, spine_old=500.0,
+        cb_safe=colourblind, scale=0.55, origin=330.0, spine_old=500.0,
         mirror=film.get("mirror", False), W=1010, CAPX=570.0, LANE_HI=545.0,
         label_font=lab, legend_font=lab, tiers=4, line_cap=23, extra_gap=22,
         fonts=dict(FONTS), bands=[],
         legend_title=("LANES \u2014 label size follows strand width"
-                      + (", symbol = identity, darkness = weight" if cb else "")),
+                      + (", symbol = identity, hue = Okabe\u2013Ito" if ito
+                         else ", symbol = identity, darkness = weight" if cb
+                         else "")),
         legend_note=film.get("legend_note") or
                     ("Hatched lane = off-page."
                      + (f" \u201c{film['legend_object']}\u201d is a thing, not a person."
@@ -203,14 +214,25 @@ def spec_for(film: dict, cb: bool = False, mini: bool = False) -> dict:
                 ("Row spacing widens before the coda \u2014 time passes there.", "note")]
                + notes),
     )
+    if ito:
+        spec["cb_palette"] = OKABE_ITO
+    return spec
 
 
-def render(film: dict, cb: bool = False, mini: bool = False, href=lambda i, c: f"#beat-{i+1:02d}"):
-    """-> (svg, spec, H). Mirrors the page builder's embed settings."""
-    spec = spec_for(film, cb)
+def render(film: dict, cb: bool = False, mini: bool = False, ito: bool = False,
+           href=lambda i, c: f"#beat-{i+1:02d}"):
+    """-> (svg, spec, H). Mirrors the page builder's embed settings.
+
+    `ito` selects the opt-in Okabe-Ito colour-blind treatment: the same symbols
+    and darkness ramp as `cb`, with each strand's fill swapped to an Okabe-Ito
+    hue at its rank.
+    """
+    spec = spec_for(film, cb, mini, ito=ito)
     spec["beat_links"] = href
-    spec["rowmark_prefix"] = "mini" if mini else ("cbchart" if cb else "chart")
-    spec["pattern_prefix"] = ("-alt" if cb else "") + ("-mini" if mini else "")
+    spec["rowmark_prefix"] = ("mini" if mini
+                              else "itochart" if ito else "cbchart" if cb else "chart")
+    spec["pattern_prefix"] = (("-ito" if ito else "-alt" if cb else "")
+                              + ("-mini" if mini else ""))
     if mini:
         step = spec.get("mini_step", 15.0)
         spec["ys"] = [spec.get("mini_pad", 26) + i * step for i in range(len(spec["ys"]))]

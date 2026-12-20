@@ -49,6 +49,27 @@ void main() {
         (styles['light']!.symbolColour == '#d0316a').should.be(false);
       },
     );
+
+    test(
+      'Given a palette, when ranked, then each strand fills with the palette colour',
+      () {
+        final styles = colourBlindStyles(characters, [
+          'light',
+          'heavy',
+          'mid',
+        ], palette: okabeIto);
+        // ranked heaviest-first: heavy (0), mid (1), light (2)
+        styles['heavy']!.fillColour.should.be(okabeIto[0]);
+        styles['mid']!.fillColour.should.be(okabeIto[1]);
+        styles['light']!.fillColour.should.be(okabeIto[2]);
+        // the symbol and the hue are keyed by the same rank
+        styles['heavy']!.symbol.should.beNull();
+        // without a palette the fill is exactly the authored colour
+        final plain = colourBlindStyles(characters, ['light', 'heavy', 'mid']);
+        plain['heavy']!.fillColour.should.be('#1b57c4');
+        plain['light']!.fillColour.should.be('#d0316a');
+      },
+    );
   });
 
   group('widthFonts', () {

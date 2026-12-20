@@ -8,6 +8,7 @@ reference side of that comparison from the Python pipeline itself:
 
   <out>/<slug>.svg           the page's own embed, for every braid film
   <out>/<slug>.cb.svg        the colour-blind treatment
+  <out>/<slug>.cb-ito.svg    the opt-in Okabe-Ito colour-blind treatment
   <out>/<slug>.mini.svg      the pinned mini-map
   <out>/<slug>.spec.json     the layout the builder computed, field by field
   <out>/twoclock/<slug>.svg  every two-clock chart
@@ -64,7 +65,8 @@ for slug in stories_yaml.all_slugs():
         two_clock += 1
         continue
 
-    for suffix, kwargs in (("", {}), (".cb", {"cb": True}), (".mini", {"mini": True})):
+    for suffix, kwargs in (("", {}), (".cb", {"cb": True}), (".mini", {"mini": True}),
+                           (".cb-ito", {"ito": True})):
         svg, spec, height, checks = story_chart.render(doc, **kwargs)
         with open(os.path.join(OUT, f"{slug}{suffix}.svg"), "w", encoding="utf-8", newline="") as fh:
             fh.write(svg)

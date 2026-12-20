@@ -186,7 +186,8 @@ List<String> _presenceIds(
 /// Everything a researcher cannot know — lane x, row step, type sizes, the
 /// title block — is computed here, so authoring a subject stays filling in a
 /// table. A beat carrying hand-tuned groups keeps them exactly as authored.
-ChartSpec buildChartSpec(Story story, {bool cb = false}) {
+ChartSpec buildChartSpec(Story story, {bool cb = false, bool ito = false}) {
+  final colourBlind = cb || ito;
   final characters = <String, ChartCharacter>{
     for (final c in story.characters)
       c.id: ChartCharacter(
@@ -319,6 +320,15 @@ ChartSpec buildChartSpec(Story story, {bool cb = false}) {
       ),
     );
   }
+  if (ito) {
+    notes.add(
+      const ChartTitleLine(
+        'Ito colour-blind mode: each strand carries its own symbol and an '
+            'Okabe\u2013Ito hue; the darker the ribbon, the heavier the character.',
+        'note',
+      ),
+    );
+  }
 
   final legendObject = story.legendObject;
   final storedLegendNote = _stringOrNull(story.extra['legend_note']);
@@ -364,11 +374,16 @@ ChartSpec buildChartSpec(Story story, {bool cb = false}) {
     legendFont: labelFont,
     fonts: filmFonts,
     mirror: story.extra['mirror'] == true,
-    cbSafe: cb,
+    cbSafe: colourBlind,
+    cbPalette: ito ? okabeIto : null,
     dashed: _dashed(story.extra['dashed']),
     legendTitle:
         'LANES \u2014 label size follows strand width'
-        '${cb ? ', symbol = identity, darkness = weight' : ''}',
+        '${ito
+            ? ', symbol = identity, hue = Okabe\u2013Ito'
+            : cb
+            ? ', symbol = identity, darkness = weight'
+            : ''}',
     legendNote: (storedLegendNote != null && storedLegendNote.isNotEmpty)
         ? storedLegendNote
         : 'Hatched lane = off-page.'
@@ -407,15 +422,17 @@ final class RenderedChart {
 /// Draw [story] the way the film pages embed it.
 ///
 /// [mini] is the page's pinned map (rows collapse, no legend), [cb] is the
-/// colour-blind treatment, and both are namespaced so several charts can share
-/// one document.
+/// colour-blind treatment, [ito] is the opt-in Okabe–Ito colour-blind treatment
+/// (the same symbols and darkness ramp, fills swapped to an Okabe–Ito hue), and
+/// both are namespaced so several charts can share one document.
 RenderedChart renderFilmChart(
   Story story, {
   bool cb = false,
+  bool ito = false,
   bool mini = false,
   ChartLinks? href,
 }) {
-  final base = buildChartSpec(story, cb: cb);
+  final base = buildChartSpec(story, cb: cb, ito: ito);
   final links =
       href ??
       (int index, ChartColumn column) =>
@@ -444,6 +461,7 @@ RenderedChart renderFilmChart(
       fonts: base.fonts,
       mirror: base.mirror,
       cbSafe: base.cbSafe,
+      cbPalette: base.cbPalette,
       dashed: base.dashed,
       bands: base.bands,
       legendTitle: base.legendTitle,
@@ -460,8 +478,11 @@ RenderedChart renderFilmChart(
     );
   }
 
-  final rowMarkPrefix = mini ? 'mini' : (cb ? 'cbchart' : 'chart');
-  final patternPrefix = (cb ? '-alt' : '') + (mini ? '-mini' : '');
+  final rowMarkPrefix = mini
+      ? 'mini'
+      : (ito ? 'itochart' : (cb ? 'cbchart' : 'chart'));
+  final patternPrefix =
+      (ito ? '-ito' : (cb ? '-alt' : '')) + (mini ? '-mini' : '');
   final full = ChartSpec(
     characters: spec.characters,
     order: spec.order,
@@ -479,6 +500,7 @@ RenderedChart renderFilmChart(
     fonts: spec.fonts,
     mirror: spec.mirror,
     cbSafe: spec.cbSafe,
+    cbPalette: spec.cbPalette,
     dashed: spec.dashed,
     bands: spec.bands,
     legendTitle: spec.legendTitle,

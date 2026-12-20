@@ -263,6 +263,7 @@ final class ChartSpec extends Equatable {
     this.fonts = const ChartFonts(),
     this.mirror = false,
     this.cbSafe = false,
+    this.cbPalette,
     this.dashed = const {},
     this.bands = const [],
     this.legendTitle,
@@ -327,6 +328,12 @@ final class ChartSpec extends Equatable {
 
   /// True for the colour-blind treatment: symbols plus a darkness ramp.
   final bool cbSafe;
+
+  /// When set, the colour-blind treatment fills each strand with an Okabe–Ito
+  /// palette colour at its rank instead of the authored colour — the opt-in
+  /// colour-blind-ito mode. Null keeps the authored colour, so the plain
+  /// colour-blind output is unchanged.
+  final List<String>? cbPalette;
 
   /// Column indices where a strand runs off-page and is drawn dashed.
   final Map<String, List<int>> dashed;
@@ -394,6 +401,7 @@ final class ChartSpec extends Equatable {
     fonts,
     mirror,
     cbSafe,
+    cbPalette,
     dashed,
     bands,
     legendTitle,

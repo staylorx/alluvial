@@ -14,6 +14,19 @@ changes — belong here.
 
 ### Added
 
+- `chart --variant colour-blind-ito` (ALL-18): the opt-in **Okabe–Ito**
+  colour-blind treatment — a SECOND colour-blind mode beside the existing
+  `cb_safe`. It is the same treatment (one symbol per strand, a darkness ramp by
+  ribbon width) with each strand's fill swapped from its authored colour to an
+  Okabe–Ito hue at its rank, so a colour-vision-safe hue carries identity
+  *alongside* the symbol, never alone. Implemented first in the Python reference
+  (`scripts/alluvial_vlib.py` gains `OKABE_ITO` and a `palette=` seam on
+  `cb_style`; `scripts/story_chart.py` gains `ito=`), then ported to Dart
+  (`alluvial_render` gains `okabeIto` and `ChartSpec.cbPalette`), and the
+  byte-identity reference corpus grew by one `.cb-ito` artifact per braid. The
+  gate now holds **133 of 133** reference artifacts byte-identical; the default,
+  `colour-blind` and `mini` bytes are untouched, `cb_safe` is unchanged and still
+  the default, and Ito is opt-in only.
 - `stories/anna-karenina.yaml` (ALL-83): the store's first big-cast braid — 15
   lanes, 11 beats, `expression: novel`, anchored to the novel's eight parts. It
   is the corpus the big-cast strategy needs: ALL-16 decided that a 15+ cast is

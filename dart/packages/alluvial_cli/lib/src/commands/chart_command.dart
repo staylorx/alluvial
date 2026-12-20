@@ -22,7 +22,13 @@ final class ChartCommand extends StoreCommand {
         'variant',
         abbr: 'v',
         help: 'Which treatment to draw.',
-        allowed: ['braid', 'colour-blind', 'mini', 'two-clock'],
+        allowed: [
+          'braid',
+          'colour-blind',
+          'colour-blind-ito',
+          'mini',
+          'two-clock',
+        ],
         defaultsTo: 'braid',
       )
       ..addOption('out', help: 'Write the SVG to this file.')
@@ -42,8 +48,9 @@ final class ChartCommand extends StoreCommand {
 
   @override
   String get description =>
-      'Draw a story as an SVG: the braid, its colour-blind treatment, the '
-      'page mini-map, or a two-clock chart.';
+      'Draw a story as an SVG: the braid, its colour-blind treatment '
+      '(symbols + darkness, or the opt-in Okabe\u2013Ito palette), the page '
+      'mini-map, or a two-clock chart.';
 
   @override
   Future<int> execute() async {
@@ -95,6 +102,7 @@ final class ChartCommand extends StoreCommand {
       final rendered = renderFilmChart(
         story,
         cb: variant == 'colour-blind',
+        ito: variant == 'colour-blind-ito',
         mini: variant == 'mini',
       );
       svg = rendered.svg;
@@ -168,6 +176,7 @@ final class ChartCommand extends StoreCommand {
         final rendered = renderFilmChart(
           story,
           cb: variant == 'colour-blind',
+          ito: variant == 'colour-blind-ito',
           mini: variant == 'mini',
         );
         svg = rendered.svg;

@@ -50,6 +50,21 @@ SYMBOLS = [
     "M3.2,1 L7,4.5 L3.2,8",                      # chevron
 ]
 
+# The Okabe-Ito palette: eight hues chosen to stay distinguishable under the
+# common colour-vision deficiencies. Used only by the opt-in colour-blind-ito
+# mode, where a vision-safe hue carries the strand's identity ALONGSIDE the
+# symbol (never alone). The authored colour is the default and is untouched.
+OKABE_ITO = [
+    "#E69F00",   # orange
+    "#56B4E9",   # sky blue
+    "#009E73",   # bluish green
+    "#F0E442",   # yellow
+    "#0072B2",   # blue
+    "#D55E00",   # vermillion
+    "#CC79A7",   # reddish purple
+    "#000000",   # black
+]
+
 
 def mix(hex_a, hex_b, t):
     a = [int(hex_a[i:i+2], 16) for i in (1, 3, 5)]
@@ -57,22 +72,29 @@ def mix(hex_a, hex_b, t):
     return "#" + "".join(f"{round(x + (y - x) * t):02x}" for x, y in zip(a, b))
 
 
-def cb_style(char, order, bg="#faf7f2"):
+def cb_style(char, order, bg="#faf7f2", palette=None):
     """Colour-blind treatment: rank strands by ribbon width, ramp the contrast
     down the ranking, and give each a unique symbol.
 
-    Returns {cid: (rank, fill_opacity, symbol_path, symbol_colour)}.
+    Returns {cid: (rank, fill_opacity, symbol_path, symbol_colour, fill_colour)}.
     Hue still differs, but it is no longer load-bearing: the symbol identifies
     and the darkness ranks.
+
+    With `palette` (the Okabe-Ito set) the strand's fill is that palette's
+    colour at its rank instead of the authored colour — the opt-in
+    colour-blind-ito mode, where a colour-vision-safe hue carries identity
+    ALONGSIDE the symbol. Without it the fill is exactly the authored colour,
+    so the plain colour-blind output is unchanged.
     """
     ranked = sorted(order, key=lambda k: (-char[k][1], order.index(k)))
     span = max(1, len(ranked) - 1)
     out = {}
     for i, cid in enumerate(ranked):
         t = i / span
+        base = palette[i % len(palette)] if palette else char[cid][2]
         out[cid] = (i, round(0.95 - 0.50 * t, 3),
                     SYMBOLS[i % len(SYMBOLS)],
-                    mix(char[cid][2], "#141414", 0.35))
+                    mix(base, "#141414", 0.35), base)
     return out
 
 
@@ -130,7 +152,7 @@ def render_v(spec):
             x += w + GAP
         return out
 
-    CB = cb_style(char, order) if spec.get("cb_safe") else {}
+    CB = cb_style(char, order, palette=spec.get("cb_palette")) if spec.get("cb_safe") else {}
     PP = spec.get("pattern_prefix", "")   # namespaces ids for multi-chart pages
 
     def fill_of(cid):
@@ -208,9 +230,9 @@ def render_v(spec):
       + ("" if CB else "</defs>"))
     if CB:
         for cid in order:
-            _rank, _op, _sym, _dark = CB[cid]
+            _rank, _op, _sym, _dark, _base = CB[cid]
             A(f'<pattern id="cb{PP}-{cid}" width="9" height="9" patternUnits="userSpaceOnUse">')
-            A(f'<rect width="9" height="9" fill="{char[cid][2]}" fill-opacity="{_op}"/>')
+            A(f'<rect width="9" height="9" fill="{_base}" fill-opacity="{_op}"/>')
             if _sym:
                 A(f'<path d="{_sym}" fill="none" stroke="{_dark}" stroke-width="1.3" '
                   f'stroke-linecap="round" opacity="0.92"/>')

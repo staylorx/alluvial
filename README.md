@@ -30,9 +30,10 @@ strand is off page.
   and the Eleventy publisher that turns a story into a page. Start at
   [`backlog/`](backlog/).
 
-The Dart renderers reproduce the Python engine **byte for byte** — all 101
-reference artifacts: 32 works in each treatment the pages embed (default,
-colour-blind, mini) plus all five two-clock charts, with the drawn layout
+The Dart renderers reproduce the Python engine **byte for byte** — all 133
+reference artifacts: 32 works in each treatment the engine offers (default,
+colour-blind, the opt-in Okabe–Ito colour-blind, mini) plus all five two-clock
+charts, with the drawn layout
 matching field for field. The layout is hand-tuned across a hundred artifacts,
 so "equivalent output" was never going to be good enough. The
 `alluvial_render` test suite is that gate, and it counts the corpus, so it

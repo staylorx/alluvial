@@ -26,6 +26,21 @@ const List<String?> sparseSymbols = [
   'M3.2,1 L7,4.5 L3.2,8', // chevron
 ];
 
+/// The Okabe–Ito palette: eight hues chosen to stay distinguishable under the
+/// common colour-vision deficiencies. Used only by the opt-in colour-blind-ito
+/// mode, where a vision-safe hue carries the strand's identity ALONGSIDE the
+/// symbol (never alone). It is not the default; the authored colour is.
+const List<String> okabeIto = [
+  '#E69F00', // orange
+  '#56B4E9', // sky blue
+  '#009E73', // bluish green
+  '#F0E442', // yellow
+  '#0072B2', // blue
+  '#D55E00', // vermillion
+  '#CC79A7', // reddish purple
+  '#000000', // black
+];
+
 /// Two hex colours mixed by [t], as `#rrggbb`.
 String mixColour(String hexA, String hexB, double t) {
   final a = [
@@ -53,6 +68,7 @@ final class ColourBlindStyle {
     required this.opacity,
     required this.symbol,
     required this.symbolColour,
+    required this.fillColour,
   });
 
   /// Position in the width ranking, 0 heaviest.
@@ -66,6 +82,10 @@ final class ColourBlindStyle {
 
   /// The darkened strand colour the symbol strokes in.
   final String symbolColour;
+
+  /// The colour the strand's pattern fills with: the authored colour, or the
+  /// Okabe–Ito palette colour when that opt-in mode is on.
+  final String fillColour;
 }
 
 /// Rank the strands by ribbon width, ramp the contrast down the ranking, and
@@ -73,10 +93,16 @@ final class ColourBlindStyle {
 ///
 /// Hue still differs, but it is no longer load-bearing: the symbol identifies
 /// and the darkness ranks.
+///
+/// With [palette] (the Okabe–Ito set) the strand's fill is that palette's colour
+/// at its rank instead of the authored colour — the opt-in colour-blind-ito
+/// mode. Without it the fill is exactly the authored colour, so the plain
+/// colour-blind output is unchanged.
 Map<String, ColourBlindStyle> colourBlindStyles(
   Map<String, ChartCharacter> characters,
   List<String> order, {
   String background = '#faf7f2',
+  List<String>? palette,
 }) {
   final ranked = List<String>.from(order)
     ..sort((a, b) {
@@ -90,11 +116,15 @@ Map<String, ColourBlindStyle> colourBlindStyles(
   for (var i = 0; i < ranked.length; i++) {
     final id = ranked[i];
     final t = i / span;
+    final base = palette != null
+        ? palette[i % palette.length]
+        : characters[id]!.colour;
     out[id] = ColourBlindStyle(
       rank: i,
       opacity: PyNum.roundTo(0.95 - 0.50 * t, 3),
       symbol: sparseSymbols[i % sparseSymbols.length],
-      symbolColour: mixColour(characters[id]!.colour, '#141414', 0.35),
+      symbolColour: mixColour(base, '#141414', 0.35),
+      fillColour: base,
     );
   }
   return out;

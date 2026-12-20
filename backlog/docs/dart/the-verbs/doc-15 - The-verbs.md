@@ -22,10 +22,13 @@ because the primary caller is an agent.
 | `chart <key> [--out f] [--svg]` | draw the story as an SVG, or `--out-dir <d>` for every story in the store |
 | `version` | what is running, as JSON |
 
-`chart` takes `--variant braid\|colour-blind\|mini\|two-clock`. The renderer picks
-itself from the story's shape: a two-clock story has no braid to draw and a braid
-story has no second clock, so asking for the wrong one is a usage error (exit 64)
-rather than a silently empty chart. Nothing is written without `--out`/`--out-dir`.
+`chart` takes `--variant braid\|colour-blind\|colour-blind-ito\|mini\|two-clock`. The
+renderer picks itself from the story's shape: a two-clock story has no braid to
+draw and a braid story has no second clock, so asking for the wrong one is a usage
+error (exit 64) rather than a silently empty chart. `colour-blind-ito` is the
+opt-in Okabe–Ito treatment: the same symbols and darkness ramp as `colour-blind`,
+with each strand's fill swapped to a colour-vision-safe hue at its rank.
+Nothing is written without `--out`/`--out-dir`.
 
 Exit codes: `0` fine, `1` the operation failed but the arguments were fine, `64`
 the arguments were not usable (including an unknown verb or a missing `--store`).

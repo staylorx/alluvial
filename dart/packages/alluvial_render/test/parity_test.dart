@@ -65,15 +65,21 @@ Future<void> main() async {
             }
             continue;
           }
-          for (final (suffix, cb, mini) in const [
-            ('', false, false),
-            ('.cb', true, false),
-            ('.mini', false, true),
+          for (final (suffix, cb, ito, mini) in const [
+            ('', false, false, false),
+            ('.cb', true, false, false),
+            ('.mini', false, false, true),
+            ('.cb-ito', false, true, false),
           ]) {
             final file = File('$_reference/$key$suffix.svg');
             if (!file.existsSync()) continue;
             expected += 1;
-            final drawn = renderFilmChart(story, cb: cb, mini: mini).svg;
+            final drawn = renderFilmChart(
+              story,
+              cb: cb,
+              ito: ito,
+              mini: mini,
+            ).svg;
             if (drawn == file.readAsStringSync()) {
               identical += 1;
             } else {

@@ -121,7 +121,7 @@ RenderResult renderVertical(ChartSpec spec) {
   }
 
   final cb = spec.cbSafe
-      ? colourBlindStyles(characters, order)
+      ? colourBlindStyles(characters, order, palette: spec.cbPalette)
       : const <String, ColourBlindStyle>{};
   final pp = spec.patternPrefix;
 
@@ -243,7 +243,7 @@ RenderResult renderVertical(ChartSpec spec) {
         'patternUnits="userSpaceOnUse">',
       );
       svg.add(
-        '<rect width="9" height="9" fill="${characters[id]!.colour}" '
+        '<rect width="9" height="9" fill="${style.fillColour}" '
         'fill-opacity="${PyNum.repr(style.opacity)}"/>',
       );
       if (style.symbol != null) {
