@@ -49,6 +49,15 @@ changes — belong here.
 
 ### Changed
 
+- The Dart SDK floor is now `>=3.12.0 <4.0.0` in every `pubspec.yaml` (root and
+  all seven members), raised from `>=3.10.0`. `dart_arch_test` — the boundary gate
+  §2.9 mandates — requires `sdk: ^3.11.0`, so the old floor could not resolve the
+  gate the doctrine itself names. The bible settled that in our favour: the SDK
+  constraint is a **floor, not a pin** (§2, `dart-flutter-bible@4f5ab2e`), the
+  baseline is 3.12 today, a member may declare a higher one, and a **raised floor
+  is not a deviation**. The `DEVIATIONS.md` entry for the old floor is therefore
+  retired — by a doctrine change, not a fix.
+
 - `alluvial format` now COMPARES before it writes (ALL-47, part 1). The dry run
   used to report `would-write` for every story that merely validated, which
   cannot answer "is this store canonical?", and the store is hand-authored, so
@@ -153,9 +162,9 @@ changes — belong here.
   `analyzer: ">=9.0.0 <12.0.0"`, so the workspace's **dev** analyzer moves from
   14.3.0 to 11.0.0 and `test` from 1.32.0 to 1.31.1. Dev-only — `dart analyze`
   is the SDK's own analyzer and is unaffected. The tool also requires
-  `sdk: ^3.11.0`, so the declared `>=3.10.0` floor does not resolve; the bible's
-  own example declares `>=3.10.0` while running the same tool, so the tension is
-  the doctrine's and is recorded rather than changed.
+  `sdk: ^3.11.0`: the floor was raised to `>=3.12.0` for it, and the deviation
+  entry retired, because bible §2 now makes the SDK constraint a floor rather
+  than a pin (§2, `dart-flutter-bible@4f5ab2e`).
 - `alluvial format` in dry-run mode is not a dry run of anything: it reports
   `would-write` for every story that merely *validates*, without ever comparing
   bytes, and `--apply` calls `SaveStory` on all 36 unconditionally — so it

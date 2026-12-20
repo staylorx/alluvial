@@ -36,16 +36,6 @@ Expected (doctrine) vs actual (this repo).
      git-diffable YAML, and its byte-identity IS the product gate. A document
      database would destroy the property this repo exists to keep. §5.3
      explicitly declines to force a second file-based adapter.
-3. **The SDK floor cannot be met by the sanctioned boundary tool** — every
-   `pubspec.yaml`
-   - Expected (§2.1, §RULES): `sdk: '>=3.10.0 <4.0.0'` in every pubspec.
-   - Actual: `dart_arch_test` — the tool §2.9 names — requires `^3.11.0` in every
-     release, so the declared 3.10 floor does not resolve; it also pins
-     `analyzer: ">=9.0.0 <12.0.0"`, which holds the workspace's dev analyzer at
-     11.x. (`dart analyze` itself is the SDK's analyzer and is unaffected.)
-   - Status: **recorded, not changed.** The bible's own `example/` declares
-     `>=3.10.0` while running the same tool, so the tension is the doctrine's;
-     this repo follows the doctrine rather than inventing a fourth answer.
 
 ## Audit sources
 
@@ -53,5 +43,11 @@ The deviation set came from the Windows-lane build and standards audit (2026-09-
 consolidated onto the board as ALL-41…ALL-50 and re-read against the bible on 2026-11-27.
 Retired since (their fixes shipped, so they are no longer deviations): the melos script
 contract, the `dart_arch_test` boundary test, the POSIX test-path literals, and the bulk
-`format --apply` unit of work (ALL-47, Done). Removing a deviation must be deliberate —
-fix-by-change, not drift.
+`format --apply` unit of work (ALL-47, Done).
+
+Retired on a doctrine change rather than a fix (2026-12-20): **the SDK-floor entry.** The
+bible made the Dart SDK constraint a **floor, not a pin** (§2 — baseline `>=3.12.0 <4.0.0`,
+and a raised floor is explicitly *not* a deviation), so there is no lower number for
+`dart_arch_test`'s `^3.11.0` to conflict with: every `pubspec.yaml` here now declares
+`>=3.12.0 <4.0.0` and the entry has nothing left to record. Removing a deviation must be
+deliberate — fix-by-change, or a doctrine change, never drift.
