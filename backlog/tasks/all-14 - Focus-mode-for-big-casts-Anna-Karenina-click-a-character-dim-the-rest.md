@@ -53,4 +53,9 @@ and the served page read back.
 
 **Supersedes:** the earlier card `t_65f209b9` blocked this as an undecided design; that
 question is now answered (ALL-16), so this note replaces the old "blocked" framing.
+
+**LANE NOTE (important):** this is NOT a windesk app-lane job. The site repo
+`taybiz/com_staylorx_www` is not on the feeder allow-list, and the work is an Eleventy
+build done locally (hermes1) by this repo's owner workflow — do NOT mint it to the windesk
+lane. The item sits gated on ALL-83 so the idle feeder will not pick it up prematurely.
 <!-- SECTION:NOTES:END -->
