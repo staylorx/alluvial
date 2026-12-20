@@ -4,7 +4,7 @@ title: 'Optional: Okabe–Ito palette swap as a second colour-blind mode'
 status: Done
 assignee: []
 created_date: '2026-11-08T18:51:00Z'
-updated_date: '2026-12-20T10:07:00Z'
+updated_date: '2026-12-20T10:11:00Z'
 labels:
   - feature
 dependencies: []
@@ -38,6 +38,18 @@ Evidence:
 
 Out of reach here (named follow-up, no page release cut): the served story PAGES live in the separate site repo `taybiz/com_staylorx_www`, not cloned on this box, and those pages embed no colour-blind SVG at all today (`web/build_eleventy.py` writes only the default and mini embeds). An Ito toggle on the served pages is therefore a new served-page feature, not a wiring change to an existing toggle.
 <!-- SECTION:NOTES:END -->
+
+## Comments
+
+<!-- COMMENTS:BEGIN -->
+created: 2026-12-20T10:11:00Z
+
+---
+
+PART 2 SHIPPED 2026-12-20 (card t_f9fe975f): the Ito mode is now wired to the served story pages.
+
+---
+<!-- COMMENTS:END -->
 
 ## Final Summary
 

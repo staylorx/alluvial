@@ -64,8 +64,10 @@ def build(repo):
         film = FY.load(slug)
         svg, spec, H, _ = FC.render(film)
         mini, mspec, Hm, _ = FC.render(film, mini=True)
+        ito, _, _, _ = FC.render(film, ito=True)
         open(os.path.join(charts, f"{slug}.svg"), "w", encoding="utf-8").write(svg)
         open(os.path.join(charts, f"{slug}-mini.svg"), "w", encoding="utf-8").write(mini)
+        open(os.path.join(charts, f"{slug}-cb-ito.svg"), "w", encoding="utf-8").write(ito)
 
         beats = FC.beats_data(film, spec, H, spec.get("beat_hit_half", 78))
         n_lanes = len(spec["order"])
@@ -83,6 +85,7 @@ def build(repo):
             "blurb": blurb(film, len(beats), n_lanes),
             "chart": f"src/_includes/charts/{slug}.svg",
             "mini": f"src/_includes/charts/{slug}-mini.svg",
+            "chart_ito": f"src/_includes/charts/{slug}-cb-ito.svg",
             "hits": FC.hits(spec, H, spec.get("beat_hit_half", 78)),
             "minihits": FC.hits(mspec, Hm, mspec.get("beat_hit_half", 7.5)),
             "beats": beats,

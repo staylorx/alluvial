@@ -27,6 +27,15 @@ changes — belong here.
   gate now holds **133 of 133** reference artifacts byte-identical; the default,
   `colour-blind` and `mini` bytes are untouched, `cb_safe` is unchanged and still
   the default, and Ito is opt-in only.
+- The Ito treatment is **wired to the served story pages** (ALL-18, part 2):
+  `web/build_eleventy.py` now emits a `<slug>-cb-ito.svg` embed per story and a
+  `chart_ito` key the pages consume, and every story page in
+  `taybiz/com_staylorx_www` carries a **“colour-blind mode — Okabe–Ito”** toggle
+  that redraws the same braid in the palette (both charts share one geometry, so
+  the toggle does not shift the layout). The default and mini embeds and their
+  bytes are untouched by the toggle. Landing it needed the site to be in sync
+  first, so the same drop also republished `50-first-dates` and `about-time`
+  (the ALL-40 fixes) and published `anna-karenina` — closing ALL-77.
 - `stories/anna-karenina.yaml` (ALL-83): the store's first big-cast braid — 15
   lanes, 11 beats, `expression: novel`, anchored to the novel's eight parts. It
   is the corpus the big-cast strategy needs: ALL-16 decided that a 15+ cast is
