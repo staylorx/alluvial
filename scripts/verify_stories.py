@@ -24,7 +24,7 @@ import story_chart as FC          # noqa: E402
 import stories_yaml as FY          # noqa: E402
 import rubric27                  # noqa: E402
 
-MAX_BEATS, MAX_LANES, CAP_LINES, CAP_CHARS = 13, 8, 2, 62
+MAX_BEATS, MAX_LANES, CAP_LINES, CAP_CHARS = 13, 16, 2, 62
 # The form the work is told in. Absent means a film (the store's first medium);
 # anything else is anchored to its own divisions rather than to minutes.
 EXPRESSIONS = {"film", "play", "novel", "series", "short story", "essay", "poem",

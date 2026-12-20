@@ -14,6 +14,12 @@ changes — belong here.
 
 ### Added
 
+- `stories/anna-karenina.yaml` (ALL-83): the store's first big-cast braid — 15
+  lanes, 11 beats, `expression: novel`, anchored to the novel's eight parts. It
+  is the corpus the big-cast strategy needs: ALL-16 decided that a 15+ cast is
+  read with **focus mode** (a page-layer treatment), and until a story held 15+
+  lanes there was nothing to build or verify that strategy against. No rubric is
+  declared, so no beat carries a category.
 - `alluvial new <slug> --store <dir>` (ALL-66): scaffolds a story file from the
   store's OWN shape rather than from a pasted template. The body comes from the
   codec and the writer and the header from the store's own authoring block, so a
@@ -49,6 +55,14 @@ changes — belong here.
 
 ### Changed
 
+- The braid **lane ceiling is 16**, raised from 8 (ALL-83). The chart's own
+  legible band is 6–11 lanes; above it a cast is read with **focus mode** on the
+  page, so the store now HOLDS the whole cast rather than folding the remainder
+  into a shared lane. It is one constant per side — `schema/story.schema.json`
+  (`chars.maxItems`), `scripts/verify_stories.py` (`MAX_LANES`) and the Dart
+  `maxBraidLanes` — and the store's largest cast is the new `anna-karenina` (15
+  lanes). The renderers needed no change: 15–16 lanes draw with no lane overlap
+  and no off-canvas text, so only the ceiling moved.
 - The Dart SDK floor is now `>=3.12.0 <4.0.0` in every `pubspec.yaml` (root and
   all seven members), raised from `>=3.10.0`. `dart_arch_test` — the boundary gate
   §2.9 mandates — requires `sdk: ^3.11.0`, so the old floor could not resolve the
@@ -114,6 +128,20 @@ changes — belong here.
 
 ### Fixed
 
+- The Dart builder printed the rubric note — "Each beat names the rubric category
+  its shape belongs to." — for any story without `title_notes`, where the Python
+  reference prints it only for a story that **declares a rubric**. Every braid in
+  the store declared one, so the byte-identity gate never saw the divergence;
+  `anna-karenina` (ungraded) is the first story with no rubric and no
+  `title_notes`, and it exposed one extra title line and 26px of height. The
+  builder now mirrors the reference's `rubric_for` guard, and the gate is green
+  again — 101 of 101 reference artifacts.
+- Line endings are pinned to LF (`* text=auto eol=lf`). The store's byte-identity
+  gate compares the writer's LF output with the stored bytes, so a CRLF checkout
+  (this host's `core.autocrlf=true`) made `format` report `would-write` for every
+  story and the `store-format` gate fail for a reason that had nothing to do with
+  the content. The committed blobs were already LF; the attribute keeps the
+  working tree LF too.
 - All 36 story headers spelled the store's own validate command `python3`, which
   does not run on the Windows dev host. ALL-35 fixed the README and AGENTS.md but
   read them as the only places the interpreter was spelled — the header of every

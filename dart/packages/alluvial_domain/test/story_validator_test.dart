@@ -65,16 +65,16 @@ void main() {
       () {
         final document = cleanDocument();
         document['chars'] = [
-          for (var n = 0; n < 9; n++)
+          for (var n = 0; n < 17; n++)
             {'id': 'c$n', 'name': 'C$n', 'width': 20, 'colour': '#6e9078'},
         ];
-        document['order'] = [for (var n = 0; n < 9; n++) 'c$n'];
+        document['order'] = [for (var n = 0; n < 17; n++) 'c$n'];
 
         final findings = validator.validate(decode(document));
 
         messages(
           findings,
-        ).should.contain('chars: 9 lanes — a braid holds 2 to 8');
+        ).should.contain('chars: 17 lanes — a braid holds 2 to 16');
       },
     );
 

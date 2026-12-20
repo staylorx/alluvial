@@ -19,7 +19,13 @@ const rubricCategories = <String, List<String>>{
 final knownRubrics = rubricCategories.keys.toSet();
 
 /// Lane and beat budgets that keep a braid readable.
-const maxBraidLanes = 8;
+///
+/// The braid's own legible band is 6–11 lanes (the chart's label tiers and the
+/// shared lane still read there without a page layer). Above that band the
+/// strategy is FOCUS MODE, a page-layer treatment (ALL-16): the store must be
+/// able to HOLD the whole cast — a big-cast corpus does not exist otherwise —
+/// so the ceiling is the corpus bound, sixteen, not the legible band.
+const maxBraidLanes = 16;
 
 /// Lower bound on braid beats.
 const minBraidBeats = 6;

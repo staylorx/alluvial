@@ -43,7 +43,7 @@
     "order": {"type": "array", "description": "Lane order. Defaults to the chars order.",
               "items": {"type": "string"}},
     "chars": {
-      "type": "array", "minItems": 2, "maxItems": 8,
+      "type": "array", "minItems": 2, "maxItems": 16,
       "items": {
         "type": "object", "additionalProperties": false,
         "required": ["id", "name", "width", "colour"],

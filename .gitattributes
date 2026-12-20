@@ -1,0 +1,6 @@
+# The store is authored text and its byte-identity gate compares the writer's LF
+# output with the stored bytes, so the working tree must be LF on every platform
+# — a CRLF checkout made `format` report `would-write` for every story and the
+# `store-format` gate fail for a reason that had nothing to do with the content.
+# (Bible §6 / the repo's line-ending rule: LF in source, no platform surprise.)
+* text=auto eol=lf

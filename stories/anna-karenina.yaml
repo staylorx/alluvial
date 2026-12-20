@@ -1,0 +1,254 @@
+# A novel's braid chart: who stands with whom, beat by beat.
+#
+# Schema: schema/story.schema.json   (enforced — run: python scripts/stories_yaml.py validate)
+# yaml-language-server: $schema=schema/story.schema.json
+#
+# Editing notes:
+#   cap      exactly two caption lines per beat; anything past ~47 characters
+#            is word-wrapped at render time, so keep them short and factual
+#   clusters who stands together, left to right. Every character present in the
+#            beat must appear in exactly one cluster; anyone absent is drawn
+#            off-page (hatched) automatically
+#   stubs    a final exit, and it must sit on that character's LAST PRESENT beat
+#   cats     which rubric category the beat's shape belongs to — this is a
+#            description, NOT points owed (the film's score is the verdict)
+#   order    lane stacking order; label size follows `width` instead
+slug: anna-karenina
+title: Anna Karenina
+expression: novel
+year: 1878
+blurb: Fifteen lanes, eleven beats, eight parts. Two marriages and one affair, followed down the page from the ball
+  in Moscow to the rails outside the station.
+order:
+- anna
+- vronsky
+- levin
+- karenin
+- kitty
+- stiva
+- dolly
+- seryozha
+- betsy
+- sergei
+- nikolai
+- lydia
+- varenka
+- froufrou
+- laska
+chars:
+- id: anna
+  name: Anna
+  width: 34
+  colour: '#1b57c4'
+- id: vronsky
+  name: Vronsky
+  width: 32
+  colour: '#d0316a'
+- id: levin
+  name: Levin
+  width: 30
+  colour: '#6e9078'
+- id: karenin
+  name: Karenin
+  width: 28
+  colour: '#9c6552'
+- id: kitty
+  name: Kitty
+  width: 26
+  colour: '#b09a4e'
+- id: stiva
+  name: Stiva
+  width: 24
+  colour: '#8d7fa8'
+- id: dolly
+  name: Dolly
+  width: 22
+  colour: '#6f8f96'
+- id: seryozha
+  name: Seryozha
+  width: 18
+  colour: '#b08a94'
+- id: betsy
+  name: Betsy
+  width: 18
+  colour: '#1b57c4'
+- id: sergei
+  name: Koznyshev
+  width: 18
+  colour: '#d0316a'
+- id: nikolai
+  name: Nikolai
+  width: 16
+  colour: '#6e9078'
+- id: lydia
+  name: Lydia
+  width: 16
+  colour: '#9c6552'
+- id: varenka
+  name: Varenka
+  width: 14
+  colour: '#b09a4e'
+- id: froufrou
+  name: Frou-Frou
+  width: 14
+  colour: '#8d7fa8'
+- id: laska
+  name: Laska
+  width: 12
+  colour: '#6f8f96'
+beats:
+- name: THE OBLONSKY HOUSE
+  loc: PART I
+  cap:
+  - Stiva's affair has wrecked the house;
+  - Dolly will neither forgive nor leave
+  tag: THE WRECK — a family already broken
+  cats: []
+  clusters:
+  - - stiva
+  - - dolly
+  enter:
+  - stiva
+  - dolly
+- name: MOSCOW, THE COURTING
+  loc: PART I
+  cap:
+  - Levin comes to town to propose to Kitty;
+  - she is waiting for someone else
+  tag: THE COURTING — an answer withheld
+  cats: []
+  clusters:
+  - - levin
+  - - kitty
+  - - stiva
+  - - dolly
+  enter:
+  - levin
+  - kitty
+- name: THE BALL
+  loc: PART I
+  cap:
+  - At the ball Vronsky drops Kitty for Anna;
+  - Kitty watches her hopes end in one night
+  tag: THE TURN — a choice made in a glance
+  cats: []
+  clusters:
+  - - anna
+  - - vronsky
+  - - kitty
+  enter:
+  - anna
+  - vronsky
+- name: THE STATION
+  loc: PART I
+  cap:
+  - A railway guard dies under the wheels
+  - as Anna comes home to her husband and son
+  tag: THE OMEN — a death at her arrival
+  cats: []
+  clusters:
+  - - anna
+  - - karenin
+    - seryozha
+  - - vronsky
+  enter:
+  - karenin
+  - seryozha
+- name: THE RACE
+  loc: PART II
+  cap:
+  - Vronsky's mare falls in the steeplechase;
+  - Anna cannot hide that the two of them are one
+  tag: THE FALL — a secret shown in public
+  cats: []
+  clusters:
+  - - vronsky
+  - - froufrou
+  - - anna
+  - - karenin
+  enter:
+  - froufrou
+  stubs:
+  - froufrou
+- name: THE WATERS
+  loc: PART II
+  cap:
+  - Ill and humbled, Kitty takes the waters
+  - and Varenka shows her a life of service
+  tag: THE COMFORT — a friend at the spa
+  cats: []
+  clusters:
+  - - kitty
+  - - varenka
+  enter:
+  - varenka
+- name: THE MOWING
+  loc: PART III
+  cap:
+  - Levin cuts the meadow beside his peasants
+  - with Laska running ahead of the scythes
+  tag: THE WORK — a life chosen on the land
+  cats: []
+  clusters:
+  - - levin
+  - - laska
+  enter:
+  - laska
+- name: THE BROTHERS
+  loc: PART III
+  cap:
+  - Koznyshev reasons and Nikolai is dying;
+  - Levin is pulled between two brothers
+  tag: THE BROTHERS — two lives, one name
+  cats: []
+  clusters:
+  - - levin
+  - - sergei
+  - - nikolai
+  enter:
+  - sergei
+  - nikolai
+  stubs:
+  - nikolai
+- name: THE SALON
+  loc: PART II
+  cap:
+  - In Betsy's set Anna and Vronsky meet;
+  - the world watches and says nothing
+  tag: THE SET — a room that permits it
+  cats: []
+  clusters:
+  - - anna
+  - - vronsky
+  - - betsy
+  enter:
+  - betsy
+- name: THE CONFESSION
+  loc: PART II
+  cap:
+  - Anna tells her husband she loves another;
+  - Karenin asks only that nothing be seen
+  tag: THE WALL — appearances kept at all cost
+  cats: []
+  clusters:
+  - - anna
+  - - karenin
+  - - lydia
+  enter:
+  - lydia
+- name: THE LAST TRAIN
+  loc: PART VII, the end
+  cap:
+  - Abandoned, Anna returns to the rails
+  - and steps under the train she met him on
+  tag: THE END — the platform, the wheels
+  cats: []
+  clusters:
+  - - anna
+  - - vronsky
+caption_source: 'Written from the novel''s own action, part by part: no line is quoted and no scene is invented.
+  The part numbers are the standard eight-part division. Not checked against a specific translation.'
+chart_limits: 'Anna Karenina''s cast runs far past fifteen: Vronsky''s mother, the Shcherbatsky parents, Madame
+  Stahl, Vasenka, the servants and the politicians hold no lane. Frou-Frou (the mare) and Laska (the dog) are a
+  thing and an animal, not people, and are named as the novel names them. The novel declares no rubric, so no beat
+  carries a category.'

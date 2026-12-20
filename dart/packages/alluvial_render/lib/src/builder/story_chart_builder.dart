@@ -290,7 +290,10 @@ ChartSpec buildChartSpec(Story story, {bool cb = false}) {
   final notes = <ChartTitleLine>[];
   if (titleNotes.isNotEmpty) {
     notes.addAll([for (final note in titleNotes) ChartTitleLine(note, 'note')]);
-  } else {
+  } else if (story.rubricId != null && knownRubrics.contains(story.rubricId)) {
+    // Only a story that DECLARES a rubric gets the category note, mirroring the
+    // Python reference's `rubric_for(film)` guard. A story with no rubric has no
+    // categories to name, so it says nothing — the line is not free.
     notes.add(
       const ChartTitleLine(
         'Each beat names the rubric category its shape belongs to.',

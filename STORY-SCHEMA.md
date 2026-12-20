@@ -100,9 +100,11 @@ that matter most:
 
 ## Hard limits
 
-- **8 lanes maximum.** For a big ensemble (Love Actually, Crazy Stupid Love),
-  pick the strands the rubric is judging and give the remainder one shared lane
-  (e.g. `{"id":"others","name":"others",...}`) rather than ten lanes.
+- **16 lanes maximum.** The braid's own legible band is 6–11 lanes; past it a
+  cast is read with **focus mode** on the page (click a character, dim the
+  rest), so the store holds the whole cast — up to sixteen lanes — rather than
+  folding the remainder into a shared lane. (The old eight-lane ceiling was
+  superseded by that decision, ALL-16.)
 - **≤ 13 beats.** A long film gets fewer, broader beats, not more.
 - A film with 4–6 lanes and 10–12 beats renders cleanly; more needs hand-tuning.
 
