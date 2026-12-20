@@ -4,8 +4,10 @@ title: 'Chunked mode for very long works (Anna Karenina: ~8 parts, ~90 beats)'
 status: To Do
 assignee: []
 created_date: '2026-11-08T18:51:00Z'
+updated_date: '2026-12-20T06:05:00Z'
 labels: ["feature"]
-dependencies: []
+dependencies:
+  - ALL-83
 ordinal: 15000
 ---
 

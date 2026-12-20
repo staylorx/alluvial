@@ -4,11 +4,11 @@ title: 'Focus mode for big casts (Anna Karenina): click a character, dim the res
 status: To Do
 assignee: []
 created_date: '2026-11-08T18:51:00Z'
-updated_date: '2026-12-20T03:52:24Z'
+updated_date: '2026-12-20T06:05:00Z'
 labels:
   - feature
 dependencies:
-  - ALL-16
+  - ALL-83
 ordinal: 14000
 ---
 
@@ -21,11 +21,36 @@ Focus mode for big casts (Anna Karenina): click a character, dim the rest.
 ## Implementation Notes
 
 <!-- SECTION:NOTES:BEGIN -->
-BLOCKED 2026-12-19 (card t_65f209b9): kind=needs_input — not a build, an open product decision. Three facts, all from the repo's own record:
+UNBLOCKED 2026-12-20 (Steve): ALL-16 decided — the 15+ cast strategy is FOCUS MODE. This
+item is now a BUILD, with its scope settled as follows.
 
-1. **The strategy is undecided.** ALL-16 ("Lane budget: 6–11 lanes is the legible maximum") names THIS item as one of three *candidate* strategies for a 15+ cast — "focus mode, 'others' lane, or per-part lane sets". Focus mode is a branch of that choice, not a settled choice.
-2. **The host surface is unnamed.** "Click a character, dim the rest" is page behaviour, not chart bytes. The served pages live in `taybiz/com_staylorx_www` (doc-6, push = deploy), while this repo's artifact is the byte-identity-gated SVG — and the renderer emits no per-character grouping to target (`alluvial_render/lib/src/engine/vertical_renderer.dart` wraps only `beat-rows`; ribbons are emitted ungrouped). A focus layer therefore needs either a change to those bytes (which breaks the parity gate) or the page repo, which this card does not name.
-3. **The motivating case cannot be tested.** No `anna-karenina` story exists in the store, and the largest current cast is 8 lanes (`hamlet`, `love-actually`, `bridget-jones-s-diary`, `the-big-sick`, `the-wedding-singer`, `you-ve-got-mail`). "Big casts" is unrepresentable today.
+**What to build.** Click a character's lane → that strand stays lit and every other strand
+dims; click again (or a clear control) → back to the full braid.
 
-**Recommended lean (if told to build):** adopt focus mode as the strategy — it preserves the braid's relational reading, which an "others" lane destroys and per-part lane sets fragment — and implement it in the PAGE layer (host JS/CSS dims the non-focused strands) so the SVG bytes and the parity gate stay untouched. That requires naming `com_staylorx_www`'s story template as in-scope.
+**Where it lives — the SITE repo, `taybiz/com_staylorx_www` (IN SCOPE).** The served story
+pages live there (`static/src/stories/story.njk`), and that template already layers clickable
+`.row-hit` anchors over the inline SVG. Focus mode is page-layer JS/CSS. Local clone:
+`~/hermes/projects/staylorx/static`. This is a static-site (Eleventy) change, so it follows
+that repo's edit → `npm run export` → commit `src`/`dist`/`DIST_HASH` → push `main` loop.
+
+**Hard constraint — do NOT change the chart bytes.** The SVG is byte-identity-gated against
+the Python reference, and the renderer emits ribbons UNGROUPED (`alluvial_render/lib/src/engine/vertical_renderer.dart`
+wraps only beat-rows). So a per-character target must be produced page-side (select the
+strands by their lane colour / legend), never by regrouping the SVG or touching the parity
+gate. If per-character targeting genuinely cannot be done page-side, STOP and report it —
+that is a decision, not a change to take unilaterally.
+
+**STEP 0 — the corpus.** This item depends on ALL-83 (a 15+ cast story, Anna Karenina).
+Until that story is in the store AND rendered to a page, there is nothing to test focus
+mode against (today's largest cast is 8 lanes). Build/verify focus mode on the big-cast
+page ALL-83 produces. If ALL-83 is not yet done, reply BLOCKED and stop.
+
+**Done means:** the big-cast story page (from ALL-83) serves a working focus mode — click a
+character dims the others — proved by a rendered-page check (headless browser: assert the
+non-focused strands' opacity/visibility changes and the layout does not shift), the site's
+own export gate green (`_site` == committed `dist`, `DIST_HASH` matches), pushed to `main`
+and the served page read back.
+
+**Supersedes:** the earlier card `t_65f209b9` blocked this as an undecided design; that
+question is now answered (ALL-16), so this note replaces the old "blocked" framing.
 <!-- SECTION:NOTES:END -->
