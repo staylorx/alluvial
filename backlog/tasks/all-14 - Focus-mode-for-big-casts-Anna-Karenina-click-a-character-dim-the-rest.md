@@ -58,4 +58,8 @@ question is now answered (ALL-16), so this note replaces the old "blocked" frami
 `taybiz/com_staylorx_www` is not on the feeder allow-list, and the work is an Eleventy
 build done locally (hermes1) by this repo's owner workflow — do NOT mint it to the windesk
 lane. The item sits gated on ALL-83 so the idle feeder will not pick it up prematurely.
+
+**SEQUENCING (Steve, 2026-12-20):** build this AFTER ALL-83 lands — against the real 15+
+cast page, NOT a shortcut on an existing 8-lane story. The corpus is the point; proving
+focus mode on hamlet and calling it done would skip the case the strategy exists for.
 <!-- SECTION:NOTES:END -->
