@@ -4,8 +4,11 @@ title: 'Focus mode for big casts (Anna Karenina): click a character, dim the res
 status: To Do
 assignee: []
 created_date: '2026-11-08T18:51:00Z'
-labels: ["feature"]
-dependencies: []
+updated_date: '2026-12-20T03:52:24Z'
+labels:
+  - feature
+dependencies:
+  - ALL-16
 ordinal: 14000
 ---
 
