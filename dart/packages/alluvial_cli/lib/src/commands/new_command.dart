@@ -62,8 +62,7 @@ final class NewCommand extends StoreCommand {
       return 1;
     }
 
-    final title =
-        (argResults!['title'] as String?) ?? _titleFromSlug(slug);
+    final title = (argResults!['title'] as String?) ?? _titleFromSlug(slug);
     final story = Story.scaffold(slug: slug, title: title);
 
     // A template that does not pass the store's own gate is a bug in the

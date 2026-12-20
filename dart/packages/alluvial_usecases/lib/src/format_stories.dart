@@ -108,12 +108,17 @@ final class FormatStories {
         continue;
       }
 
-      if (stored.getRight().toNullable()! == intended.getRight().toNullable()!) {
+      if (stored.getRight().toNullable()! ==
+          intended.getRight().toNullable()!) {
         reports.add((key: key, outcome: FormatOutcome.canonical, detail: null));
         continue;
       }
       if (!apply) {
-        reports.add((key: key, outcome: FormatOutcome.wouldWrite, detail: null));
+        reports.add((
+          key: key,
+          outcome: FormatOutcome.wouldWrite,
+          detail: null,
+        ));
         continue;
       }
       // Provisional: a buffered write is not a write that happened. The outcome

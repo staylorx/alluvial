@@ -43,11 +43,9 @@ void storyDatasourceContract({
         await datasource.write('a-sample', document).run();
 
         final stored = await datasource.storedText('a-sample').run();
-        stored
-            .getRight()
-            .toNullable()!
-            .should
-            .be(intended.getRight().toNullable()!);
+        stored.getRight().toNullable()!.should.be(
+          intended.getRight().toNullable()!,
+        );
       },
     );
 
@@ -66,11 +64,9 @@ void storyDatasourceContract({
             .run();
         final stored = await datasource.storedText('a-sample').run();
 
-        stored
-            .getRight()
-            .toNullable()!
-            .should
-            .be(intended.getRight().toNullable()!);
+        stored.getRight().toNullable()!.should.be(
+          intended.getRight().toNullable()!,
+        );
       },
     );
 
@@ -92,9 +88,7 @@ void storyDatasourceContract({
         final datasource = open();
         final first = <String, Object?>{'slug': 'a-sample', 'title': 'First'};
         await datasource.write('a-sample', first).run();
-        final original = (await datasource
-                .rawText('a-sample')
-                .run())
+        final original = (await datasource.rawText('a-sample').run())
             .getRight()
             .toNullable()!;
 
@@ -116,9 +110,9 @@ void storyDatasourceContract({
       'Given a stored key, when null is put back, then the key is gone',
       () async {
         final datasource = open();
-        await datasource
-            .write('a-sample', <String, Object?>{'slug': 'a-sample'})
-            .run();
+        await datasource.write('a-sample', <String, Object?>{
+          'slug': 'a-sample',
+        }).run();
 
         await datasource.writeRaw('a-sample', null).run();
 

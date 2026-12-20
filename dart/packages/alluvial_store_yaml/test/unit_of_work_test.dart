@@ -74,7 +74,8 @@ void main() {
     'title': title,
   };
 
-  String textOf(String slug) => File('${store.path}/$slug.yaml').readAsStringSync();
+  String textOf(String slug) =>
+      File('${store.path}/$slug.yaml').readAsStringSync();
 
   /// Three stories on disk, each with a known original text.
   Future<Map<String, String>> seed() async {
@@ -82,7 +83,9 @@ void main() {
     for (final slug in ['one', 'two', 'three']) {
       await real.write(slug, document(slug, 'Original $slug')).run();
     }
-    return {for (final slug in ['one', 'two', 'three']) slug: textOf(slug)};
+    return {
+      for (final slug in ['one', 'two', 'three']) slug: textOf(slug),
+    };
   }
 
   List<StoryWrite> batchOf(String label) => [
