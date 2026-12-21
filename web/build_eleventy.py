@@ -28,6 +28,8 @@ import story_chart as FC          # noqa: E402
 import stories_yaml as FY          # noqa: E402
 import reorder_chart as RC       # noqa: E402
 import rubric27                  # noqa: E402
+from alluvial_vlib import vribbon  # noqa: E402
+from build_page import lane_rows   # noqa: E402
 
 STORIES = os.path.abspath(os.path.join(HERE, "..", "stories"))
 
@@ -47,6 +49,68 @@ def blurb(film, n_beats, n_lanes):
             "changes. Each beat names the rubric category its shape belongs to, and the "
             "notes under it are computed from the diagram's own geometry, not written "
             "by hand.")
+
+
+# ALL-16: the braid's own legible band is 6-11 lanes. Above it, a cast is read
+# with FOCUS MODE on the page (ALL-14) — click a character, dim the rest — so
+# only a cast that runs past the band gets the per-strand page data.
+FOCUS_MIN_LANES = 12
+
+
+def focus_lanes(spec, H):
+    """Per-strand spotlight geometry for the page's focus mode (ALL-14).
+
+    The renderer draws every ribbon UNGROUPED, so the page cannot pick a
+    character's strands out of the DOM — and the SVG is byte-identity-gated, so
+    it must not be regrouped. What the page CAN be handed is the exact set of
+    ribbons to keep lit: this re-derives the layout the engine used (the same
+    `lane_rows` stacking and the same `vribbon` path) and returns one entry per
+    strand carrying the `d` of every ribbon, stub and terminal it owns. This is
+    page data for stories.json; the chart bytes never move.
+
+    A strand with no ribbon at all (a character present in a single beat, with
+    no stub) is dropped: there is nothing to light, and an empty spotlight would
+    dim the whole chart to no end.
+    """
+    char, order, cols, ys, S = (spec["char"], spec["order"], spec["cols"],
+                                spec["ys"], spec["scale"])
+    rows = lane_rows(spec)
+    origin = spec["origin"]
+    lanes = []
+    for cid in order:
+        name, w_raw, colour = char[cid]
+        w = w_raw * S
+        paths = []
+        for i in range(len(cols) - 1):
+            if cid in rows[i] and cid in rows[i + 1]:
+                paths.append(vribbon(rows[i][cid], ys[i],
+                                     rows[i + 1][cid], ys[i + 1], w))
+        for i, c in enumerate(cols):
+            for (scid, kind, _y) in c.get("stubs", []):
+                if scid != cid:
+                    continue
+                x, y = rows[i][cid], ys[i]
+                if kind == "in":
+                    paths.append(vribbon(x, y - 58, x, y, 2, w))
+                elif kind == "out":
+                    paths.append(vribbon(x, y, x, y + 58, w, 2))
+                elif kind == "break":
+                    paths.append(vribbon(x, y, x, y + 46, w, 2))
+                elif kind == "fade":
+                    drift = 20 if x > origin else -20
+                    paths.append(vribbon(x, y, x + drift, y + 135, w, 2))
+        for i, c in enumerate(cols):
+            term = c.get("terminal")
+            if term and term[0] == cid:
+                x = rows[i - 1][cid]
+                y0 = ys[i - 1]
+                y1 = y0 + (ys[i] - y0) * 0.60
+                paths.append(vribbon(x, y0, x, y1, w, 2))
+        if paths:
+            lanes.append({"id": cid, "name": name, "colour": colour,
+                          "paths": paths})
+    return {"w": spec["W"], "h": H, "lanes": lanes}
+
 
 
 def build(repo):
@@ -71,7 +135,7 @@ def build(repo):
 
         beats = FC.beats_data(film, spec, H, spec.get("beat_hit_half", 78))
         n_lanes = len(spec["order"])
-        entries.append({
+        entry = {
             "slug": slug,
             "title": film["title"],
             "expression": film.get("expression"),
@@ -93,7 +157,12 @@ def build(repo):
             # declares none gets null here, so the page layer has nothing to print
             # — the romcom rubric is never assumed onto a story it doesn't grade.
             "rubric": RUBRIC if FC.rubric_for(film) else None,
-        })
+        }
+        # A cast past the legible band gets the page's focus-mode data: the
+        # per-strand ribbons the page keeps lit while it dims the rest (ALL-14).
+        if n_lanes >= FOCUS_MIN_LANES:
+            entry["focus"] = focus_lanes(spec, H)
+        entries.append(entry)
         # a film with two clocks gets the second chart underneath the braid
         if any(os.path.exists(os.path.join(STORIES, f"{slug}-timechart{ext}"))
                for ext in (".yaml", ".json")):

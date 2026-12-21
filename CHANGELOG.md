@@ -14,6 +14,17 @@ changes — belong here.
 
 ### Added
 
+- **Focus mode on the served story pages** (ALL-14): a cast past the braid's
+  legible band (6–11 lanes) is now read one strand at a time. `web/build_eleventy.py`
+  emits per-strand focus geometry into the site's `stories.json` for any story with
+  `n_lanes >= 12` (today only `anna-karenina`), and the story template in
+  `taybiz/com_staylorx_www` carries a chips row that keeps one character's strand
+  lit while a veil dims the rest. The chart bytes never move: the renderer still
+  draws every ribbon ungrouped, and the veil is a SECOND svg that shares the
+  chart's `viewBox` and is masked with the strand's own ribbon `d` paths — the
+  spotlight is re-derived from the engine (`lane_rows` + `vribbon`) and matches
+  the committed SVG path-for-path. Focus is additive page data, so the default,
+  mini and Ito embeds and all existing stories' bytes are untouched.
 - `chart --variant colour-blind-ito` (ALL-18): the opt-in **Okabe–Ito**
   colour-blind treatment — a SECOND colour-blind mode beside the existing
   `cb_safe`. It is the same treatment (one symbol per strand, a darkness ramp by

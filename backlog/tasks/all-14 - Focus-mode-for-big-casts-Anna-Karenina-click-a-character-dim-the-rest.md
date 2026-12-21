@@ -1,10 +1,10 @@
 ---
 id: ALL-14
 title: 'Focus mode for big casts (Anna Karenina): click a character, dim the rest'
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-11-08T18:51:00Z'
-updated_date: '2026-12-20T06:05:00Z'
+updated_date: '2026-12-21T00:34:00Z'
 labels:
   - feature
 dependencies:
@@ -63,3 +63,21 @@ lane. The item sits gated on ALL-83 so the idle feeder will not pick it up prema
 cast page, NOT a shortcut on an existing 8-lane story. The corpus is the point; proving
 focus mode on hamlet and calling it done would skip the case the strategy exists for.
 <!-- SECTION:NOTES:END -->
+
+## Comments
+
+<!-- COMMENTS:BEGIN -->
+created: 2026-12-21T00:34:00Z
+
+---
+
+SHIPPED 2026-12-20 (card t_f9afe8c6). Focus mode is live on the served big-cast page. web/build_eleventy.py now emits per-strand focus geometry into stories.json for any cast past the legible band (n_lanes >= 12; today only anna-karenina), and the site story page (taybiz/com_staylorx_www) carries a chips row that keeps one strand lit and dims the rest. The chart bytes are untouched and ungrouped: the veil is a SECOND svg sharing the chart viewBox, masked with the strand's own ribbon paths, verified against the committed SVG (13/13 and 29/29 paths byte-identical). Proved in a headless browser: clicking a character dims the others, clicking again or Escape clears, the layout does not shift, and both chart faces (default and Okabe-Ito) align pixel-exact. The site was exported and published (dist + DIST_HASH; the pre-push hook is the release) and the served page read back.
+
+---
+<!-- COMMENTS:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Shipped - focus mode (click a character, dim the rest) is live on the served big-cast story pages; the chart bytes are untouched.
+<!-- SECTION:FINAL_SUMMARY:END -->
