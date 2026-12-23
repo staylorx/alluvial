@@ -4,13 +4,14 @@ title: 'Density mode: one caption line per beat for long works, prose carries de
 status: To Do
 assignee: []
 created_date: '2026-11-08T18:51:00Z'
-updated_date: '2026-12-23T01:33:00Z'
+updated_date: '2026-12-23T20:41:34Z'
 field_updated_at:
-  content: '2026-12-23T01:33:00.385Z'
+  content: '2026-12-23T20:41:34.863Z'
 labels:
   - feature
 dependencies:
   - ALL-83
+  - ALL-82
 ordinal: 17000
 ---
 
@@ -74,4 +75,6 @@ caption to its first line (the veil-of-the-same-viewBox trick ALL-14 already pro
 + `tag` pair shown as prose beside it. That keeps ONE authored shape (two lines) in the store, leaves the
 engine and its gate alone, and puts "one line + prose" in the site repo `taybiz/com_staylorx_www`. Whether
 that is the wanted shape — and what the beat-count threshold is — is the decision.
+
+RULED 2026-12-23 (owner, Steve — "all leans"). **Keep density mode; not retired, and NOT built now — sequenced after ALL-82** (the Python-to-Dart port), as the dependency list now records. When it is built, density mode is a PAGE-layer reading of the existing whole-story SVG (the home ALL-14 used): for a work past a chosen beat-count the page collapses each beat's chart caption to its first line and shows the full `cap` + `tag` pair as prose beside it — ONE authored shape stays in the store (two lines), the byte-identity-gated chart bytes and the reference corpus are not disturbed. The beat-count threshold is decided at build time, not here. No code changed; nothing implemented here.
 <!-- SECTION:NOTES:END -->

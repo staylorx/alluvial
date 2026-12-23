@@ -4,10 +4,14 @@ title: 'Chunked mode for very long works (Anna Karenina: ~8 parts, ~90 beats)'
 status: To Do
 assignee: []
 created_date: '2026-11-08T18:51:00Z'
-updated_date: '2026-12-22T20:26:00Z'
-labels: ["feature"]
+updated_date: '2026-12-23T20:41:34Z'
+field_updated_at:
+  content: '2026-12-23T20:41:34.542Z'
+labels:
+  - feature
 dependencies:
   - ALL-83
+  - ALL-82
 ordinal: 15000
 ---
 
@@ -56,4 +60,6 @@ story's single `order`/`chars` so a strand keeps ONE lane band across all panels
 braid sliced, not per-part lane sets); assemble the panels page-side (one SVG per part stacked
 in a long scroll), emitted through `web/build_eleventy.py` — the same page-layer home ALL-14
 used — so the byte-identity-gated whole-story SVG and its reference corpus are not disturbed.
+
+RULED 2026-12-23 (owner, Steve — "all leans"). **Keep chunked mode; not retired, and NOT built now — it is sequenced after ALL-82** (port the repo's Python tooling to Dart and delete Python), and the dependency list now says so. Reason: a rendering feature landed in the Python engine ahead of that port would be written twice and then re-ported. When ALL-82 is Done the idle feeder may pick this item; the build contract is this note's RECOMMENDATION above — a `parts:` array on the story document (each part its own <=13 beats, sharing the story's single `order`/`chars` so a strand keeps ONE lane band across every panel), panels assembled page-side as one SVG per part in a long scroll through `web/build_eleventy.py` — which leaves the byte-identity-gated whole-story SVG and the reference corpus untouched. No code changed; nothing implemented here.
 <!-- SECTION:NOTES:END -->

@@ -4,13 +4,14 @@ title: Time-proportional row spacing where the data has real gaps (novel chapter
 status: To Do
 assignee: []
 created_date: '2026-11-08T18:51:00Z'
-updated_date: '2026-12-23T05:45:37Z'
+updated_date: '2026-12-23T20:41:34Z'
 field_updated_at:
-  content: '2026-12-23T05:45:37.041Z'
+  content: '2026-12-23T20:41:34.222Z'
 labels:
   - feature
 dependencies: []
 ordinal: 25000
+deferred_until: '2027-03-01'
 ---
 
 ## Description
@@ -81,4 +82,6 @@ pitch by cumulative elapsed time, with the near-instant clamp a named constant (
 `x_positions`' `tight`/`instant`). Both engines change together and the corpus is regenerated only
 for stories that opt in. That the time unit, the clamp value and the surface are the decision is the
 whole point of the block.
+
+RULED 2026-12-23 (owner, Steve — "all leans"). **Parked, not built and not retired:** the feature waits until a work whose data actually HAS real time gaps exists. Nothing in the store does — `loc` is free prose and the dated chapters / film runtime marks live in the legacy scripts the port retires — so the item's own RECOMMENDATION (an OPTIONAL numeric per-beat time, ABSENT by default so existing stories stay byte-identical; time unit, clamp value and surface all decided then) has no corpus to be worth building against. The frontmatter now carries `deferred_until: 2027-03-01`, so the feeder skips it; unpark it EARLY if a gap-bearing story lands before then, and do not build it from this note — the time unit, the clamp and the surface are still undecided. No code changed; nothing implemented here.
 <!-- SECTION:NOTES:END -->
