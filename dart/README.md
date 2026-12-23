@@ -15,7 +15,7 @@ deliberately absent, and the open questions.
 | `packages/alluvial_store_yaml/` | The folder-of-YAML store: the datasource, the writer, and the emission tool. |
 | `packages/alluvial_store_memory/` | The in-memory store, for tests and dry runs. |
 | `packages/alluvial_testing/` | The repository contract suite every store adapter must pass. |
-| `packages/alluvial_render/` | The SVG engines: the braid chart, the two-clock chart, and the builder that lays a story out. |
+| `packages/alluvial_render/` | The SVG engines: the braid chart, the two-clock chart, and the builder that lays a story out — plus the page builder that wraps the braid in one self-contained HTML page. |
 | `packages/alluvial_cli/` | The command line and the `alluvial` binary. |
 
 ## Running
@@ -37,6 +37,7 @@ dart run bin/alluvial.dart list --store ../../../stories
 dart run bin/alluvial.dart timeline when-harry-met-sally --store ../../../stories --output text
 dart run bin/alluvial.dart chart when-harry-met-sally --store ../../../stories --out /tmp/whms.svg
 dart run bin/alluvial.dart note when-harry-met-sally --store ../../../stories --out /tmp/whms.md
+dart run bin/alluvial.dart page when-harry-met-sally --store ../../../stories --out /tmp/whms.html
 dart run bin/alluvial.dart chart --out-dir /tmp/charts --store ../../../stories
 
 # the artifact an agent drives (tens of ms a call, not a compile each time)

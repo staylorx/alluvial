@@ -9,6 +9,7 @@ import 'commands/format_command.dart';
 import 'commands/list_command.dart';
 import 'commands/new_command.dart';
 import 'commands/note_command.dart';
+import 'commands/page_command.dart';
 import 'commands/roundtrip_command.dart';
 import 'commands/show_command.dart';
 import 'commands/timeline_command.dart';
@@ -76,6 +77,7 @@ final class AlluvialCli {
         ..addCommand(NewCommand(_repository))
         ..addCommand(NoteCommand(_repository))
         ..addCommand(ChartCommand(_repository))
+        ..addCommand(PageCommand(_repository))
         ..addCommand(VersionCommand(alluvialVersion));
 
   bool _unknownVerb(CommandRunner<int> runner, List<String> args) {

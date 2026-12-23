@@ -22,6 +22,7 @@ because the primary caller is an agent.
 | `chart <key> [--out f] [--svg]` | draw the story as an SVG, or `--out-dir <d>` for every story in the store |
 | `note <key> [--out f] [--stdout] [--promote] [--force]` | render the story as an editable Markdown note carrying a `note_hash` guard; `--promote` writes an edited note back into the store |
 | `note --check` / `note --out-dir <d>` | re-derive every story through a note and report what moved, or write a note for every story |
+| `page <key> [--out f] [--stdout]` | build the self-contained chart page: the braid inlined with its colour-blind face and the mini-map, every beat a link, the rubric quoted as text; `--out-dir <d>` for every braid story |
 | `version` | what is running, as JSON |
 
 `chart` takes `--variant braid\|colour-blind\|colour-blind-ito\|mini\|two-clock`. The

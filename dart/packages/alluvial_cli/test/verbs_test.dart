@@ -594,4 +594,53 @@ void main() {
       result.exitCode.should.be(64);
     },
   );
+
+  test(
+    'Given the page verb, when driven, then it builds the standalone page',
+    () async {
+      final out = File('${store.path}/a-sample.html');
+      final result = await drive([
+        'page',
+        'a-sample',
+        '--store',
+        store.path,
+        '--out',
+        out.path,
+        '--output',
+        'json',
+      ]);
+
+      result.exitCode.should.be(0);
+      final answer = jsonOf(result);
+      answer['beats'].should.be(6);
+      answer['svg_tags'].should.be(3);
+      answer['beat_links'].should.be(18);
+      out.existsSync().should.be(true);
+      out.readAsStringSync().should.contain('<!doctype html>');
+    },
+  );
+
+  test(
+    'Given the page verb with --stdout, when driven, then the page prints alone',
+    () async {
+      final result = await drive([
+        'page',
+        'a-sample',
+        '--store',
+        store.path,
+        '--stdout',
+      ]);
+
+      result.exitCode.should.be(0);
+      (result.stdout as String).should.contain('<!doctype html>');
+    },
+  );
+
+  test(
+    'Given no key and no flag, when paged, then it is a usage error',
+    () async {
+      final result = await drive(['page', '--store', store.path]);
+      result.exitCode.should.be(64);
+    },
+  );
 }

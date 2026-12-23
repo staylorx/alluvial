@@ -14,6 +14,27 @@ changes — belong here.
 
 ### Added
 
+- **The web page builder** (ALL-61): `alluvial page <key> [--out f] [--stdout]`
+  builds the story's self-contained chart page — one HTML file with the braid
+  inlined three ways (the full chart with clickable beat rows, the same chart in
+  colour-blind mode, and a compact pinned mini-map), every beat a real link and
+  an article whose *what changes* line is DERIVED from the lane geometry, and the
+  story's rubric quoted as text under each beat that earns a category. It is the
+  port of the repo's Python `web/build_page.py`; the chart bytes come from the
+  same byte-gated renderers `alluvial chart` uses — `renderStoryPage` lives in
+  `alluvial_render`, beside the engines it composes, and the engine already
+  exposed the layout `laneX` "for pages" — so the page and the SVG cannot
+  disagree. The page builder draws a braid only: a two-clock story has no braid,
+  so asking for its page is a usage error (exit 64). A story that declares no
+  rubric (`hamlet`, `anna-karenina`) carries no rubric text anywhere, the rule the
+  store already keeps; the rubrics' wording is quoted verbatim from the draft
+  (`romcom-27` today), never paraphrased on the page. `--out-dir <d>` builds a
+  page for every braid story (32 today; the 5 timecharts are skipped). Over the
+  store, `27-dresses` reproduces the committed `web/27-dresses.html` structure
+  exactly — 3 inlined SVGs, 33 clickable beat rows, 22 hit rows, 11 beat
+  articles, the full rubric sheet — the only textual differences being the
+  store's own `title_block` / `title_notes`, which the page honours over the
+  Python demo module's built-in wording.
 - **The note ↔ data loop** (ALL-60): `alluvial note <key>` renders a story's
   stored document as an editable Markdown note and reads an edited one back.
   The document is drawn as a cast table and per-beat bullets (`at`, `on screen`,
