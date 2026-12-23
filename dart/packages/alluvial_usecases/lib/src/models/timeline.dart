@@ -13,6 +13,7 @@ final class TimelineBeat extends Equatable {
     required this.parties,
     required this.offPage,
     this.at,
+    this.happenedAt,
     this.caption = const [],
     this.tag,
   });
@@ -35,6 +36,11 @@ final class TimelineBeat extends Equatable {
   /// The stored position string for the beat, e.g. `≈ 45–55 min`.
   final String? at;
 
+  /// The second clock: where a two-clock beat sits in the order things really
+  /// happened, beside its told position in [order]. Null for a story told in
+  /// order — the crossings this exposes ARE the point of a two-clock chart.
+  final int? happenedAt;
+
   /// The beat's caption lines.
   final List<String> caption;
 
@@ -49,6 +55,7 @@ final class TimelineBeat extends Equatable {
     parties,
     offPage,
     at,
+    happenedAt,
     caption,
     tag,
   ];

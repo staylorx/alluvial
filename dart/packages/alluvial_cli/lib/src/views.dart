@@ -104,6 +104,7 @@ Map<String, Object?> timelineJson(Timeline timeline) => {
         'id': beat.id,
         'name': beat.name,
         'at': beat.at,
+        if (beat.happenedAt != null) 'happened': beat.happenedAt,
         'cap': beat.caption,
         'tag': beat.tag,
         'parties': [
@@ -198,7 +199,8 @@ String timelineText(Timeline timeline) {
   ];
   for (final beat in timeline.beats) {
     lines.add(
-      '${beat.order}. ${beat.name}${beat.at == null ? '' : '  ${beat.at}'}',
+      '${beat.order}. ${beat.name}${beat.at == null ? '' : '  ${beat.at}'}'
+      '${beat.happenedAt == null ? '' : '  (happened ${beat.happenedAt})'}',
     );
     for (final party in beat.parties) {
       lines.add(

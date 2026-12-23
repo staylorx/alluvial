@@ -122,6 +122,31 @@ void main() {
       final first = beats.first as Map<String, Object?>;
       (first['parties']! as List).length.should.be(1);
       (first['off_page']! as List).should.beEmpty();
+      first.containsKey('happened').should.be(false);
+    },
+  );
+
+  test(
+    'Given a two-clock story, when laid out, then the timeline exposes its second clock',
+    () async {
+      await FolderStoryRepository(
+        datasource: YamlFolderDatasource(directory: store.path),
+      ).save(twoClockStory(), key: 'a-chop');
+
+      final result = await drive([
+        'timeline',
+        'a-chop',
+        '--store',
+        store.path,
+        '--output',
+        'json',
+      ]);
+
+      result.exitCode.should.be(0);
+      final beats = jsonOf(result)['beats']! as List;
+      beats.map((beat) => (beat as Map<String, Object?>)['happened']).should.be(
+        [1, 3, 2, 4, 6, 5],
+      );
     },
   );
 

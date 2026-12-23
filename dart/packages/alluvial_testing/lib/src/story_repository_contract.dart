@@ -227,6 +227,79 @@ Story sampleStory() => const Story(
   ],
 );
 
+/// A two-clock story: the same scenes in told order (`order`) and in the order
+/// they happened (`happenedAt`), so a view can be checked for carrying both
+/// clocks. Small, but the crossings are real: scenes 2/3 and 5/6 swap.
+Story twoClockStory() => const Story(
+  slug: 'a-chop',
+  title: 'A Chop',
+  shape: StoryShape.twoClock,
+  year: 2000,
+  characters: [
+    Character(id: 'helen', name: 'Helen', kind: EntityKind.person),
+    Character(id: 'miss', name: 'Misses', kind: EntityKind.person),
+  ],
+  laneOrder: ['helen', 'miss'],
+  beats: [
+    Beat(
+      id: 's1',
+      name: 'ONE',
+      kind: BeatKind.scene,
+      order: 1,
+      happenedAt: 1,
+      threadId: 'helen',
+    ),
+    Beat(
+      id: 's2',
+      name: 'TWO',
+      kind: BeatKind.scene,
+      order: 2,
+      happenedAt: 3,
+      threadId: 'miss',
+    ),
+    Beat(
+      id: 's3',
+      name: 'THREE',
+      kind: BeatKind.scene,
+      order: 3,
+      happenedAt: 2,
+      threadId: 'helen',
+    ),
+    Beat(
+      id: 's4',
+      name: 'FOUR',
+      kind: BeatKind.scene,
+      order: 4,
+      happenedAt: 4,
+      threadId: 'miss',
+    ),
+    Beat(
+      id: 's5',
+      name: 'FIVE',
+      kind: BeatKind.scene,
+      order: 5,
+      happenedAt: 6,
+      threadId: 'helen',
+    ),
+    Beat(
+      id: 's6',
+      name: 'SIX',
+      kind: BeatKind.scene,
+      order: 6,
+      happenedAt: 5,
+      threadId: 'miss',
+    ),
+  ],
+  appearances: [
+    Appearance(characterId: 'helen', beatId: 's1', order: 1, party: 0),
+    Appearance(characterId: 'miss', beatId: 's2', order: 1, party: 0),
+    Appearance(characterId: 'helen', beatId: 's3', order: 1, party: 0),
+    Appearance(characterId: 'miss', beatId: 's4', order: 1, party: 0),
+    Appearance(characterId: 'helen', beatId: 's5', order: 1, party: 0),
+    Appearance(characterId: 'miss', beatId: 's6', order: 1, party: 0),
+  ],
+);
+
 /// Test-only conveniences for mutating the sample story.
 extension SampleStoryEdits on Story {
   /// The same story under a different title.

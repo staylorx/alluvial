@@ -31,6 +31,7 @@ final class StoryTimeline {
           id: beat.id,
           name: beat.name,
           at: beat.at,
+          happenedAt: beat.happenedAt,
           caption: beat.caption,
           tag: beat.tag,
           parties: [

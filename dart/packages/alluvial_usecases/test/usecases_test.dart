@@ -192,6 +192,20 @@ void main() {
           'sam',
         ]);
         first.offPage.should.beEmpty();
+        first.happenedAt.should.beNull();
+      },
+    );
+
+    test(
+      'Given a two-clock story, when laid out, then each beat carries its second clock',
+      () async {
+        await repository.save(twoClockStory(), key: 'a-chop');
+
+        final result = await StoryTimeline(repository).call(slug: 'a-chop');
+
+        final timeline = result.getRight().toNullable()!;
+        timeline.beats.map((b) => b.order).should.be([1, 2, 3, 4, 5, 6]);
+        timeline.beats.map((b) => b.happenedAt).should.be([1, 3, 2, 4, 6, 5]);
       },
     );
 

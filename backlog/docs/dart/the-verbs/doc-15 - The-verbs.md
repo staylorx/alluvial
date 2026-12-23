@@ -1,11 +1,10 @@
 ---
 id: doc-15
 title: The verbs
-type: other
 created_date: '2026-11-08T18:54:00Z'
+updated_date: '2026-12-23T16:38:50Z'
+type: other
 ---
-
-
 ## The verbs
 
 `alluvial <verb> --store <dir> [--output json|text]`, JSON on stdout by default
@@ -16,7 +15,7 @@ because the primary caller is an agent.
 | `list` | every story, summarised, with its key, shape, counts, and any decode problem |
 | `show <key>` | one story: `chars`, `beats`, `appearances` as separate collections |
 | `validate [key...]` | the schema and authored limits; exit 1 if any story has an error |
-| `timeline <key>` | beat by beat: parties in sequence, and who is off page |
+| `timeline <key>` | beat by beat: parties in sequence, who is off page, and — for a two-clock story — each beat's second clock (`happened`) beside its told position |
 | `roundtrip [key...]` | read → encode → decode and report what moved, per story |
 | `format [key...] [--apply]` | write the canonical form; dry run unless `--apply`; refuses a story with errors |
 | `chart <key> [--out f] [--svg]` | draw the story as an SVG, or `--out-dir <d>` for every story in the store |

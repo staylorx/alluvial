@@ -202,6 +202,15 @@ changes — belong here.
 
 ### Fixed
 
+- The `alluvial timeline` view now exposes a two-clock story's second clock
+  (ALL-65). Every scene already carries `happened` — its position in the order
+  things really happened — beside its told position, and `show` served it, but
+  the `timeline` verb dropped it, so the crossings that ARE the point of a
+  two-clock chart (the film's cuts between its two lives) were invisible. The
+  `TimelineBeat` model now carries `happenedAt`; the JSON face adds `happened`
+  on any beat that has one (the same key `show` uses) and the text face prints
+  `  (happened N)` beside the told position. A braid story is unchanged — its
+  beats have no second clock, so both the key and the suffix are absent.
 - The Dart builder printed the rubric note — "Each beat names the rubric category
   its shape belongs to." — for any story without `title_notes`, where the Python
   reference prints it only for a story that **declares a rubric**. Every braid in
