@@ -43,12 +43,26 @@ RUBRIC = {
 
 
 def blurb(film, n_beats, n_lanes):
+    """The page's one-line summary.
+
+    The default names the rubric only for a story the rubric actually grades
+    (`rubric_for`): the romcom rubric is a property of the story being graded,
+    never of the store, so an ungraded story must not inherit its wording
+    (ALL-78). The guard is latent today — every ungraded story carries its own
+    `blurb` — but the default must not mint the assumption.
+    """
     if film.get("blurb"):
         return film["blurb"]
-    return (f"{n_beats} beats, {n_lanes} lanes. Who is with whom, and the moment it "
-            "changes. Each beat names the rubric category its shape belongs to, and the "
-            "notes under it are computed from the diagram's own geometry, not written "
-            "by hand.")
+    text = (f"{n_beats} beats, {n_lanes} lanes. Who is with whom, and the moment it "
+            "changes. ")
+    if FC.rubric_for(film):
+        text += ("Each beat names the rubric category its shape belongs to, and the "
+                 "notes under it are computed from the diagram's own geometry, not "
+                 "written by hand.")
+    else:
+        text += ("The notes under each beat are computed from the diagram's own "
+                 "geometry, not written by hand.")
+    return text
 
 
 # ALL-16: the braid's own legible band is 6-11 lanes. Above it, a cast is read

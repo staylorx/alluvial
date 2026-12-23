@@ -202,6 +202,23 @@ changes — belong here.
 
 ### Fixed
 
+- The story page honors a null rubric (ALL-78). The SERVED page already did:
+  on the live site `hamlet` (a play) reads "A play · 13 beats · 8 lanes" with no
+  score, carries no rubric sheet, and renders its acts-and-scenes anchors — the
+  rubricsheet, the score and the per-beat lines are guarded by the site
+  template's `{% if story.rubric %}` / `{% if story.score %}`, landed with the
+  `/stories/` rename as the item anticipated. Two writers in THIS repo still
+  minted the romcom rubric for a story that declares none: `web/build_eleventy.py`'s
+  default blurb ("Each beat names the rubric category its shape belongs to…"),
+  which the site page prints for any ungraded story without its own `blurb`, and
+  the standalone page's kicker, which promised "the rubric text under it is the
+  rubric's own wording" with no rubric under the beats. Both now follow the
+  story's DECLARED rubric (`rubric_for` / `rubricId`). The guard is latent — every
+  ungraded story carries its own `blurb`, and the standalone page is not the
+  served template — so nothing served moves: regenerating `stories.json` and all
+  64 chart embeds is byte-identical to the committed site, and the page builder's
+  `27-dresses` output is unchanged (the graded kicker text is byte-for-byte the
+  same).
 - The `alluvial timeline` view now exposes a two-clock story's second clock
   (ALL-65). Every scene already carries `happened` — its position in the order
   things really happened — beside its told position, and `show` served it, but

@@ -81,8 +81,13 @@ void main() {
         _count(html, 'class="beat-link"').should.be(story.beats.length * 3);
         _count(html, 'class="row-hit"').should.be(story.beats.length * 2);
         _count(html, '<article id=').should.be(story.beats.length);
-        // No rubric is declared, so no rubric sheet is carried.
+        // No rubric is declared, so no rubric sheet is carried, and the kicker
+        // must not promise rubric text the story has none of (ALL-78).
         _count(html, 'class="rubricsheet"').should.be(0);
+        html.should.contain(
+          'the <em>what changes</em> line is computed from the lane geometry.</p>',
+        );
+        _count(html, "text under it is the rubric's own wording").should.be(0);
       },
     );
 
@@ -94,6 +99,8 @@ void main() {
 
         _count(html, 'class="rubricsheet"').should.be(1);
         html.should.contain('Mindy Kaling');
+        // A graded story keeps the rubric sentence in the kicker (ALL-78).
+        html.should.contain("text under it is the rubric's own wording");
         html.should.contain('<dt>Chemistry <span class="rpts">10</span>');
         // The category under beat 1 is the rubric's own wording.
         html.should.contain('<span class="rname">Meet-cute</span>');

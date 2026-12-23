@@ -46,6 +46,16 @@ String renderStoryPage(Story story) {
   final articles = _articles(story, spec, rows, categories);
   final rubricSheet = categories == null ? '' : _rubricSheet(categories);
 
+  // The kicker promises the rubric line only when the story DECLARES a rubric: an
+  // ungraded story carries no rubric text under its beats, so the sentence is
+  // dropped rather than asserted (ALL-78).
+  final kicker = categories == null
+      ? '''      <p class="kicker" style="margin-bottom:1.4rem">each beat below is a link target &mdash;
+        the <em>what changes</em> line is computed from the lane geometry.</p>'''
+      : '''      <p class="kicker" style="margin-bottom:1.4rem">each beat below is a link target &mdash;
+        the <em>what changes</em> line is computed from the lane geometry, and the rubric
+        text under it is the rubric's own wording</p>''';
+
   return '''<!doctype html>
 <html lang="en">
 <head>
@@ -147,9 +157,7 @@ String renderStoryPage(Story story) {
         $hitsMini</div>
     </div>
     <div class="beats">
-      <p class="kicker" style="margin-bottom:1.4rem">each beat below is a link target &mdash;
-        the <em>what changes</em> line is computed from the lane geometry, and the rubric
-        text under it is the rubric's own wording</p>
+$kicker
 $articles
     </div>
 $rubricSheet  </section>
