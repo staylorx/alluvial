@@ -469,4 +469,129 @@ void main() {
       out.should.contain('lanes: Lea, Sam');
     },
   );
+
+  test(
+    'Given a story, when noted, then a note with a note_hash lands where asked',
+    () async {
+      final out = File('${store.path}/a-sample.md');
+      final result = await drive([
+        'note',
+        'a-sample',
+        '--store',
+        store.path,
+        '--out',
+        out.path,
+        '--output',
+        'json',
+      ]);
+
+      result.exitCode.should.be(0);
+      final text = out.readAsStringSync();
+      text.should.contain('note_hash:');
+      text.should.contain('- **on screen:**');
+      jsonOf(result)['note_hash'].should.not.beNull();
+    },
+  );
+
+  test(
+    'Given a note with a hand edit, when regenerated, then it is refused',
+    () async {
+      final out = File('${store.path}/a-sample.md');
+      await drive([
+        'note',
+        'a-sample',
+        '--store',
+        store.path,
+        '--out',
+        out.path,
+      ]);
+      final edited = '${out.readAsStringSync()}\nstray prose\n';
+      out.writeAsStringSync(edited);
+
+      final result = await drive([
+        'note',
+        'a-sample',
+        '--store',
+        store.path,
+        '--out',
+        out.path,
+        '--output',
+        'json',
+      ]);
+
+      result.exitCode.should.be(1);
+      (jsonOf(result)['refused']! as String).should.contain('hand edits');
+      out.readAsStringSync().should.be(edited);
+    },
+  );
+
+  test(
+    'Given a note with an edited machine field, when promoted, then the store changes and stays canonical',
+    () async {
+      final out = File('${store.path}/a-sample.md');
+      await drive([
+        'note',
+        'a-sample',
+        '--store',
+        store.path,
+        '--out',
+        out.path,
+      ]);
+      out.writeAsStringSync(
+        out.readAsStringSync().replaceFirst('first line', 'first line edited'),
+      );
+
+      final promoted = await drive([
+        'note',
+        'a-sample',
+        '--store',
+        store.path,
+        '--out',
+        out.path,
+        '--promote',
+      ]);
+
+      promoted.exitCode.should.be(0);
+      File(
+        '${store.path}/a-sample.yaml',
+      ).readAsStringSync().should.contain('first line edited');
+
+      final formatted = await drive([
+        'format',
+        '--store',
+        store.path,
+        '--output',
+        'json',
+      ]);
+      formatted.exitCode.should.be(0);
+      jsonOf(formatted)['canonical'].should.be(1);
+    },
+  );
+
+  test(
+    'Given the check flag, when driven, then the store round-trips through notes',
+    () async {
+      final result = await drive([
+        'note',
+        '--check',
+        '--store',
+        store.path,
+        '--output',
+        'json',
+      ]);
+
+      result.exitCode.should.be(0);
+      final answer = jsonOf(result);
+      answer['count'].should.be(1);
+      answer['differing'].should.be(0);
+    },
+  );
+
+  test(
+    'Given no key and no flag, when noted, then it is a usage error',
+    () async {
+      final result = await drive(['note', '--store', store.path]);
+      result.exitCode.should.be(64);
+    },
+  );
 }

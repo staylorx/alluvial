@@ -14,6 +14,26 @@ changes — belong here.
 
 ### Added
 
+- **The note ↔ data loop** (ALL-60): `alluvial note <key>` renders a story's
+  stored document as an editable Markdown note and reads an edited one back.
+  The document is drawn as a cast table and per-beat bullets (`at`, `on screen`,
+  `off page`, `entering`/`exiting`, `rubric`, `caption`, `tag`), and the note
+  carries a `note_hash` over its editable half — the MD5 of everything after the
+  frontmatter — so regenerating a note that has been hand-edited is REFUSED
+  rather than clobbered (`--force` overrides; `--promote` writes the edited note
+  back into the store through the canonical writer, so the store-format gate
+  holds). This is the port of the repo's Python `scripts/story_note.py` /
+  `scripts/note_to_json.py`, retargeted from the removed `stories/*.json` store
+  at the `stories/*.yaml` store the CLI owns; the guard's contract (md5 of the
+  note body, refusal on mismatch, `--force`) is carried from the recovered
+  implementation. Free prose (the notes lines and section 5) is never parsed, so
+  note-taking cannot break a story, and a story the note cannot round-trip
+  losslessly (a hand-tuned `groups` layout, a `blurb`) is SKIPPED with its
+  reason rather than written partly. `alluvial note --check` re-derives every
+  story through a note and reports any that moved: over the whole store, 32
+  stories, 0 differing, 3 skipped (the fields a note does not show). The MD5 is
+  implemented in `alluvial_domain` — no new dependency, the boundary gate stays
+  as it is — and pinned by the RFC 1321 vectors.
 - **Focus mode on the served story pages** (ALL-14): a cast past the braid's
   legible band (6–11 lanes) is now read one strand at a time. `web/build_eleventy.py`
   emits per-strand focus geometry into the site's `stories.json` for any story with

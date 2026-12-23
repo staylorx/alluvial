@@ -36,6 +36,7 @@ cd packages/alluvial_cli
 dart run bin/alluvial.dart list --store ../../../stories
 dart run bin/alluvial.dart timeline when-harry-met-sally --store ../../../stories --output text
 dart run bin/alluvial.dart chart when-harry-met-sally --store ../../../stories --out /tmp/whms.svg
+dart run bin/alluvial.dart note when-harry-met-sally --store ../../../stories --out /tmp/whms.md
 dart run bin/alluvial.dart chart --out-dir /tmp/charts --store ../../../stories
 
 # the artifact an agent drives (tens of ms a call, not a compile each time)

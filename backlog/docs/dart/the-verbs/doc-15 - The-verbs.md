@@ -20,6 +20,8 @@ because the primary caller is an agent.
 | `roundtrip [key...]` | read → encode → decode and report what moved, per story |
 | `format [key...] [--apply]` | write the canonical form; dry run unless `--apply`; refuses a story with errors |
 | `chart <key> [--out f] [--svg]` | draw the story as an SVG, or `--out-dir <d>` for every story in the store |
+| `note <key> [--out f] [--stdout] [--promote] [--force]` | render the story as an editable Markdown note carrying a `note_hash` guard; `--promote` writes an edited note back into the store |
+| `note --check` / `note --out-dir <d>` | re-derive every story through a note and report what moved, or write a note for every story |
 | `version` | what is running, as JSON |
 
 `chart` takes `--variant braid\|colour-blind\|colour-blind-ito\|mini\|two-clock`. The

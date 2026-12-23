@@ -1,16 +1,21 @@
 ---
 id: ALL-60
 title: The note ↔ data loop
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-11-08T18:52:00Z'
-updated_date: '2026-12-23T09:21:33Z'
+updated_date: '2026-12-23T09:47:56Z'
 field_updated_at:
-  content: '2026-12-23T09:21:33.961Z'
+  content: '2026-12-23T09:47:56.575Z'
+  status: '2026-12-23T09:47:56.575Z'
 labels:
   - feature
 dependencies: []
 ordinal: 60000
+workflow_history:
+  - at: '2026-12-23T09:47:56Z'
+    from: To Do
+    status: Done
 ---
 
 ## Description
@@ -72,4 +77,41 @@ through the store's canonical writer (`alluvial format`'s path) so the store-for
 Ship it as `alluvial note <key>` / `alluvial note <key> --apply` in `alluvial_cli`, with the
 note shape re-derived against the YAML fields (drop the stale `chart_path`/`data_source`
 lines). This is a design one would implement after the decision, not a branch to take now.
+
+DONE (2026-12-23, card t_242471b2) — the loop is ported, gated and on main.
+
+The block was over-cautious and the dispatcher corrected it, correctly. The
+note-body hash guard was NOT missing: it exists verbatim in the pre-rename
+working copy's compiled module (`scripts/__pycache__/film_note.cpython-311.pyc`,
+compiled 2026-09-11) — the rename commit `9947521` committed an older JSON-only
+`film_note.py`/`story_note.py` and dropped the guard from SOURCE, which is why a
+grep of the tree finds nothing. Recovered contract: `body_hash(text)` = MD5 of
+everything after the frontmatter ("the note's editable half"); `render()` appends
+`note_hash: <digest>`; on regeneration a stored-vs-body mismatch is REFUSED with
+`note has hand edits — promote them or pass --force`; `--force` overrides. And
+"port or not" is already ruled: ALL-82 ("a dart shop always") lists
+`scripts/story_note.py` and `scripts/note_to_json.py` by name — port each to a
+Dart tool or delete if obsolete — so the loop is a PORT, not an open decision.
+
+Shipped (source is the artifact; this is a pure-Dart workspace, `publish_to:
+none`). `alluvial note <key>` renders a story's stored document as an editable
+Markdown note (frontmatter + cast table + `### n · BEAT` bullets) and reads an
+edited one back (`--promote`), writing the store through the canonical writer so
+the store-format gate holds; the hash guard refuses a regeneration of a
+hand-edited note unless `--force`; `alluvial note --check` re-derives every story
+through a note and reports any that moved; `--out-dir` writes a note for every
+story. `StoryNote` (render / parse / bodyHash / storedHash / unsupportedReason)
+and a boundary-clean MD5 live in `alluvial_domain` (no new dependency — the
+`dart_arch_test` boundary gate is untouched; the MD5 is pinned by the RFC 1321
+vectors); the verb is `alluvial_cli`.
+
+Retargeted from the removed `stories/*.json` store at the `stories/*.yaml` store
+the CLI owns. A story the note cannot round-trip losslessly is SKIPPED with its
+reason, never written partly — over the whole store: 32 stories, 0 differing, 3
+skipped (`27-dresses`, `anna-karenina`, `hamlet` carry `legend_note` /
+`blurb` / `title_notes`, which the note does not show). Free prose (the notes
+lines and section 5) is never parsed, so note-taking cannot break a story.
+
+Gate green: `melos run gate` (analyze + store-format + every package's suite),
+plus 11 new `alluvial_domain` note tests and 5 new `alluvial_cli` verb tests.
 <!-- SECTION:NOTES:END -->

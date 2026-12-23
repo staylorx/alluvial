@@ -1,8 +1,8 @@
 # alluvial_cli
 
 The `alluvial` command line and the binary an agent drives: `list`, `show`,
-`validate`, `timeline`, `roundtrip`, `format`, `chart`, `version`. JSON on
-stdout by default.
+`validate`, `timeline`, `roundtrip`, `format`, `new`, `note`, `chart`,
+`version`. JSON on stdout by default.
 
 **Error style.** This package presents **plain values**: `AlluvialCli.run`
 answers an exit code — `0` fine, `1` the operation failed, `64` the arguments
