@@ -43,8 +43,9 @@ each scene across, so the crossings are the film's cuts.
 ## Check your work
 
 ```bash
-python3 /home/installer/hermes/projects/alluvial/scripts/verify_stories.py <slug>-timechart
+cd dart
+dart run alluvial_cli:alluvial validate --store ../stories
 ```
 
-The verifier checks the permutation rule, the scene count, thread keys and label
-lengths.
+The validator gates the permutation rule, the scene count, thread keys and
+label lengths; it must report 0 invalid.

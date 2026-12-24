@@ -1,0 +1,177 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="1010" height="2130" viewBox="0 0 1010 2130" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="dots-alt" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d8d2c8"/></pattern>
+<pattern id="cb-alt-henry" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#1b57c4" fill-opacity="0.95"/>
+</pattern>
+<pattern id="cb-alt-lucy" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#d0316a" fill-opacity="0.867"/>
+<path d="M0,9 L9,0" fill="none" stroke="#8e274c" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-alt-daughter" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#6f8f96" fill-opacity="0.617"/>
+<path d="M4.5,1 V8 M1,4.5 H8" fill="none" stroke="#4f6468" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-alt-marlin" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#6e9078" fill-opacity="0.783"/>
+<path d="M0,0 L9,9" fill="none" stroke="#4e6555" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-alt-doug" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#9c6552" fill-opacity="0.7"/>
+<path d="M4.5,4.5 m-1.7,0 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0" fill="none" stroke="#6c493c" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-alt-uyla" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#8d7fa8" fill-opacity="0.533"/>
+<path d="M1,1 L8,8 M8,1 L1,8" fill="none" stroke="#635a74" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-alt-alexa" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#b09a4e" fill-opacity="0.45"/>
+<path d="M4.5,1 V8" fill="none" stroke="#796b3a" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+</defs>
+<rect width="1010" height="2130" fill="#faf7f2"/>
+<rect x="0" y="210.0" width="1010" height="1570.0" fill="url(#dots-alt)" opacity="0.55"/>
+<line x1="70" y1="300.0" x2="545.0" y2="300.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="300.0" x2="556.0" y2="300.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="465.0" x2="545.0" y2="465.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="465.0" x2="556.0" y2="465.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="630.0" x2="545.0" y2="630.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="630.0" x2="556.0" y2="630.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="795.0" x2="545.0" y2="795.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="795.0" x2="556.0" y2="795.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="960.0" x2="545.0" y2="960.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="960.0" x2="556.0" y2="960.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1125.0" x2="545.0" y2="1125.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1125.0" x2="556.0" y2="1125.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1290.0" x2="545.0" y2="1290.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1290.0" x2="556.0" y2="1290.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1455.0" x2="545.0" y2="1455.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1455.0" x2="556.0" y2="1455.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1690.0" x2="545.0" y2="1690.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1690.0" x2="556.0" y2="1690.0" stroke="#ded7cb" stroke-width="1"/>
+<text x="570.0" y="288.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE CAFE</text>
+<text x="570.0" y="316.0" font-size="16" fill="#9a9086">≈ 0–12 min</text>
+<text x="570.0" y="346.0" font-size="16.5" font-style="italic" fill="#7d7568">he only dates tourists, to keep</text>
+<text x="570.0" y="369.0" font-size="16.5" font-style="italic" fill="#7d7568">every morning the same breakfast</text>
+<text x="570.0" y="400.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ MEET-CUTE — an entrance, not a marriage</text>
+<text x="570.0" y="453.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">SHE FORGETS</text>
+<text x="570.0" y="481.0" font-size="16" fill="#9a9086">≈ 12–25 min</text>
+<text x="570.0" y="511.0" font-size="16.5" font-style="italic" fill="#7d7568">the diner owner explains the accident:</text>
+<text x="570.0" y="534.0" font-size="16.5" font-style="italic" fill="#7d7568">her memory resets every night</text>
+<text x="570.0" y="565.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ the premise, stated plainly</text>
+<text x="570.0" y="618.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE VIDEO</text>
+<text x="570.0" y="646.0" font-size="16" fill="#9a9086">≈ 25–38 min</text>
+<text x="570.0" y="676.0" font-size="16.5" font-style="italic" fill="#7d7568">Marlin's tape tells her the truth</text>
+<text x="570.0" y="699.0" font-size="16.5" font-style="italic" fill="#7d7568">before Henry can; she keeps meeting him</text>
+<text x="570.0" y="730.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ the film's real engine</text>
+<text x="570.0" y="783.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">FIRST DATES, REPEATED</text>
+<text x="570.0" y="811.0" font-size="16" fill="#9a9086">≈ 38–50 min</text>
+<text x="570.0" y="841.0" font-size="16.5" font-style="italic" fill="#7d7568">he stages a new 'chance' meeting</text>
+<text x="570.0" y="864.0" font-size="16.5" font-style="italic" fill="#7d7568">every single day, and it works</text>
+<text x="570.0" y="895.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ chemistry, second gear</text>
+<text x="570.0" y="948.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE JOURNAL</text>
+<text x="570.0" y="976.0" font-size="16" fill="#9a9086">≈ 50–62 min</text>
+<text x="570.0" y="1006.0" font-size="16.5" font-style="italic" fill="#7d7568">she has been recording him all along;</text>
+<text x="570.0" y="1029.0" font-size="16.5" font-style="italic" fill="#7d7568">he asks her to burn it</text>
+<text x="570.0" y="1060.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ the honest cost</text>
+<text x="570.0" y="1113.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE TAPE GOES</text>
+<text x="570.0" y="1141.0" font-size="16" fill="#9a9086">≈ 62–72 min</text>
+<text x="570.0" y="1171.0" font-size="16.5" font-style="italic" fill="#7d7568">she finds out the tape was erased</text>
+<text x="570.0" y="1194.0" font-size="16.5" font-style="italic" fill="#7d7568">and decides to keep meeting him</text>
+<text x="570.0" y="1225.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ her choice, not his</text>
+<text x="570.0" y="1278.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">SHE LETS HIM GO</text>
+<text x="570.0" y="1306.0" font-size="16" fill="#9a9086">≈ 72–84 min</text>
+<text x="570.0" y="1336.0" font-size="16.5" font-style="italic" fill="#7d7568">she ends it because she cannot</text>
+<text x="570.0" y="1359.0" font-size="16.5" font-style="italic" fill="#7d7568">give him a life; he leaves Hawaii</text>
+<text x="570.0" y="1390.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BREAKUP — it flows from who she is</text>
+<text x="570.0" y="1443.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE BOAT</text>
+<text x="570.0" y="1471.0" font-size="16" fill="#9a9086">≈ 84–93 min</text>
+<text x="570.0" y="1501.0" font-size="16.5" font-style="italic" fill="#7d7568">he comes back to find she kept</text>
+<text x="570.0" y="1524.0" font-size="16.5" font-style="italic" fill="#7d7568">every one of the fifty days</text>
+<text x="570.0" y="1555.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ GESTURE — the gesture is the return</text>
+<text x="570.0" y="1678.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE WAKE-UP</text>
+<text x="570.0" y="1706.0" font-size="16" fill="#9a9086">the coda</text>
+<text x="570.0" y="1736.0" font-size="16.5" font-style="italic" fill="#7d7568">she wakes up beside him on a boat</text>
+<text x="570.0" y="1759.0" font-size="16.5" font-style="italic" fill="#7d7568">and plays the tape for their daughter</text>
+<text x="570.0" y="1790.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ the 50th date, and the 51st</text>
+<path d="M 106.7 300.0 C 106.7 369.3 106.7 395.7 106.7 465.0 L 124.3 465.0 C 124.3 395.7 124.3 369.3 124.3 300.0 Z" fill="url(#cb-alt-henry)" fill-opacity="1"/>
+<path d="M 106.7 465.0 C 106.7 534.3 97.1 560.7 97.1 630.0 L 114.7 630.0 C 114.7 560.7 124.3 534.3 124.3 465.0 Z" fill="url(#cb-alt-henry)" fill-opacity="1"/>
+<path d="M 97.1 630.0 C 97.1 699.3 97.1 725.7 97.1 795.0 L 114.7 795.0 C 114.7 725.7 114.7 699.3 114.7 630.0 Z" fill="url(#cb-alt-henry)" fill-opacity="1"/>
+<path d="M 97.1 795.0 C 97.1 864.3 97.1 890.7 97.1 960.0 L 114.7 960.0 C 114.7 890.7 114.7 864.3 114.7 795.0 Z" fill="url(#cb-alt-henry)" fill-opacity="1"/>
+<path d="M 97.1 960.0 C 97.1 1029.3 97.1 1055.7 97.1 1125.0 L 114.7 1125.0 C 114.7 1055.7 114.7 1029.3 114.7 960.0 Z" fill="url(#cb-alt-henry)" fill-opacity="1"/>
+<path d="M 97.1 1125.0 C 97.1 1194.3 185.9 1220.7 185.9 1290.0 L 203.5 1290.0 C 203.5 1220.7 114.7 1194.3 114.7 1125.0 Z" fill="url(#cb-alt-henry)" fill-opacity="1"/>
+<path d="M 185.9 1290.0 C 185.9 1359.3 97.1 1385.7 97.1 1455.0 L 114.7 1455.0 C 114.7 1385.7 203.5 1359.3 203.5 1290.0 Z" fill="url(#cb-alt-henry)" fill-opacity="1"/>
+<path d="M 97.1 1455.0 C 97.1 1553.7 91.8 1591.3 91.8 1690.0 L 109.4 1690.0 C 109.4 1591.3 114.7 1553.7 114.7 1455.0 Z" fill="url(#cb-alt-henry)" fill-opacity="1"/>
+<path d="M 215.2 300.0 C 215.2 369.3 201.9 395.7 201.9 465.0 L 218.4 465.0 C 218.4 395.7 231.7 369.3 231.7 300.0 Z" fill="url(#cb-alt-lucy)" fill-opacity="1"/>
+<path d="M 201.9 465.0 C 201.9 534.3 117.4 560.7 117.4 630.0 L 133.9 630.0 C 133.9 560.7 218.4 534.3 218.4 465.0 Z" fill="url(#cb-alt-lucy)" fill-opacity="1"/>
+<path d="M 117.4 630.0 C 117.4 699.3 117.4 725.7 117.4 795.0 L 133.9 795.0 C 133.9 725.7 133.9 699.3 133.9 630.0 Z" fill="url(#cb-alt-lucy)" fill-opacity="1"/>
+<path d="M 117.4 795.0 C 117.4 864.3 117.4 890.7 117.4 960.0 L 133.9 960.0 C 133.9 890.7 133.9 864.3 133.9 795.0 Z" fill="url(#cb-alt-lucy)" fill-opacity="1"/>
+<path d="M 117.4 960.0 C 117.4 1029.3 117.4 1055.7 117.4 1125.0 L 133.9 1125.0 C 133.9 1055.7 133.9 1029.3 133.9 960.0 Z" fill="url(#cb-alt-lucy)" fill-opacity="1"/>
+<path d="M 117.4 1125.0 C 117.4 1194.3 107.2 1220.7 107.2 1290.0 L 123.7 1290.0 C 123.7 1220.7 133.9 1194.3 133.9 1125.0 Z" fill="url(#cb-alt-lucy)" fill-opacity="1"/>
+<path d="M 107.2 1290.0 C 107.2 1359.3 117.4 1385.7 117.4 1455.0 L 133.9 1455.0 C 133.9 1385.7 123.7 1359.3 123.7 1290.0 Z" fill="url(#cb-alt-lucy)" fill-opacity="1"/>
+<path d="M 117.4 1455.0 C 117.4 1553.7 112.2 1591.3 112.2 1690.0 L 128.7 1690.0 C 128.7 1591.3 133.9 1553.7 133.9 1455.0 Z" fill="url(#cb-alt-lucy)" fill-opacity="1"/>
+<path d="M 234.4 300.0 C 234.4 369.3 221.2 395.7 221.2 465.0 L 232.2 465.0 C 232.2 395.7 245.4 369.3 245.4 300.0 Z" fill="url(#cb-alt-marlin)" fill-opacity="1"/>
+<path d="M 221.2 465.0 C 221.2 534.3 276.4 560.7 276.4 630.0 L 287.4 630.0 C 287.4 560.7 232.2 534.3 232.2 465.0 Z" fill="url(#cb-alt-marlin)" fill-opacity="1"/>
+<path d="M 276.4 630.0 C 276.4 699.3 239.0 725.7 239.0 795.0 L 250.0 795.0 C 250.0 725.7 287.4 699.3 287.4 630.0 Z" fill="url(#cb-alt-marlin)" fill-opacity="1"/>
+<path d="M 239.0 795.0 C 239.0 864.3 276.4 890.7 276.4 960.0 L 287.4 960.0 C 287.4 890.7 250.0 864.3 250.0 795.0 Z" fill="url(#cb-alt-marlin)" fill-opacity="1"/>
+<path d="M 276.4 960.0 C 276.4 1029.3 344.4 1055.7 344.4 1125.0 L 355.4 1125.0 C 355.4 1055.7 287.4 1029.3 287.4 960.0 Z" fill="url(#cb-alt-marlin)" fill-opacity="1"/>
+<path d="M 344.4 1125.0 C 344.4 1194.3 268.4 1220.7 268.4 1290.0 L 279.4 1290.0 C 279.4 1220.7 355.4 1194.3 355.4 1125.0 Z" fill="url(#cb-alt-marlin)" fill-opacity="1"/>
+<path d="M 268.4 1290.0 C 268.4 1359.3 276.4 1385.7 276.4 1455.0 L 287.4 1455.0 C 287.4 1385.7 279.4 1359.3 279.4 1290.0 Z" fill="url(#cb-alt-marlin)" fill-opacity="1"/>
+<path d="M 276.4 1455.0 C 276.4 1553.7 302.9 1591.3 302.9 1690.0 L 313.9 1690.0 C 313.9 1591.3 287.4 1553.7 287.4 1455.0 Z" fill="url(#cb-alt-marlin)" fill-opacity="1"/>
+<path d="M 391.8 300.0 C 391.8 369.3 354.1 395.7 354.1 465.0 L 364.0 465.0 C 364.0 395.7 401.7 369.3 401.7 300.0 Z" fill="url(#cb-alt-doug)" fill-opacity="1"/>
+<path d="M 354.1 465.0 C 354.1 534.3 391.8 560.7 391.8 630.0 L 401.7 630.0 C 401.7 560.7 364.0 534.3 364.0 465.0 Z" fill="url(#cb-alt-doug)" fill-opacity="1"/>
+<path d="M 391.8 630.0 C 391.8 699.3 328.6 725.7 328.6 795.0 L 338.5 795.0 C 338.5 725.7 401.7 699.3 401.7 630.0 Z" fill="url(#cb-alt-doug)" fill-opacity="1"/>
+<path d="M 328.6 795.0 C 328.6 864.3 391.8 890.7 391.8 960.0 L 401.7 960.0 C 401.7 890.7 338.5 864.3 338.5 795.0 Z" fill="url(#cb-alt-doug)" fill-opacity="1"/>
+<path d="M 348.2 1290.0 C 348.2 1359.3 391.8 1385.7 391.8 1455.0 L 401.7 1455.0 C 401.7 1385.7 358.1 1359.3 358.1 1290.0 Z" fill="url(#cb-alt-doug)" fill-opacity="1"/>
+<path d="M 391.8 1455.0 C 391.8 1553.7 405.0 1591.3 405.0 1690.0 L 414.9 1690.0 C 414.9 1591.3 401.7 1553.7 401.7 1455.0 Z" fill="url(#cb-alt-doug)" fill-opacity="1"/>
+<text x="115.5" y="63" font-size="24.0" font-weight="700" text-anchor="middle" fill="#1b57c4">Henry</text>
+<text x="223.4" y="63" font-size="23.2" font-weight="700" text-anchor="middle" fill="#d0316a">Lucy</text>
+<text x="239.9" y="99" font-size="19.0" font-weight="700" text-anchor="middle" fill="#6e9078">Marlin</text>
+<text x="396.7" y="58" font-size="18.0" font-weight="700" text-anchor="middle" fill="#9c6552">Doug</text>
+<line x1="115.5" y1="70" x2="115.5" y2="286.0" stroke="#1b57c4" stroke-width="1" opacity="0.28"/>
+<line x1="223.4" y1="70" x2="223.4" y2="286.0" stroke="#d0316a" stroke-width="1" opacity="0.28"/>
+<line x1="239.9" y1="106" x2="239.9" y2="286.0" stroke="#6e9078" stroke-width="1" opacity="0.28"/>
+<line x1="396.7" y1="65" x2="396.7" y2="286.0" stroke="#9c6552" stroke-width="1" opacity="0.28"/>
+<text x="60" y="1840.0" font-size="13" font-weight="700" letter-spacing="1.1" fill="#9a9086">LANES — label size follows strand width, symbol = identity, darkness = weight</text>
+<rect x="60" y="1865" width="18" height="19" rx="2" fill="url(#cb-alt-henry)" fill-opacity="1"/>
+<text x="84" y="1875" font-size="24.0" font-weight="600" fill="#2b2622">Henry</text>
+<rect x="173" y="1865" width="16" height="19" rx="2" fill="url(#cb-alt-lucy)" fill-opacity="1"/>
+<text x="195" y="1874" font-size="23.2" font-weight="600" fill="#2b2622">Lucy</text>
+<rect x="269" y="1862" width="11" height="13" rx="2" fill="url(#cb-alt-daughter)" fill-opacity="1"/>
+<text x="283" y="1868" font-size="15.9" font-weight="600" fill="#2b2622">their girl</text>
+<rect x="394" y="1863" width="11" height="15" rx="2" fill="url(#cb-alt-marlin)" fill-opacity="1"/>
+<text x="411" y="1871" font-size="19.0" font-weight="600" fill="#2b2622">Marlin</text>
+<rect x="497" y="1863" width="11" height="15" rx="2" fill="url(#cb-alt-doug)" fill-opacity="1"/>
+<text x="513" y="1870" font-size="18.0" font-weight="600" fill="#2b2622">Doug</text>
+<rect x="575" y="1862" width="11" height="13" rx="2" fill="url(#cb-alt-uyla)" fill-opacity="1"/>
+<text x="589" y="1868" font-size="15.9" font-weight="600" fill="#2b2622">Ula</text>
+<rect x="638" y="1862" width="11" height="13" rx="2" fill="url(#cb-alt-alexa)" fill-opacity="1"/>
+<text x="652" y="1868" font-size="15.9" font-weight="600" fill="#2b2622">Alexa</text>
+<text x="60" y="1906" font-size="14" font-style="italic" fill="#8b8377">Hatched lane = off-page.</text>
+<g class="beat-rows">
+<rect class="rowmark" id="cbchart-01" data-beat="01" x="0" y="222" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-02" data-beat="02" x="0" y="387" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-03" data-beat="03" x="0" y="552" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-04" data-beat="04" x="0" y="717" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-05" data-beat="05" x="0" y="882" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-06" data-beat="06" x="0" y="1047" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-07" data-beat="07" x="0" y="1212" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-08" data-beat="08" x="0" y="1377" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-09" data-beat="09" x="0" y="1612" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<a class="beat-link" href="#beat-01"><rect class="hit" x="0" y="222" width="1010" height="156" fill="transparent"/><title>THE CAFE</title></a>
+<a class="beat-link" href="#beat-02"><rect class="hit" x="0" y="387" width="1010" height="156" fill="transparent"/><title>SHE FORGETS</title></a>
+<a class="beat-link" href="#beat-03"><rect class="hit" x="0" y="552" width="1010" height="156" fill="transparent"/><title>THE VIDEO</title></a>
+<a class="beat-link" href="#beat-04"><rect class="hit" x="0" y="717" width="1010" height="156" fill="transparent"/><title>FIRST DATES, REPEATED</title></a>
+<a class="beat-link" href="#beat-05"><rect class="hit" x="0" y="882" width="1010" height="156" fill="transparent"/><title>THE JOURNAL</title></a>
+<a class="beat-link" href="#beat-06"><rect class="hit" x="0" y="1047" width="1010" height="156" fill="transparent"/><title>THE TAPE GOES</title></a>
+<a class="beat-link" href="#beat-07"><rect class="hit" x="0" y="1212" width="1010" height="156" fill="transparent"/><title>SHE LETS HIM GO</title></a>
+<a class="beat-link" href="#beat-08"><rect class="hit" x="0" y="1377" width="1010" height="156" fill="transparent"/><title>THE BOAT</title></a>
+<a class="beat-link" href="#beat-09"><rect class="hit" x="0" y="1612" width="1010" height="156" fill="transparent"/><title>THE WAKE-UP</title></a>
+</g>
+<line x1="60" y1="1936.4" x2="950" y2="1936.4" stroke="#ded7cb"/>
+<text x="60" y="1970.4" font-family="Georgia, serif" font-size="31" fill="#22201d">50 First Dates (2004) — the braid</text>
+<text x="60" y="1996.4" font-size="15.5" fill="#6f675c">9 beats, 7 lanes, 99 minutes. Time runs down the page.</text>
+<text x="60" y="2022.4" font-size="14.5" font-style="italic" fill="#9a9086">Row spacing widens before the coda — time passes there.</text>
+<text x="60" y="2048.4" font-size="14.5" font-style="italic" fill="#9a9086">Each beat names the rubric category its shape belongs to.</text>
+<text x="60" y="2074.4" font-size="14.5" font-style="italic" fill="#9a9086">Scored 26/30 on the rubric — the loop is worldbuilding, which is the whole thesis</text>
+<text x="60" y="2100.4" font-size="14.5" font-style="italic" fill="#9a9086">Colour-blind mode: each strand carries its own symbol; the darker the ribbon, the heavier the character. Hue is decoration only.</text>
+</svg>

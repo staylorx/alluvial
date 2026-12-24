@@ -1,0 +1,64 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="560" height="202" viewBox="0 0 560 202" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="dots-mini" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d8d2c8"/></pattern></defs>
+<rect width="560" height="202" fill="#faf7f2"/>
+<rect x="0" y="-64.0" width="560" height="330.0" fill="url(#dots-mini)" opacity="0.55"/>
+<line x1="70" y1="26.0" x2="545.0" y2="26.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="26.0" x2="556.0" y2="26.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="41.0" x2="545.0" y2="41.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="41.0" x2="556.0" y2="41.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="56.0" x2="545.0" y2="56.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="56.0" x2="556.0" y2="56.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="71.0" x2="545.0" y2="71.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="71.0" x2="556.0" y2="71.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="86.0" x2="545.0" y2="86.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="86.0" x2="556.0" y2="86.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="101.0" x2="545.0" y2="101.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="101.0" x2="556.0" y2="101.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="116.0" x2="545.0" y2="116.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="116.0" x2="556.0" y2="116.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="131.0" x2="545.0" y2="131.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="131.0" x2="556.0" y2="131.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="146.0" x2="545.0" y2="146.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="146.0" x2="556.0" y2="146.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="161.0" x2="545.0" y2="161.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="161.0" x2="556.0" y2="161.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="176.0" x2="545.0" y2="176.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="176.0" x2="556.0" y2="176.0" stroke="#ded7cb" stroke-width="1"/>
+<path d="M 210.7 86.0 C 210.7 110.4 213.5 119.6 213.5 144.0 L 215.5 144.0 C 215.5 119.6 218.3 110.4 218.3 86.0 Z" fill="#8d7fa8" fill-opacity="0.8"/>
+<path d="M 375.1 131.0 C 375.1 155.4 378.5 164.6 378.5 189.0 L 380.5 189.0 C 380.5 164.6 383.9 155.4 383.9 131.0 Z" fill="#6e9078" fill-opacity="0.8"/>
+<path d="M 106.1 56.0 C 106.1 62.3 106.1 64.7 106.1 71.0 L 124.8 71.0 C 124.8 64.7 124.8 62.3 124.8 56.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 106.1 71.0 C 106.1 77.3 304.1 79.7 304.1 86.0 L 322.9 86.0 C 322.9 79.7 124.8 77.3 124.8 71.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 106.1 146.0 C 106.1 152.3 106.1 154.7 106.1 161.0 L 124.8 161.0 C 124.8 154.7 124.8 152.3 124.8 146.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 106.1 161.0 C 106.1 167.3 106.1 169.7 106.1 176.0 L 124.8 176.0 C 124.8 169.7 124.8 167.3 124.8 161.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 238.7 56.0 C 238.7 62.3 387.9 64.7 387.9 71.0 L 405.5 71.0 C 405.5 64.7 256.3 62.3 256.3 56.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 387.9 71.0 C 387.9 77.3 106.7 79.7 106.7 86.0 L 124.3 86.0 C 124.3 79.7 405.5 77.3 405.5 71.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 107.2 116.0 C 107.2 122.3 107.2 124.7 107.2 131.0 L 123.7 131.0 C 123.7 124.7 123.7 122.3 123.7 116.0 Z" fill="#6e9078" fill-opacity="0.82"/>
+<path d="M 216.3 71.0 C 216.3 77.3 404.8 79.7 404.8 86.0 L 420.2 86.0 C 420.2 79.7 231.7 77.3 231.7 71.0 Z" fill="#9c6552" fill-opacity="0.82"/>
+<path d="M 207.3 41.0 C 207.3 47.3 372.4 49.7 372.4 56.0 L 386.6 56.0 C 386.6 49.7 221.7 47.3 221.7 41.0 Z" fill="#b09a4e" fill-opacity="0.82"/>
+<path d="M 108.9 26.0 C 108.9 32.3 306.9 34.7 306.9 41.0 L 320.1 41.0 C 320.1 34.7 122.1 32.3 122.1 26.0 Z" fill="#8d7fa8" fill-opacity="0.82"/>
+<path d="M 307.4 26.0 C 307.4 32.3 406.4 34.7 406.4 41.0 L 418.6 41.0 C 418.6 34.7 319.6 32.3 319.6 26.0 Z" fill="#6f8f96" fill-opacity="0.82"/>
+<g class="beat-rows">
+<rect class="rowmark" id="mini-01" data-beat="01" x="0" y="18" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-02" data-beat="02" x="0" y="34" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-03" data-beat="03" x="0" y="48" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-04" data-beat="04" x="0" y="64" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-05" data-beat="05" x="0" y="78" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-06" data-beat="06" x="0" y="94" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-07" data-beat="07" x="0" y="108" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-08" data-beat="08" x="0" y="124" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-09" data-beat="09" x="0" y="138" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-10" data-beat="10" x="0" y="154" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-11" data-beat="11" x="0" y="168" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<a class="beat-link" href="#beat-01"><rect class="hit" x="0" y="18" width="560" height="15.0" fill="transparent"/><title>THE OBLONSKY HOUSE</title></a>
+<a class="beat-link" href="#beat-02"><rect class="hit" x="0" y="34" width="560" height="15.0" fill="transparent"/><title>MOSCOW, THE COURTING</title></a>
+<a class="beat-link" href="#beat-03"><rect class="hit" x="0" y="48" width="560" height="15.0" fill="transparent"/><title>THE BALL</title></a>
+<a class="beat-link" href="#beat-04"><rect class="hit" x="0" y="64" width="560" height="15.0" fill="transparent"/><title>THE STATION</title></a>
+<a class="beat-link" href="#beat-05"><rect class="hit" x="0" y="78" width="560" height="15.0" fill="transparent"/><title>THE RACE</title></a>
+<a class="beat-link" href="#beat-06"><rect class="hit" x="0" y="94" width="560" height="15.0" fill="transparent"/><title>THE WATERS</title></a>
+<a class="beat-link" href="#beat-07"><rect class="hit" x="0" y="108" width="560" height="15.0" fill="transparent"/><title>THE MOWING</title></a>
+<a class="beat-link" href="#beat-08"><rect class="hit" x="0" y="124" width="560" height="15.0" fill="transparent"/><title>THE BROTHERS</title></a>
+<a class="beat-link" href="#beat-09"><rect class="hit" x="0" y="138" width="560" height="15.0" fill="transparent"/><title>THE SALON</title></a>
+<a class="beat-link" href="#beat-10"><rect class="hit" x="0" y="154" width="560" height="15.0" fill="transparent"/><title>THE CONFESSION</title></a>
+<a class="beat-link" href="#beat-11"><rect class="hit" x="0" y="168" width="560" height="15.0" fill="transparent"/><title>THE LAST TRAIN</title></a>
+</g>
+</svg>

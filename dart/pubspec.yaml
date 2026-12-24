@@ -48,5 +48,13 @@ melos:
     # story is not canonical (ALL-47, part 1).
     store-format:
       run: dart run alluvial_cli:alluvial format --store ../stories
+    # The authored schema gate: every story in the store must satisfy the
+    # schema's hard limits and the store's declared-grading rule. This was the
+    # Python `scripts/stories_yaml.py validate`; the Dart validator is its port
+    # and it belongs in the gate so retiring the Python loses nothing (ALL-81).
+    validate:
+      run: dart run alluvial_cli:alluvial validate --store ../stories
     gate:
-      run: melos run analyze && melos run store-format && melos run test
+      run: >-
+        melos run analyze && melos run store-format && melos run validate &&
+        melos run test

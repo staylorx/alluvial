@@ -1,0 +1,406 @@
+{
+ "H": 2456,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "harry": [
+    "Harry",
+    32,
+    "#1b57c4"
+   ],
+   "jess": [
+    "Jess",
+    20,
+    "#6e9078"
+   ],
+   "marie": [
+    "Marie",
+    20,
+    "#9c6552"
+   ],
+   "sally": [
+    "Sally",
+    31,
+    "#d0316a"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE DRIVE TO CHICAGO",
+    "cap": [
+     "eighteen hours to Chicago; he says men",
+     "and women can never be friends"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — an argument, not a courtship",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "harry",
+     "sally"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "harry",
+       "sally"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–8 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE FLIGHT",
+    "cap": [
+     "five years on, a flight; she has a man,",
+     "he has a wife; the argument resumes"
+    ],
+    "cap_extra": [
+     "▸ SECOND MEETING — still no common ground",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "harry",
+       "sally"
+      ]
+     ]
+    ],
+    "loc": "≈ 8–15 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE BOOKSTORE",
+    "cap": [
+     "six years later both are newly single;",
+     "the argument finally turns companionable"
+    ],
+    "cap_extra": [
+     "▸ THIRD MEETING — the argument becomes company",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "harry",
+       "sally"
+      ]
+     ]
+    ],
+    "loc": "≈ 25–35 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE FRIENDSHIP",
+    "cap": [
+     "they talk on the phone, split the check,",
+     "walk, and say they are just friends"
+    ],
+    "cap_extra": [
+     "▸ FRIENDSHIP — the film's real subject",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "jess",
+     "marie"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "harry",
+       "jess"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "sally",
+       "marie"
+      ]
+     ]
+    ],
+    "loc": "≈ 35–45 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE DELI",
+    "cap": [
+     "at the deli, she fakes an orgasm to prove",
+     "he would not know the difference"
+    ],
+    "cap_extra": [
+     "▸ THE ROUTINE — the scene everyone quotes",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "harry",
+       "sally"
+      ]
+     ]
+    ],
+    "loc": "≈ 45–55 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE SET-UP DINNER",
+    "cap": [
+     "they set each other up; Jess and Marie",
+     "fall for each other before the entree"
+    ],
+    "cap_extra": [
+     "▸ THE SET-UP — the friends find each other",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "jess",
+       "marie"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "harry",
+       "sally"
+      ]
+     ]
+    ],
+    "loc": "≈ 55–65 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE WEDDING",
+    "cap": [
+     "Jess and Marie marry; Harry and Sally",
+     "dance and keep insisting they are friends"
+    ],
+    "cap_extra": [
+     "▸ THE WEDDING — everyone paired but them",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "harry",
+       "sally"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "jess",
+       "marie"
+      ]
+     ]
+    ],
+    "loc": "≈ 65–75 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE NIGHT TOGETHER",
+    "cap": [
+     "she hears her ex is marrying; she calls",
+     "Harry; they cry, then sleep together"
+    ],
+    "cap_extra": [
+     "▸ THE TURN — the friendship breaks its own rule",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "harry",
+       "sally"
+      ]
+     ]
+    ],
+    "loc": "≈ 75–85 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE MORNING AFTER",
+    "cap": [
+     "in the morning he calls it a mistake;",
+     "she slaps him and they stop speaking"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — it flows from who he is",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "harry",
+       "sally"
+      ]
+     ]
+    ],
+    "loc": "≈ 85–92 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE SILENCE",
+    "cap": [
+     "months pass; the married friends are",
+     "caught between them and take sides"
+    ],
+    "cap_extra": [
+     "▸ THE STRETCH — nothing said, everything felt",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "harry",
+       "jess"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "sally",
+       "marie"
+      ]
+     ]
+    ],
+    "loc": "≈ 92–102 min",
+    "stubs": []
+   },
+   {
+    "beat": "NEW YEAR'S EVE",
+    "cap": [
+     "at midnight he lists everything he loves",
+     "about her and wants the rest of his life"
+    ],
+    "cap_extra": [
+     "▸ THE GESTURE — the speech that ends the film",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "harry",
+       "sally"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "jess",
+       "marie"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "harry": 24.0,
+   "jess": 19.0,
+   "marie": 19.0,
+   "sally": 23.6
+  },
+  "legend_font": {
+   "harry": 24.0,
+   "jess": 19.0,
+   "marie": 19.0,
+   "sally": 23.6
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "harry",
+   "sally",
+   "jess",
+   "marie"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "When Harry Met Sally... (1989) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 4 lanes, 96 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 29/30 on the rubric — 29 — ties Always Be My Maybe at the top of the table",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

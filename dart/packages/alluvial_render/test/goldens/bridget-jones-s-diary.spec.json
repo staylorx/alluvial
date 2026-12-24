@@ -1,0 +1,461 @@
+{
+ "H": 2456,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "bridget": [
+    "Bridget",
+    32,
+    "#1b57c4"
+   ],
+   "dad": [
+    "Dad",
+    17,
+    "#b09a4e"
+   ],
+   "daniel": [
+    "Daniel",
+    26,
+    "#6e9078"
+   ],
+   "jude": [
+    "Jude",
+    13,
+    "#6f8f96"
+   ],
+   "mark": [
+    "Mark",
+    30,
+    "#d0316a"
+   ],
+   "mum": [
+    "Mum",
+    18,
+    "#9c6552"
+   ],
+   "shazzer": [
+    "Shazzer",
+    14,
+    "#8d7fa8"
+   ],
+   "tom": [
+    "Tom",
+    13,
+    "#b08a94"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE RESOLUTIONS",
+    "cap": [
+     "thirty-two, single, and resolving to lose",
+     "weight, drink less and find a nice man"
+    ],
+    "cap_extra": [
+     "▸ OPENING — the diary starts the film",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "bridget"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "bridget"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–5 min",
+    "stubs": []
+   },
+   {
+    "beat": "A NEW YEAR PARTY",
+    "cap": [
+     "reintroduced to a barrister she has known",
+     "since childhood, in a terrible jumper"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — an old acquaintance, read wrong",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "mark",
+     "mum",
+     "dad"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "bridget"
+      ]
+     ],
+     [
+      318.7,
+      [
+       "mum",
+       "dad"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "mark"
+      ]
+     ]
+    ],
+    "loc": "≈ 5–15 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE BOSS AND THE SKIRT",
+    "cap": [
+     "a short skirt, a chauffeured lunch, and an",
+     "affair with her womanising boss"
+    ],
+    "cap_extra": [
+     "▸ CHEMISTRY — the wrong man, entirely",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "daniel",
+     "shazzer"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "bridget",
+       "daniel"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "shazzer"
+      ]
+     ]
+    ],
+    "loc": "≈ 15–28 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE BLUE SOUP DINNER",
+    "cap": [
+     "she cooks for her birthday and the soup",
+     "turns an unearthly blue; they toast anyway"
+    ],
+    "cap_extra": [
+     "▸ FRIENDS — the audience for every disaster",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "jude",
+     "tom"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "bridget"
+      ]
+     ],
+     [
+      294.6,
+      [
+       "daniel"
+      ]
+     ],
+     [
+      479.2,
+      [
+       "shazzer",
+       "jude",
+       "tom"
+      ]
+     ]
+    ],
+    "loc": "≈ 28–38 min",
+    "stubs": []
+   },
+   {
+    "beat": "DANIEL'S FLAT",
+    "cap": [
+     "the weekend in the country reveals a lover",
+     "she was not told about; she quits"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — she walks out on the job and him",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "bridget",
+       "daniel"
+      ]
+     ]
+    ],
+    "loc": "≈ 38–48 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE TARTS AND VICARS PARTY",
+    "cap": [
+     "dressed as a bunny among a garden full of",
+     "vicars, she meets him again anyway"
+    ],
+    "cap_extra": [
+     "▸ SET PIECE — the wrong costume for the party",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "bridget"
+      ]
+     ],
+     [
+      318.7,
+      [
+       "mum",
+       "dad"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "mark"
+      ]
+     ]
+    ],
+    "loc": "≈ 48–58 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE FIRE STATION",
+    "cap": [
+     "a live interview at a fire station ends",
+     "with her sliding down the pole on air"
+    ],
+    "cap_extra": [
+     "▸ SET PIECE — competence and disaster at once",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "bridget"
+      ]
+     ]
+    ],
+    "loc": "≈ 58–68 min",
+    "stubs": []
+   },
+   {
+    "beat": "MARK'S WORLD",
+    "cap": [
+     "his family, his colleagues and the woman",
+     "everyone expects him to marry"
+    ],
+    "cap_extra": [
+     "▸ WORLDS APART — she does not fit and says so",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "bridget",
+       "mark"
+      ]
+     ]
+    ],
+    "loc": "≈ 68–78 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE MISREADING",
+    "cap": [
+     "she believes he is marrying someone else",
+     "and the two of them are done speaking"
+    ],
+    "cap_extra": [
+     "▸ MISUNDERSTANDING — the plot turns on it",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "bridget"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "mark"
+      ]
+     ]
+    ],
+    "loc": "≈ 78–88 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE FIGHT IN THE STREET",
+    "cap": [
+     "the two men who want her brawl in the",
+     "street, and one of them wins ugly"
+    ],
+    "cap_extra": [
+     "▸ RIVALS — settled in the road",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "bridget"
+      ]
+     ],
+     [
+      403.9,
+      [
+       "mark",
+       "daniel"
+      ]
+     ]
+    ],
+    "loc": "≈ 88–94 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE NEW DIARY",
+    "cap": [
+     "a new diary arrives with a note inside,",
+     "and she finds him in the falling snow"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — he answers in her own language",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "bridget",
+       "mark"
+      ]
+     ]
+    ],
+    "loc": "≈ 94–end",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "bridget": 24.0,
+   "dad": 17.5,
+   "daniel": 21.6,
+   "jude": 15.3,
+   "mark": 23.2,
+   "mum": 18.0,
+   "shazzer": 15.9,
+   "tom": 15.3
+  },
+  "legend_font": {
+   "bridget": 24.0,
+   "dad": 17.5,
+   "daniel": 21.6,
+   "jude": 15.3,
+   "mark": 23.2,
+   "mum": 18.0,
+   "shazzer": 15.9,
+   "tom": 15.3
+  },
+  "legend_note": "Hatched lane = off-page. “the diary” is a thing, not a person.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "bridget",
+   "mark",
+   "daniel",
+   "mum",
+   "dad",
+   "shazzer",
+   "jude",
+   "tom"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "Bridget Jones's Diary (2001) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 8 lanes, 96 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 27/30 on the rubric — 27 points on the rubric",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

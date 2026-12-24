@@ -1,0 +1,462 @@
+{
+ "H": 2104,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "alexa": [
+    "Alexa",
+    14,
+    "#b09a4e"
+   ],
+   "daughter": [
+    "their girl",
+    14,
+    "#6f8f96"
+   ],
+   "doug": [
+    "Doug",
+    18,
+    "#9c6552"
+   ],
+   "henry": [
+    "Henry",
+    32,
+    "#1b57c4"
+   ],
+   "lucy": [
+    "Lucy",
+    30,
+    "#d0316a"
+   ],
+   "marlin": [
+    "Marlin",
+    20,
+    "#6e9078"
+   ],
+   "uyla": [
+    "Ula",
+    14,
+    "#8d7fa8"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE CAFE",
+    "cap": [
+     "he only dates tourists, to keep",
+     "every morning the same breakfast"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — an entrance, not a marriage",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "henry"
+      ]
+     ],
+     [
+      318.7,
+      [
+       "lucy",
+       "marlin"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "doug"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–12 min",
+    "stubs": []
+   },
+   {
+    "beat": "SHE FORGETS",
+    "cap": [
+     "the diner owner explains the accident:",
+     "her memory resets every night"
+    ],
+    "cap_extra": [
+     "▸ the premise, stated plainly",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "henry"
+      ]
+     ],
+     [
+      294.6,
+      [
+       "lucy",
+       "marlin"
+      ]
+     ],
+     [
+      562.3,
+      [
+       "doug",
+       "uyla"
+      ]
+     ]
+    ],
+    "loc": "≈ 12–25 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE VIDEO",
+    "cap": [
+     "Marlin's tape tells her the truth",
+     "before Henry can; she keeps meeting him"
+    ],
+    "cap_extra": [
+     "▸ the film's real engine",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "henry",
+       "lucy"
+      ]
+     ],
+     [
+      412.6,
+      [
+       "marlin"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "doug"
+      ]
+     ]
+    ],
+    "loc": "≈ 25–38 min",
+    "stubs": []
+   },
+   {
+    "beat": "FIRST DATES, REPEATED",
+    "cap": [
+     "he stages a new 'chance' meeting",
+     "every single day, and it works"
+    ],
+    "cap_extra": [
+     "▸ chemistry, second gear",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "henry",
+       "lucy"
+      ]
+     ],
+     [
+      344.6,
+      [
+       "marlin"
+      ]
+     ],
+     [
+      506.4,
+      [
+       "doug"
+      ]
+     ],
+     [
+      668.2,
+      [
+       "uyla"
+      ]
+     ]
+    ],
+    "loc": "≈ 38–50 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE JOURNAL",
+    "cap": [
+     "she has been recording him all along;",
+     "he asks her to burn it"
+    ],
+    "cap_extra": [
+     "▸ the honest cost",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "henry",
+       "lucy"
+      ]
+     ],
+     [
+      412.6,
+      [
+       "marlin"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "doug"
+      ]
+     ]
+    ],
+    "loc": "≈ 50–62 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE TAPE GOES",
+    "cap": [
+     "she finds out the tape was erased",
+     "and decides to keep meeting him"
+    ],
+    "cap_extra": [
+     "▸ her choice, not his",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "henry",
+       "lucy"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "marlin"
+      ]
+     ]
+    ],
+    "loc": "≈ 62–72 min",
+    "stubs": []
+   },
+   {
+    "beat": "SHE LETS HIM GO",
+    "cap": [
+     "she ends it because she cannot",
+     "give him a life; he leaves Hawaii"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — it flows from who she is",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "lucy"
+      ]
+     ],
+     [
+      254.0,
+      [
+       "henry"
+      ]
+     ],
+     [
+      398.0,
+      [
+       "marlin"
+      ]
+     ],
+     [
+      542.0,
+      [
+       "doug"
+      ]
+     ],
+     [
+      686.0,
+      [
+       "uyla"
+      ]
+     ]
+    ],
+    "loc": "≈ 72–84 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE BOAT",
+    "cap": [
+     "he comes back to find she kept",
+     "every one of the fifty days"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — the gesture is the return",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "henry",
+       "lucy"
+      ]
+     ],
+     [
+      412.6,
+      [
+       "marlin"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "doug"
+      ]
+     ]
+    ],
+    "loc": "≈ 84–93 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE WAKE-UP",
+    "cap": [
+     "she wakes up beside him on a boat",
+     "and plays the tape for their daughter"
+    ],
+    "cap_extra": [
+     "▸ the 50th date, and the 51st",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "henry",
+       "lucy",
+       "daughter"
+      ]
+     ],
+     [
+      460.8,
+      [
+       "marlin"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "doug"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "alexa": 15.9,
+   "daughter": 15.9,
+   "doug": 18.0,
+   "henry": 24.0,
+   "lucy": 23.2,
+   "marlin": 19.0,
+   "uyla": 15.9
+  },
+  "legend_font": {
+   "alexa": 15.9,
+   "daughter": 15.9,
+   "doug": 18.0,
+   "henry": 24.0,
+   "lucy": 23.2,
+   "marlin": 19.0,
+   "uyla": 15.9
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "henry",
+   "lucy",
+   "daughter",
+   "marlin",
+   "doug",
+   "uyla",
+   "alexa"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "50 First Dates (2004) — the braid",
+    "title"
+   ],
+   [
+    "9 beats, 7 lanes, 99 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 26/30 on the rubric — the loop is worldbuilding, which is the whole thesis",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1690.0
+  ]
+ }
+}

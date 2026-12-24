@@ -1,0 +1,512 @@
+{
+ "H": 2643,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "becca": [
+    "Becca",
+    15,
+    "#8d7fa8"
+   ],
+   "charlie": [
+    "Charlie",
+    32,
+    "#1b57c4"
+   ],
+   "creepy-tim": [
+    "Creepy Tim",
+    12,
+    "#6f8f96"
+   ],
+   "harper": [
+    "Harper",
+    32,
+    "#d0316a"
+   ],
+   "kirsten": [
+    "Kirsten",
+    24,
+    "#6e9078"
+   ],
+   "rick": [
+    "Rick",
+    24,
+    "#9c6552"
+   ],
+   "suze": [
+    "Suze",
+    15,
+    "#b09a4e"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "TWO ASSISTANTS",
+    "cap": [
+     "two assistants in one tower collide over",
+     "a dinner order neither of them can pay for"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — a lobby, a dinner order, no cash",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "charlie",
+     "harper",
+     "kirsten",
+     "rick"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "charlie",
+       "rick"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "harper",
+       "kirsten"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–12 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE PITCH",
+    "cap": [
+     "she proposes setting their bosses up so",
+     "the two of them might get their lives back"
+    ],
+    "cap_extra": [
+     [
+      "▸ THE SCHEME — a plan to buy back their own",
+      "time"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [
+     "suze"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "charlie",
+       "harper"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "suze"
+      ]
+     ]
+    ],
+    "loc": "≈ 12–22 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE ELEVATOR",
+    "cap": [
+     "they stall the elevator to force a meeting;",
+     "a panicking delivery man ruins the plan"
+    ],
+    "cap_extra": [
+     "▸ THE SCHEME FAILS — the meet-cute goes wrong",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "creepy-tim"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "charlie",
+       "harper",
+       "creepy-tim"
+      ]
+     ],
+     [
+      518.4,
+      [
+       "kirsten",
+       "rick"
+      ]
+     ]
+    ],
+    "loc": "≈ 22–32 min",
+    "stubs": [
+     [
+      "creepy-tim",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE KISS-CAM",
+    "cap": [
+     "a bribed kiss-cam finally gets the bosses",
+     "kissing, and the assistants breathe again"
+    ],
+    "cap_extra": [
+     "▸ THE SCHEME WORKS — the bosses are dating",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "charlie",
+       "harper"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "kirsten",
+       "rick"
+      ]
+     ]
+    ],
+    "loc": "≈ 32–42 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE MAINTENANCE",
+    "cap": [
+     "the bosses wobble, so the assistants write",
+     "notes, gifts, and a rented weekend away"
+    ],
+    "cap_extra": [
+     [
+      "▸ THE MAINTENANCE — the romance becomes a",
+      "project"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "charlie",
+       "harper"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "kirsten",
+       "rick"
+      ]
+     ]
+    ],
+    "loc": "≈ 42–52 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE ENGAGEMENT PARTY",
+    "cap": [
+     "Suze blows him off, so Charlie goes with",
+     "Harper to her best friend's engagement party"
+    ],
+    "cap_extra": [
+     [
+      "▸ THE PAIRING — the assistants arrive as a",
+      "couple"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [
+     "becca"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "charlie",
+       "harper",
+       "becca"
+      ]
+     ]
+    ],
+    "loc": "≈ 52–60 min",
+    "stubs": [
+     [
+      "becca",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE ENGAGEMENT",
+    "cap": [
+     "the bosses come home engaged; Rick wanted",
+     "a ring only to aggravate his ex-wife Kiki"
+    ],
+    "cap_extra": [
+     "▸ THE ROT — the ring is a weapon, not a promise",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kirsten",
+       "rick"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "charlie",
+       "harper"
+      ]
+     ]
+    ],
+    "loc": "≈ 60–68 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE RUPTURE",
+    "cap": [
+     "she overhears Rick on the phone with Kiki",
+     "and finds out that Charlie knew all along"
+    ],
+    "cap_extra": [
+     [
+      "▸ THE RUPTURE — the scheme outgrows the",
+      "friendship"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "charlie",
+       "harper"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "rick",
+       "kirsten"
+      ]
+     ]
+    ],
+    "loc": "≈ 68–75 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE TRUTH",
+    "cap": [
+     "she tells Kirsten the whole plan and is",
+     "fired for it; the wedding is still on"
+    ],
+    "cap_extra": [
+     "▸ THE CONFESSION — the truth costs her the job",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "harper",
+       "kirsten"
+      ]
+     ]
+    ],
+    "loc": "≈ 75–84 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE CUT",
+    "cap": [
+     "he breaks up with Suze and quits the job",
+     "he never wanted, then races to the airport"
+    ],
+    "cap_extra": [
+     "▸ THE CUT — the job and the girlfriend go",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "charlie",
+       "suze"
+      ]
+     ]
+    ],
+    "loc": "≈ 84–90 min",
+    "stubs": [
+     [
+      "suze",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE AIRPORT",
+    "cap": [
+     "he tells Kirsten that Rick will never know",
+     "her; at the gate she leaves him behind"
+    ],
+    "cap_extra": [
+     "▸ THE UNRAVELING — the scheme dies at the gate",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "charlie",
+       "kirsten",
+       "rick"
+      ]
+     ]
+    ],
+    "loc": "≈ 90–96 min",
+    "stubs": [
+     [
+      "rick",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE SETUP",
+    "cap": [
+     "Kirsten plays matchmaker in the office and",
+     "they confess it, despite every reason not to"
+    ],
+    "cap_extra": [
+     "▸ THE SETUP — the boss engineers the real thing",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "charlie",
+       "harper",
+       "kirsten"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "becca": 16.4,
+   "charlie": 24.0,
+   "creepy-tim": 14.7,
+   "harper": 24.0,
+   "kirsten": 20.8,
+   "rick": 20.8,
+   "suze": 16.4
+  },
+  "legend_font": {
+   "becca": 16.4,
+   "charlie": 24.0,
+   "creepy-tim": 14.7,
+   "harper": 24.0,
+   "kirsten": 20.8,
+   "rick": 20.8,
+   "suze": 16.4
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "charlie",
+   "harper",
+   "kirsten",
+   "rick",
+   "suze",
+   "becca",
+   "creepy-tim"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "Set It Up (2018) — the braid",
+    "title"
+   ],
+   [
+    "12 beats, 7 lanes, 105 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 22/30 on the rubric — the lead chemistry is the engine; the bosses' romance is the plot",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   1950.0,
+   2185.0
+  ]
+ }
+}

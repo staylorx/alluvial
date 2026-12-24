@@ -1,0 +1,518 @@
+{
+ "H": 2643,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "chris": [
+    "Chris",
+    14,
+    "#6f8f96"
+   ],
+   "gen": [
+    "Gen",
+    17,
+    "#8d7fa8"
+   ],
+   "josh": [
+    "Josh",
+    18,
+    "#b09a4e"
+   ],
+   "kitty": [
+    "Kitty",
+    22,
+    "#6e9078"
+   ],
+   "lara-jean": [
+    "Lara Jean",
+    34,
+    "#1b57c4"
+   ],
+   "margot": [
+    "Margot",
+    20,
+    "#9c6552"
+   ],
+   "peter": [
+    "Peter",
+    32,
+    "#d0316a"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE HATBOX",
+    "cap": [
+     "Lara Jean writes five letters and hides",
+     "them; Margot ends things with Josh"
+    ],
+    "cap_extra": [
+     [
+      "▸ SET-UP — the letters are written before the",
+      "story"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [
+     "lara-jean",
+     "kitty",
+     "margot",
+     "josh"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "lara-jean",
+       "kitty"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "margot",
+       "josh"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–8 min",
+    "stubs": []
+   },
+   {
+    "beat": "KITTY MAILS THE LETTERS",
+    "cap": [
+     "Kitty finds the hatbox and mails all five",
+     "letters before Lara Jean wakes up"
+    ],
+    "cap_extra": [
+     "▸ INCITING EVENT — the secret goes in the post",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "lara-jean",
+       "kitty"
+      ]
+     ]
+    ],
+    "loc": "≈ 8–13 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE LETTERS ARRIVE",
+    "cap": [
+     "Peter confronts her with his letter; she",
+     "faints, then kisses him to dodge Josh"
+    ],
+    "cap_extra": [
+     [
+      "▸ MEET-CUTE — a panic kiss, staged for an",
+      "audience"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [
+     "peter"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "lara-jean",
+       "peter"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "josh"
+      ]
+     ]
+    ],
+    "loc": "≈ 13–22 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE DINER AND THE CONTRACT",
+    "cap": [
+     "Peter follows her to the diner and proposes",
+     "fake dating; they write the rules down"
+    ],
+    "cap_extra": [
+     "▸ THE DEAL — an arrangement with written terms",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "lara-jean",
+       "peter"
+      ]
+     ]
+    ],
+    "loc": "≈ 22–30 min",
+    "stubs": []
+   },
+   {
+    "beat": "PLAYING THE COUPLE",
+    "cap": [
+     "months of staged dates convince the school",
+     "and both families; it starts to feel real"
+    ],
+    "cap_extra": [
+     "▸ CHEMISTRY — the performance gets too good",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "chris"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "lara-jean",
+       "peter"
+      ]
+     ],
+     [
+      412.6,
+      [
+       "chris"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "josh"
+      ]
+     ]
+    ],
+    "loc": "≈ 30–45 min",
+    "stubs": [
+     [
+      "chris",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "GEN WANTS HIM BACK",
+    "cap": [
+     "Gen tells Peter she wants him back and he",
+     "stalls; the pair admit they are friends now"
+    ],
+    "cap_extra": [
+     "▸ BFF — the act turns into an actual friendship",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "gen"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "lara-jean",
+       "peter"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "gen"
+      ]
+     ]
+    ],
+    "loc": "≈ 45–55 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE SKI TRIP HOT TUB",
+    "cap": [
+     "on the school ski trip Peter says he has",
+     "real feelings and they kiss in the hot tub"
+    ],
+    "cap_extra": [
+     "▸ CHEMISTRY — the kiss nobody staged",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "lara-jean",
+       "peter"
+      ]
+     ]
+    ],
+    "loc": "≈ 55–70 min",
+    "stubs": []
+   },
+   {
+    "beat": "GEN'S LIE",
+    "cap": [
+     "Gen says Peter slept in her room and waves",
+     "his scrunchie; Lara Jean ends it, furious"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — a lie finishes what the truth began",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "lara-jean",
+       "gen"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "peter"
+      ]
+     ]
+    ],
+    "loc": "≈ 70–80 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE HOUSE ON THE HILL",
+    "cap": [
+     "Margot is back; Peter and Josh both turn",
+     "up; the hot tub video is posted online"
+    ],
+    "cap_extra": [
+     "▸ THE FALLOUT — everyone arrives at once",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "lara-jean",
+       "margot"
+      ]
+     ],
+     [
+      344.6,
+      [
+       "peter"
+      ]
+     ],
+     [
+      506.4,
+      [
+       "josh"
+      ]
+     ],
+     [
+      668.2,
+      [
+       "kitty"
+      ]
+     ]
+    ],
+    "loc": "≈ 80–88 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE SISTERS MAKE UP",
+    "cap": [
+     "Kitty admits she mailed the letters and the",
+     "sisters forgive her; the video comes down"
+    ],
+    "cap_extra": [
+     "▸ FAMILY — the letters were never the betrayal",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "lara-jean",
+       "kitty",
+       "margot"
+      ]
+     ]
+    ],
+    "loc": "≈ 88–93 min",
+    "stubs": [
+     [
+      "margot",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE FALL AFTER CHRISTMAS",
+    "cap": [
+     "Gen admits posting the video, still angry",
+     "about a spin the bottle kiss years back"
+    ],
+    "cap_extra": [
+     [
+      "▸ CONFESSION — the sabotage had a four-year",
+      "fuse"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "lara-jean",
+       "gen"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "josh"
+      ]
+     ]
+    ],
+    "loc": "≈ 93–96 min",
+    "stubs": [
+     [
+      "gen",
+      "out",
+      null
+     ],
+     [
+      "josh",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "GO SEE HIM",
+    "cap": [
+     "Kitty shows her the notes he wrote all along;",
+     "Peter tells her he loves her and they kiss"
+    ],
+    "cap_extra": [
+     "▸ GRAND GESTURE — the notes were the confession",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "lara-jean",
+       "peter"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "chris": 15.4,
+   "gen": 17.0,
+   "josh": 17.5,
+   "kitty": 19.3,
+   "lara-jean": 24.0,
+   "margot": 18.4,
+   "peter": 23.3
+  },
+  "legend_font": {
+   "chris": 15.4,
+   "gen": 17.0,
+   "josh": 17.5,
+   "kitty": 19.3,
+   "lara-jean": 24.0,
+   "margot": 18.4,
+   "peter": 23.3
+  },
+  "legend_note": "Hatched lane = off-page. “the hatbox of unsent letters” is a thing, not a person.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "lara-jean",
+   "peter",
+   "kitty",
+   "margot",
+   "josh",
+   "gen",
+   "chris"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "To All the Boys I've Loved Before (2018) — the braid",
+    "title"
+   ],
+   [
+    "12 beats, 7 lanes, 99 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 24/30 on the rubric — the letters start the plot; after the diner the pair share a lane to the end",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   1950.0,
+   2185.0
+  ]
+ }
+}

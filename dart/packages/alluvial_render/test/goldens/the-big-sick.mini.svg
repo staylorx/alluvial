@@ -1,0 +1,72 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="560" height="202" viewBox="0 0 560 202" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="dots-mini" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d8d2c8"/></pattern></defs>
+<rect width="560" height="202" fill="#faf7f2"/>
+<rect x="0" y="-64.0" width="560" height="330.0" fill="url(#dots-mini)" opacity="0.55"/>
+<line x1="70" y1="26.0" x2="545.0" y2="26.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="26.0" x2="556.0" y2="26.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="41.0" x2="545.0" y2="41.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="41.0" x2="556.0" y2="41.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="56.0" x2="545.0" y2="56.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="56.0" x2="556.0" y2="56.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="71.0" x2="545.0" y2="71.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="71.0" x2="556.0" y2="71.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="86.0" x2="545.0" y2="86.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="86.0" x2="556.0" y2="86.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="101.0" x2="545.0" y2="101.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="101.0" x2="556.0" y2="101.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="116.0" x2="545.0" y2="116.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="116.0" x2="556.0" y2="116.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="131.0" x2="545.0" y2="131.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="131.0" x2="556.0" y2="131.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="146.0" x2="545.0" y2="146.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="146.0" x2="556.0" y2="146.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="161.0" x2="545.0" y2="161.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="161.0" x2="556.0" y2="161.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="176.0" x2="545.0" y2="176.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="176.0" x2="556.0" y2="176.0" stroke="#ded7cb" stroke-width="1"/>
+<path d="M 96.0 26.0 C 96.0 32.3 294.0 34.7 294.0 41.0 L 312.7 41.0 C 312.7 34.7 114.7 32.3 114.7 26.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 294.0 41.0 C 294.0 47.3 294.0 49.7 294.0 56.0 L 312.7 56.0 C 312.7 49.7 312.7 47.3 312.7 41.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 294.0 56.0 C 294.0 62.3 304.1 64.7 304.1 71.0 L 322.9 71.0 C 322.9 64.7 312.7 62.3 312.7 56.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 304.1 71.0 C 304.1 77.3 287.9 79.7 287.9 86.0 L 306.6 86.0 C 306.6 79.7 322.9 77.3 322.9 71.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 287.9 86.0 C 287.9 92.3 304.1 94.7 304.1 101.0 L 322.9 101.0 C 322.9 94.7 306.6 92.3 306.6 86.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 304.1 101.0 C 304.1 107.3 387.4 109.7 387.4 116.0 L 406.1 116.0 C 406.1 109.7 322.9 107.3 322.9 101.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 387.4 116.0 C 387.4 122.3 92.9 124.7 92.9 131.0 L 111.6 131.0 C 111.6 124.7 406.1 122.3 406.1 116.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 92.9 131.0 C 92.9 137.3 290.9 139.7 290.9 146.0 L 309.7 146.0 C 309.7 139.7 111.6 137.3 111.6 131.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 290.9 146.0 C 290.9 152.3 96.0 154.7 96.0 161.0 L 114.7 161.0 C 114.7 154.7 309.7 152.3 309.7 146.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 96.0 161.0 C 96.0 167.3 294.0 169.7 294.0 176.0 L 312.7 176.0 C 312.7 169.7 114.7 167.3 114.7 161.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 117.4 26.0 C 117.4 32.3 315.4 34.7 315.4 41.0 L 333.0 41.0 C 333.0 34.7 135.0 32.3 135.0 26.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 315.4 41.0 C 315.4 47.3 315.4 49.7 315.4 56.0 L 333.0 56.0 C 333.0 49.7 333.0 47.3 333.0 41.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 106.7 101.0 C 106.7 107.3 106.7 109.7 106.7 116.0 L 124.3 116.0 C 124.3 109.7 124.3 107.3 124.3 101.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 106.7 116.0 C 106.7 122.3 366.1 124.7 366.1 131.0 L 383.7 131.0 C 383.7 124.7 124.3 122.3 124.3 116.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 117.4 161.0 C 117.4 167.3 315.4 169.7 315.4 176.0 L 333.0 176.0 C 333.0 169.7 135.0 167.3 135.0 161.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 218.5 116.0 C 218.5 122.3 114.4 124.7 114.4 131.0 L 125.4 131.0 C 125.4 124.7 229.5 122.3 229.5 116.0 Z" fill="#6e9078" fill-opacity="0.82"/>
+<path d="M 114.4 131.0 C 114.4 137.3 312.4 139.7 312.4 146.0 L 323.4 146.0 C 323.4 139.7 125.4 137.3 125.4 131.0 Z" fill="#6e9078" fill-opacity="0.82"/>
+<path d="M 312.4 146.0 C 312.4 152.3 301.7 154.7 301.7 161.0 L 312.7 161.0 C 312.7 154.7 323.4 152.3 323.4 146.0 Z" fill="#6e9078" fill-opacity="0.82"/>
+<path d="M 232.2 116.0 C 232.2 122.3 128.1 124.7 128.1 131.0 L 138.0 131.0 C 138.0 124.7 242.1 122.3 242.1 116.0 Z" fill="#9c6552" fill-opacity="0.82"/>
+<path d="M 128.1 131.0 C 128.1 137.3 326.1 139.7 326.1 146.0 L 336.0 146.0 C 336.0 139.7 138.0 137.3 138.0 131.0 Z" fill="#9c6552" fill-opacity="0.82"/>
+<path d="M 326.1 146.0 C 326.1 152.3 315.4 154.7 315.4 161.0 L 325.3 161.0 C 325.3 154.7 336.0 152.3 336.0 146.0 Z" fill="#9c6552" fill-opacity="0.82"/>
+<g class="beat-rows">
+<rect class="rowmark" id="mini-01" data-beat="01" x="0" y="18" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-02" data-beat="02" x="0" y="34" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-03" data-beat="03" x="0" y="48" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-04" data-beat="04" x="0" y="64" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-05" data-beat="05" x="0" y="78" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-06" data-beat="06" x="0" y="94" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-07" data-beat="07" x="0" y="108" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-08" data-beat="08" x="0" y="124" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-09" data-beat="09" x="0" y="138" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-10" data-beat="10" x="0" y="154" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-11" data-beat="11" x="0" y="168" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<a class="beat-link" href="#beat-01"><rect class="hit" x="0" y="18" width="560" height="15.0" fill="transparent"/><title>THE COMEDY CLUB</title></a>
+<a class="beat-link" href="#beat-02"><rect class="hit" x="0" y="34" width="560" height="15.0" fill="transparent"/><title>DATING ACROSS THE GAP</title></a>
+<a class="beat-link" href="#beat-03"><rect class="hit" x="0" y="48" width="560" height="15.0" fill="transparent"/><title>THE PHOTOS</title></a>
+<a class="beat-link" href="#beat-04"><rect class="hit" x="0" y="64" width="560" height="15.0" fill="transparent"/><title>THE MONTREAL AUDITION</title></a>
+<a class="beat-link" href="#beat-05"><rect class="hit" x="0" y="78" width="560" height="15.0" fill="transparent"/><title>THE FAMILY DINNERS</title></a>
+<a class="beat-link" href="#beat-06"><rect class="hit" x="0" y="94" width="560" height="15.0" fill="transparent"/><title>THE CALL</title></a>
+<a class="beat-link" href="#beat-07"><rect class="hit" x="0" y="108" width="560" height="15.0" fill="transparent"/><title>THE COMA</title></a>
+<a class="beat-link" href="#beat-08"><rect class="hit" x="0" y="124" width="560" height="15.0" fill="transparent"/><title>THE VIGIL</title></a>
+<a class="beat-link" href="#beat-09"><rect class="hit" x="0" y="138" width="560" height="15.0" fill="transparent"/><title>THE HECKLERS</title></a>
+<a class="beat-link" href="#beat-10"><rect class="hit" x="0" y="154" width="560" height="15.0" fill="transparent"/><title>EMILY WAKES</title></a>
+<a class="beat-link" href="#beat-11"><rect class="hit" x="0" y="168" width="560" height="15.0" fill="transparent"/><title>THE CHOICE</title></a>
+</g>
+</svg>

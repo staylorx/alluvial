@@ -1,0 +1,489 @@
+{
+ "H": 2644,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "bicycle": [
+    "Bicycle",
+    14,
+    "#8d7fa8"
+   ],
+   "brett": [
+    "Brett",
+    18,
+    "#b09a4e"
+   ],
+   "edie": [
+    "Edie",
+    20,
+    "#9c6552"
+   ],
+   "jibran": [
+    "Jibran",
+    32,
+    "#1b57c4"
+   ],
+   "leilani": [
+    "Leilani",
+    31,
+    "#d0316a"
+   ],
+   "mustache": [
+    "Mustache",
+    24,
+    "#6e9078"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "FOUR YEARS IN",
+    "cap": [
+     "together four years, they argue about",
+     "everything",
+     "driving to a party, they agree to end it"
+    ],
+    "cap_extra": [
+     "▸ THE BREAKUP — decided in the car",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "jibran",
+     "leilani"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "jibran",
+       "leilani"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–6 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE RED LIGHT",
+    "cap": [
+     "distracted, Jibran runs a red light",
+     "he hits a cyclist who refuses help and flees"
+    ],
+    "cap_extra": [
+     "▸ THE ACCIDENT — the night turns",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "bicycle"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "jibran",
+       "leilani"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "bicycle"
+      ]
+     ]
+    ],
+    "loc": "≈ 6–12 min",
+    "stubs": []
+   },
+   {
+    "beat": "MUSTACHE",
+    "cap": [
+     "a stranger commandeers the car as police",
+     "he runs the cyclist down and kills him"
+    ],
+    "cap_extra": [
+     "▸ THE MURDER — they are witnesses now",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "jibran",
+       "leilani",
+       "mustache"
+      ]
+     ],
+     [
+      581.7,
+      [
+       "bicycle"
+      ]
+     ]
+    ],
+    "loc": "≈ 12–18 min",
+    "stubs": [
+     [
+      "bicycle",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "ON THE RUN",
+    "cap": [
+     "he wants them to turn themselves in",
+     "she says bias will convict them instead"
+    ],
+    "cap_extra": [
+     "▸ THE FLIGHT — they run, they don't call",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "jibran",
+       "leilani"
+      ]
+     ]
+    ],
+    "loc": "≈ 18–24 min",
+    "stubs": []
+   },
+   {
+    "beat": "EDIE AT THE BAR",
+    "cap": [
+     "the dead man's phone sets a meeting with Edie",
+     "the bar meeting turns out to be a setup"
+    ],
+    "cap_extra": [
+     "▸ THE LEAD — a name on a dead man's phone",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "edie"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "jibran",
+       "leilani"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "edie"
+      ]
+     ]
+    ],
+    "loc": "≈ 24–32 min",
+    "stubs": []
+   },
+   {
+    "beat": "TIED UP",
+    "cap": [
+     "Edie and Brett knock them out and tie them up",
+     "Edie thinks the pair work for Bicycle"
+    ],
+    "cap_extra": [
+     "▸ THE CAPTURE — blackmail, wrong suspects",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "brett"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "jibran",
+       "leilani"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "edie",
+       "brett"
+      ]
+     ]
+    ],
+    "loc": "≈ 32–40 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE ESCAPE",
+    "cap": [
+     "as Edie turns to torture, they break free",
+     "they flee with one of Bicycle's envelopes"
+    ],
+    "cap_extra": [
+     "▸ THE ESCAPE — they take the blackmail",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "jibran",
+       "leilani"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "edie",
+       "brett"
+      ]
+     ]
+    ],
+    "loc": "≈ 40–47 min",
+    "stubs": [
+     [
+      "edie",
+      "out",
+      null
+     ],
+     [
+      "brett",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE FRAT APARTMENT",
+    "cap": [
+     "the address leads to a flat of frat boys",
+     "one confesses the scheme; Mustache kills them"
+    ],
+    "cap_extra": [
+     "▸ THE LEAD — then the hunter burns it",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "jibran",
+       "leilani"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "mustache"
+      ]
+     ]
+    ],
+    "loc": "≈ 47–57 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE MASQUERADE",
+    "cap": [
+     "a masked black-tie meeting matches the photos",
+     "the leader spots the impostors; a raid hits"
+    ],
+    "cap_extra": [
+     "▸ THE RITUAL — a secret society, then police",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "jibran",
+       "leilani"
+      ]
+     ]
+    ],
+    "loc": "≈ 57–70 min",
+    "stubs": []
+   },
+   {
+    "beat": "DETECTIVE MARTIN",
+    "cap": [
+     "Detective Martin says they were witnesses",
+     "the ride home is driven by Mustache"
+    ],
+    "cap_extra": [
+     "▸ THE REVEAL — the cop is the killer",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "jibran",
+       "leilani"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "mustache"
+      ]
+     ]
+    ],
+    "loc": "≈ 70–78 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE STRUGGLE",
+    "cap": [
+     "Leilani shoots Mustache; he is arrested",
+     "Jibran and Leilani reconcile and kiss"
+    ],
+    "cap_extra": [
+     "▸ THE TURN — they fight back together",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "jibran",
+       "leilani"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "mustache"
+      ]
+     ]
+    ],
+    "loc": "≈ 78–85 min",
+    "stubs": [
+     [
+      "mustache",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "ONE YEAR LATER",
+    "cap": [
+     "a year on, they race on The Amazing Race",
+     "the relationship is tested once more"
+    ],
+    "cap_extra": [
+     "▸ THE CODA — together, still arguing",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "jibran",
+       "leilani"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "bicycle": 15.9,
+   "brett": 18.0,
+   "edie": 19.0,
+   "jibran": 24.0,
+   "leilani": 23.6,
+   "mustache": 20.8
+  },
+  "legend_font": {
+   "bicycle": 15.9,
+   "brett": 18.0,
+   "edie": 19.0,
+   "jibran": 24.0,
+   "leilani": 23.6,
+   "mustache": 20.8
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "jibran",
+   "leilani",
+   "mustache",
+   "edie",
+   "brett",
+   "bicycle"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "The Lovebirds (2020) — the braid",
+    "title"
+   ],
+   [
+    "12 beats, 6 lanes, 87 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 19/30 on the rubric — a mid-table rom-com carried by its two leads",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   1950.0,
+   2185.0
+  ]
+ }
+}

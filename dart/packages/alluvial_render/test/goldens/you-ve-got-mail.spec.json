@@ -1,0 +1,512 @@
+{
+ "H": 2456,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "birdie": [
+    "Birdie",
+    17,
+    "#8d7fa8"
+   ],
+   "christina": [
+    "Christina",
+    13,
+    "#b08a94"
+   ],
+   "frank": [
+    "Frank",
+    22,
+    "#6e9078"
+   ],
+   "george": [
+    "George",
+    16,
+    "#6f8f96"
+   ],
+   "joe": [
+    "Joe",
+    32,
+    "#1b57c4"
+   ],
+   "kathleen": [
+    "Kathleen",
+    32,
+    "#d0316a"
+   ],
+   "kevin": [
+    "Kevin",
+    18,
+    "#b09a4e"
+   ],
+   "patricia": [
+    "Patricia",
+    22,
+    "#9c6552"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "TWO SCREEN NAMES",
+    "cap": [
+     "two strangers write every day, anonymous",
+     "Shopgirl and NY152, and neither knows"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — by modem, before they ever meet",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "joe",
+     "kathleen",
+     "kevin",
+     "birdie"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "joe",
+       "kevin"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "kathleen",
+       "birdie"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–12 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE SUPERSTORE OPENS",
+    "cap": [
+     "Fox Books opens two blocks from her shop;",
+     "her staff fear the chain will bury them"
+    ],
+    "cap_extra": [
+     "▸ THE THREAT — a chain moves in two blocks away",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "patricia",
+     "frank",
+     "george",
+     "christina"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "joe",
+       "kevin",
+       "patricia"
+      ]
+     ],
+     [
+      401.1,
+      [
+       "kathleen",
+       "frank",
+       "birdie",
+       "george",
+       "christina"
+      ]
+     ]
+    ],
+    "loc": "≈ 12–25 min",
+    "stubs": []
+   },
+   {
+    "beat": "STORYTIME",
+    "cap": [
+     "he brings his young aunt and brother to her",
+     "storytime; she scorns the store he owns"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — the first hello, surname withheld",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kathleen",
+       "birdie",
+       "george",
+       "christina"
+      ]
+     ],
+     [
+      615.1,
+      [
+       "joe"
+      ]
+     ]
+    ],
+    "loc": "≈ 25–35 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE PUBLISHING PARTY",
+    "cap": [
+     "she learns his name and his family's chain;",
+     "they trade insults and walk away enemies"
+    ],
+    "cap_extra": [
+     "▸ RIVALS — the two emailers are sworn enemies",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kathleen"
+      ]
+     ],
+     [
+      403.9,
+      [
+       "joe",
+       "patricia"
+      ]
+     ]
+    ],
+    "loc": "≈ 35–45 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE COLUMN AND THE PICKETS",
+    "cap": [
+     "Frank writes in her defense; TV and papers",
+     "take up the fight and picket Fox Books"
+    ],
+    "cap_extra": [
+     "▸ THE CAMPAIGN — the press takes her side",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kathleen",
+       "frank",
+       "birdie",
+       "george",
+       "christina"
+      ]
+     ],
+     [
+      538.9,
+      [
+       "joe",
+       "kevin",
+       "patricia"
+      ]
+     ]
+    ],
+    "loc": "≈ 45–58 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE CAFÉ",
+    "cap": [
+     "they agree to meet; he sees she is his rival",
+     "and sits down without giving himself away"
+    ],
+    "cap_extra": [
+     "▸ THE NO-SHOW — he knows, she never will",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "joe",
+       "kevin"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "kathleen"
+      ]
+     ]
+    ],
+    "loc": "≈ 58–68 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE APOLOGY",
+    "cap": [
+     "she writes that she finally stood up to him;",
+     "he answers that whoever she hurt deserved it"
+    ],
+    "cap_extra": [
+     "▸ BY EMAIL — comfort from the man she insulted",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "joe"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "kathleen"
+      ]
+     ]
+    ],
+    "loc": "≈ 68–75 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE SHOP CLOSES",
+    "cap": [
+     "the chain outlasts her; she closes the store",
+     "and decides to write children's books instead"
+    ],
+    "cap_extra": [
+     "▸ THE LOSS — the shop she inherited is gone",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kathleen",
+       "birdie",
+       "george",
+       "christina"
+      ]
+     ],
+     [
+      555.3,
+      [
+       "joe",
+       "kevin"
+      ]
+     ]
+    ],
+    "loc": "≈ 75–88 min",
+    "stubs": [
+     [
+      "birdie",
+      "out",
+      null
+     ],
+     [
+      "george",
+      "out",
+      null
+     ],
+     [
+      "christina",
+      "out",
+      null
+     ],
+     [
+      "kevin",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE TWO BREAKUPS",
+    "cap": [
+     "she and Frank part, agreeing they were right",
+     "on paper; Joe ends it with Patricia too"
+    ],
+    "cap_extra": [
+     "▸ BREAKUPS — both tethers cut in one stretch",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kathleen",
+       "frank"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "joe",
+       "patricia"
+      ]
+     ]
+    ],
+    "loc": "≈ 88–96 min",
+    "stubs": [
+     [
+      "frank",
+      "out",
+      null
+     ],
+     [
+      "patricia",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE SLOW BUILD",
+    "cap": [
+     "he courts her in person, keeps the emails",
+     "going, and never says who NY152 is"
+    ],
+    "cap_extra": [
+     "▸ THE SLOW BUILD — two romances, one man",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "joe",
+       "kathleen"
+      ]
+     ]
+    ],
+    "loc": "≈ 96–108 min",
+    "stubs": []
+   },
+   {
+    "beat": "RIVERSIDE PARK",
+    "cap": [
+     "he confesses; she goes to meet NY152 and",
+     "hears Brinkley bark and knows it is Joe"
+    ],
+    "cap_extra": [
+     [
+      "▸ THE REVEAL — the pen pal and the rival are",
+      "one"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "joe",
+       "kathleen"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "birdie": 17.5,
+   "christina": 15.3,
+   "frank": 19.9,
+   "george": 17.0,
+   "joe": 24.0,
+   "kathleen": 24.0,
+   "kevin": 18.0,
+   "patricia": 19.9
+  },
+  "legend_font": {
+   "birdie": 17.5,
+   "christina": 15.3,
+   "frank": 19.9,
+   "george": 17.0,
+   "joe": 24.0,
+   "kathleen": 24.0,
+   "kevin": 18.0,
+   "patricia": 19.9
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "joe",
+   "kathleen",
+   "frank",
+   "patricia",
+   "kevin",
+   "birdie",
+   "george",
+   "christina"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "You've Got Mail (1998) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 8 lanes, 119 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 24/30 on the rubric — the chemistry lives in the inbox, not the room",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

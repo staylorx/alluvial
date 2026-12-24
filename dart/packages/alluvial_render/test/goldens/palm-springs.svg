@@ -1,0 +1,182 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="1010" height="2479" viewBox="0 0 1010 2479" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d8d2c8"/></pattern></defs>
+<rect width="1010" height="2479" fill="#faf7f2"/>
+<rect x="0" y="210.0" width="1010" height="1900.0" fill="url(#dots)" opacity="0.55"/>
+<line x1="70" y1="300.0" x2="545.0" y2="300.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="300.0" x2="556.0" y2="300.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="465.0" x2="545.0" y2="465.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="465.0" x2="556.0" y2="465.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="630.0" x2="545.0" y2="630.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="630.0" x2="556.0" y2="630.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="795.0" x2="545.0" y2="795.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="795.0" x2="556.0" y2="795.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="960.0" x2="545.0" y2="960.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="960.0" x2="556.0" y2="960.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1125.0" x2="545.0" y2="1125.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1125.0" x2="556.0" y2="1125.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1290.0" x2="545.0" y2="1290.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1290.0" x2="556.0" y2="1290.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1455.0" x2="545.0" y2="1455.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1455.0" x2="556.0" y2="1455.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1620.0" x2="545.0" y2="1620.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1620.0" x2="556.0" y2="1620.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1785.0" x2="545.0" y2="1785.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1785.0" x2="556.0" y2="1785.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="2020.0" x2="545.0" y2="2020.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="2020.0" x2="556.0" y2="2020.0" stroke="#ded7cb" stroke-width="1"/>
+<text x="570.0" y="288.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE WEDDING DAY</text>
+<text x="570.0" y="316.0" font-size="16" fill="#9a9086">≈ 0–10 min</text>
+<text x="570.0" y="346.0" font-size="16.5" font-style="italic" fill="#7d7568">Nyles wakes beside Misty on Tala's wedding day</text>
+<text x="570.0" y="369.0" font-size="16.5" font-style="italic" fill="#7d7568">He gives the reception a rambling, hollow toast</text>
+<text x="570.0" y="400.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ MEET — the day that will not end begins</text>
+<text x="570.0" y="422.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="422.0" font-size="24.0" font-weight="700" fill="#1b57c4">Nyles</text>
+<text x="734" y="422.0" font-size="24.0" font-weight="700" fill="#d0316a">Sarah</text>
+<text x="821" y="422.0" font-size="17.0" font-weight="700" fill="#9c6552">Misty</text>
+<text x="886" y="422.0" font-size="16.4" font-weight="700" fill="#b09a4e">Tala</text>
+<text x="938" y="422.0" font-size="15.9" font-weight="700" fill="#6f8f96">Abe</text>
+<text x="648" y="443.75" font-size="15.9" font-weight="700" fill="#8d7fa8">Howard</text>
+<text x="570.0" y="453.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">FIRST TALK</text>
+<text x="570.0" y="481.0" font-size="16" fill="#9a9086">≈ 10–20 min</text>
+<text x="570.0" y="511.0" font-size="16.5" font-style="italic" fill="#7d7568">Nyles pulls Sarah away from a drunk guest</text>
+<text x="570.0" y="534.0" font-size="16.5" font-style="italic" fill="#7d7568">They talk all night, then walk out to the</text>
+<text x="570.0" y="557.0" font-size="16.5" font-style="italic" fill="#7d7568">desert</text>
+<text x="570.0" y="588.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CHEMISTRY — the one good night before the</text>
+<text x="570.0" y="610.0" font-size="15.5" font-weight="700" fill="#8a6a1f">loop</text>
+<text x="570.0" y="618.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE CAVE</text>
+<text x="570.0" y="646.0" font-size="16" fill="#9a9086">≈ 20–28 min</text>
+<text x="570.0" y="676.0" font-size="16.5" font-style="italic" fill="#7d7568">Nyles walks into a glowing desert cave</text>
+<text x="570.0" y="699.0" font-size="16.5" font-style="italic" fill="#7d7568">Sarah follows him in and wakes on the same</text>
+<text x="570.0" y="722.0" font-size="16.5" font-style="italic" fill="#7d7568">morning</text>
+<text x="570.0" y="753.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE LOOP — the day starts over</text>
+<text x="570.0" y="783.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE TWO OF THEM</text>
+<text x="570.0" y="811.0" font-size="16" fill="#9a9086">≈ 28–40 min</text>
+<text x="570.0" y="841.0" font-size="16.5" font-style="italic" fill="#7d7568">Nyles teaches Sarah how the repeating day works</text>
+<text x="570.0" y="864.0" font-size="16.5" font-style="italic" fill="#7d7568">They drink and misbehave through the same hours</text>
+<text x="570.0" y="895.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ PAIRING — the same two lanes, over and over</text>
+<text x="570.0" y="948.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE ARROWS</text>
+<text x="570.0" y="976.0" font-size="16" fill="#9a9086">≈ 40–48 min</text>
+<text x="570.0" y="1006.0" font-size="16.5" font-style="italic" fill="#7d7568">Roy has been in the loop longer than Nyles</text>
+<text x="570.0" y="1029.0" font-size="16.5" font-style="italic" fill="#7d7568">He hunts Nyles with a bow and shoots him dead</text>
+<text x="570.0" y="1060.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE RULE — the loop has been running for</text>
+<text x="570.0" y="1082.0" font-size="15.5" font-weight="700" fill="#8a6a1f">years</text>
+<text x="570.0" y="1104.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="1104.0" font-size="19.0" font-weight="700" fill="#6e9078">Roy</text>
+<text x="570.0" y="1113.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE CONFESSION</text>
+<text x="570.0" y="1141.0" font-size="16" fill="#9a9086">≈ 48–56 min</text>
+<text x="570.0" y="1171.0" font-size="16.5" font-style="italic" fill="#7d7568">Sarah confesses she slept with the groom, Abe</text>
+<text x="570.0" y="1194.0" font-size="16.5" font-style="italic" fill="#7d7568">Nyles shrugs: nothing done here can count</text>
+<text x="570.0" y="1225.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CONFESSION — the day's worst thing, said</text>
+<text x="570.0" y="1247.0" font-size="15.5" font-weight="700" fill="#8a6a1f">aloud</text>
+<text x="570.0" y="1278.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE SPLIT</text>
+<text x="570.0" y="1306.0" font-size="16" fill="#9a9086">≈ 56–64 min</text>
+<text x="570.0" y="1336.0" font-size="16.5" font-style="italic" fill="#7d7568">Sarah wants to break the loop; Nyles wants to</text>
+<text x="570.0" y="1359.0" font-size="16.5" font-style="italic" fill="#7d7568">stay</text>
+<text x="570.0" y="1382.0" font-size="16.5" font-style="italic" fill="#7d7568">He has stopped wanting his old life back</text>
+<text x="570.0" y="1413.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BREAKUP — they want different forevers</text>
+<text x="570.0" y="1443.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">NOTHING STICKS</text>
+<text x="570.0" y="1471.0" font-size="16" fill="#9a9086">≈ 64–70 min</text>
+<text x="570.0" y="1501.0" font-size="16.5" font-style="italic" fill="#7d7568">Sarah tries everything to end the day early</text>
+<text x="570.0" y="1524.0" font-size="16.5" font-style="italic" fill="#7d7568">Even dying returns her to the same morning</text>
+<text x="570.0" y="1555.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE RULE — force cannot break the day</text>
+<text x="570.0" y="1608.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE BOMB</text>
+<text x="570.0" y="1636.0" font-size="16" fill="#9a9086">≈ 70–78 min</text>
+<text x="570.0" y="1666.0" font-size="16.5" font-style="italic" fill="#7d7568">Sarah finds a bomb and they plan a joint exit</text>
+<text x="570.0" y="1689.0" font-size="16.5" font-style="italic" fill="#7d7568">They will go out together, hands held</text>
+<text x="570.0" y="1720.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE PLAN — the only exit they can share</text>
+<text x="570.0" y="1773.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE DANCE FLOOR</text>
+<text x="570.0" y="1801.0" font-size="16" fill="#9a9086">≈ 78–85 min</text>
+<text x="570.0" y="1831.0" font-size="16.5" font-style="italic" fill="#7d7568">Nyles says what he means at the reception</text>
+<text x="570.0" y="1854.0" font-size="16.5" font-style="italic" fill="#7d7568">They hold hands and the bomb goes off</text>
+<text x="570.0" y="1885.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CLIMAX — the two lanes detonate together</text>
+<text x="570.0" y="2008.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE NEXT MORNING</text>
+<text x="570.0" y="2036.0" font-size="16" fill="#9a9086">the coda</text>
+<text x="570.0" y="2066.0" font-size="16.5" font-style="italic" fill="#7d7568">They wake in the desert and the wedding is over</text>
+<text x="570.0" y="2089.0" font-size="16.5" font-style="italic" fill="#7d7568">The day has finally moved on, and so have they</text>
+<text x="570.0" y="2120.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CODA — the loop breaks, the day ends</text>
+<path d="M 100.9 300.0 C 100.9 369.3 96.5 395.7 96.5 465.0 L 114.1 465.0 C 114.1 395.7 118.5 369.3 118.5 300.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 96.5 465.0 C 96.5 534.3 294.5 560.7 294.5 630.0 L 312.1 630.0 C 312.1 560.7 114.1 534.3 114.1 465.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 294.5 630.0 C 294.5 699.3 294.5 725.7 294.5 795.0 L 312.1 795.0 C 312.1 725.7 312.1 699.3 312.1 630.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 294.5 795.0 C 294.5 864.3 96.5 890.7 96.5 960.0 L 114.1 960.0 C 114.1 890.7 312.1 864.3 312.1 795.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 96.5 960.0 C 96.5 1029.3 96.5 1055.7 96.5 1125.0 L 114.1 1125.0 C 114.1 1055.7 114.1 1029.3 114.1 960.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 96.5 1125.0 C 96.5 1194.3 106.7 1220.7 106.7 1290.0 L 124.3 1290.0 C 124.3 1220.7 114.1 1194.3 114.1 1125.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 106.7 1290.0 C 106.7 1359.3 96.5 1385.7 96.5 1455.0 L 114.1 1455.0 C 114.1 1385.7 124.3 1359.3 124.3 1290.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 96.5 1455.0 C 96.5 1524.3 96.5 1550.7 96.5 1620.0 L 114.1 1620.0 C 114.1 1550.7 114.1 1524.3 114.1 1455.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 96.5 1620.0 C 96.5 1689.3 96.5 1715.7 96.5 1785.0 L 114.1 1785.0 C 114.1 1715.7 114.1 1689.3 114.1 1620.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 96.5 1785.0 C 96.5 1883.7 294.5 1921.3 294.5 2020.0 L 312.1 2020.0 C 312.1 1921.3 114.1 1883.7 114.1 1785.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 223.9 300.0 C 223.9 369.3 116.9 395.7 116.9 465.0 L 134.5 465.0 C 134.5 395.7 241.5 369.3 241.5 300.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 116.9 465.0 C 116.9 534.3 314.9 560.7 314.9 630.0 L 332.5 630.0 C 332.5 560.7 134.5 534.3 134.5 465.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 314.9 630.0 C 314.9 699.3 314.9 725.7 314.9 795.0 L 332.5 795.0 C 332.5 725.7 332.5 699.3 332.5 630.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 314.9 795.0 C 314.9 864.3 116.9 890.7 116.9 960.0 L 134.5 960.0 C 134.5 890.7 332.5 864.3 332.5 795.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 116.9 960.0 C 116.9 1029.3 116.9 1055.7 116.9 1125.0 L 134.5 1125.0 C 134.5 1055.7 134.5 1029.3 134.5 960.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 116.9 1125.0 C 116.9 1194.3 238.7 1220.7 238.7 1290.0 L 256.3 1290.0 C 256.3 1220.7 134.5 1194.3 134.5 1125.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 238.7 1290.0 C 238.7 1359.3 116.9 1385.7 116.9 1455.0 L 134.5 1455.0 C 134.5 1385.7 256.3 1359.3 256.3 1290.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 116.9 1455.0 C 116.9 1524.3 116.9 1550.7 116.9 1620.0 L 134.5 1620.0 C 134.5 1550.7 134.5 1524.3 134.5 1455.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 116.9 1620.0 C 116.9 1689.3 116.9 1715.7 116.9 1785.0 L 134.5 1785.0 C 134.5 1715.7 134.5 1689.3 134.5 1620.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 116.9 1785.0 C 116.9 1883.7 314.9 1921.3 314.9 2020.0 L 332.5 2020.0 C 332.5 1921.3 134.5 1883.7 134.5 1785.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 121.3 300.0 C 121.3 369.3 228.3 395.7 228.3 465.0 L 237.1 465.0 C 237.1 395.7 130.1 369.3 130.1 300.0 Z" fill="#9c6552" fill-opacity="0.82"/>
+<path d="M 258.3 1620.0 C 258.3 1689.3 440.0 1715.7 440.0 1785.0 L 448.8 1785.0 C 448.8 1715.7 267.1 1689.3 267.1 1620.0 Z" fill="#9c6552" fill-opacity="0.82"/>
+<path d="M 304.1 300.0 C 304.1 369.3 304.1 395.7 304.1 465.0 L 312.4 465.0 C 312.4 395.7 312.4 369.3 312.4 300.0 Z" fill="#b09a4e" fill-opacity="0.82"/>
+<path d="M 354.9 1620.0 C 354.9 1689.3 270.6 1715.7 270.6 1785.0 L 278.8 1785.0 C 278.8 1715.7 363.2 1689.3 363.2 1620.0 Z" fill="#b09a4e" fill-opacity="0.82"/>
+<path d="M 426.9 300.0 C 426.9 369.3 426.9 395.7 426.9 465.0 L 434.6 465.0 C 434.6 395.7 434.6 369.3 434.6 300.0 Z" fill="#8d7fa8" fill-opacity="0.82"/>
+<path d="M 315.1 300.0 C 315.1 369.3 315.1 395.7 315.1 465.0 L 322.9 465.0 C 322.9 395.7 322.9 369.3 322.9 300.0 Z" fill="#6f8f96" fill-opacity="0.82"/>
+<path d="M 365.9 1620.0 C 365.9 1689.3 281.6 1715.7 281.6 1785.0 L 289.3 1785.0 C 289.3 1715.7 373.6 1689.3 373.6 1620.0 Z" fill="#6f8f96" fill-opacity="0.82"/>
+<text x="109.7" y="63" font-size="24.0" font-weight="700" text-anchor="middle" fill="#1b57c4">Nyles</text>
+<text x="232.7" y="63" font-size="24.0" font-weight="700" text-anchor="middle" fill="#d0316a">Sarah</text>
+<text x="125.7" y="98" font-size="17.0" font-weight="700" text-anchor="middle" fill="#9c6552">Misty</text>
+<text x="308.3" y="57" font-size="16.4" font-weight="700" text-anchor="middle" fill="#b09a4e">Tala</text>
+<text x="430.7" y="57" font-size="15.9" font-weight="700" text-anchor="middle" fill="#8d7fa8">Howard</text>
+<text x="319.0" y="97" font-size="15.9" font-weight="700" text-anchor="middle" fill="#6f8f96">Abe</text>
+<line x1="109.7" y1="70" x2="109.7" y2="286.0" stroke="#1b57c4" stroke-width="1" opacity="0.28"/>
+<line x1="232.7" y1="70" x2="232.7" y2="286.0" stroke="#d0316a" stroke-width="1" opacity="0.28"/>
+<line x1="125.7" y1="105" x2="125.7" y2="286.0" stroke="#9c6552" stroke-width="1" opacity="0.28"/>
+<line x1="308.3" y1="64" x2="308.3" y2="286.0" stroke="#b09a4e" stroke-width="1" opacity="0.28"/>
+<line x1="430.7" y1="64" x2="430.7" y2="286.0" stroke="#8d7fa8" stroke-width="1" opacity="0.28"/>
+<line x1="319.0" y1="104" x2="319.0" y2="286.0" stroke="#6f8f96" stroke-width="1" opacity="0.28"/>
+<text x="60" y="2215.0" font-size="13" font-weight="700" letter-spacing="1.1" fill="#9a9086">LANES — label size follows strand width</text>
+<rect x="60" y="2242" width="18" height="15" rx="2" fill="#1b57c4" fill-opacity="0.85"/>
+<text x="84" y="2250" font-size="24.0" font-weight="600" fill="#2b2622">Nyles</text>
+<rect x="173" y="2242" width="18" height="15" rx="2" fill="#d0316a" fill-opacity="0.85"/>
+<text x="197" y="2250" font-size="24.0" font-weight="600" fill="#2b2622">Sarah</text>
+<rect x="286" y="2240" width="11" height="12" rx="2" fill="#6e9078" fill-opacity="0.85"/>
+<text x="303" y="2246" font-size="19.0" font-weight="600" fill="#2b2622">Roy</text>
+<rect x="357" y="2239" width="9" height="11" rx="2" fill="#9c6552" fill-opacity="0.85"/>
+<text x="372" y="2244" font-size="17.0" font-weight="600" fill="#2b2622">Misty</text>
+<rect x="442" y="2239" width="8" height="10" rx="2" fill="#b09a4e" fill-opacity="0.85"/>
+<text x="456" y="2244" font-size="16.4" font-weight="600" fill="#2b2622">Tala</text>
+<rect x="515" y="2238" width="8" height="10" rx="2" fill="#8d7fa8" fill-opacity="0.85"/>
+<text x="529" y="2243" font-size="15.9" font-weight="600" fill="#2b2622">Howard</text>
+<rect x="604" y="2238" width="8" height="10" rx="2" fill="#6f8f96" fill-opacity="0.85"/>
+<text x="618" y="2243" font-size="15.9" font-weight="600" fill="#2b2622">Abe</text>
+<text x="60" y="2281" font-size="14" font-style="italic" fill="#8b8377">Hatched lane = off-page.</text>
+<g class="beat-rows">
+<rect class="rowmark" id="chart-01" data-beat="01" x="0" y="222" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-02" data-beat="02" x="0" y="387" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-03" data-beat="03" x="0" y="552" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-04" data-beat="04" x="0" y="717" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-05" data-beat="05" x="0" y="882" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-06" data-beat="06" x="0" y="1047" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-07" data-beat="07" x="0" y="1212" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-08" data-beat="08" x="0" y="1377" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-09" data-beat="09" x="0" y="1542" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-10" data-beat="10" x="0" y="1707" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-11" data-beat="11" x="0" y="1942" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<a class="beat-link" href="#beat-01"><rect class="hit" x="0" y="222" width="1010" height="156" fill="transparent"/><title>THE WEDDING DAY</title></a>
+<a class="beat-link" href="#beat-02"><rect class="hit" x="0" y="387" width="1010" height="156" fill="transparent"/><title>FIRST TALK</title></a>
+<a class="beat-link" href="#beat-03"><rect class="hit" x="0" y="552" width="1010" height="156" fill="transparent"/><title>THE CAVE</title></a>
+<a class="beat-link" href="#beat-04"><rect class="hit" x="0" y="717" width="1010" height="156" fill="transparent"/><title>THE TWO OF THEM</title></a>
+<a class="beat-link" href="#beat-05"><rect class="hit" x="0" y="882" width="1010" height="156" fill="transparent"/><title>THE ARROWS</title></a>
+<a class="beat-link" href="#beat-06"><rect class="hit" x="0" y="1047" width="1010" height="156" fill="transparent"/><title>THE CONFESSION</title></a>
+<a class="beat-link" href="#beat-07"><rect class="hit" x="0" y="1212" width="1010" height="156" fill="transparent"/><title>THE SPLIT</title></a>
+<a class="beat-link" href="#beat-08"><rect class="hit" x="0" y="1377" width="1010" height="156" fill="transparent"/><title>NOTHING STICKS</title></a>
+<a class="beat-link" href="#beat-09"><rect class="hit" x="0" y="1542" width="1010" height="156" fill="transparent"/><title>THE BOMB</title></a>
+<a class="beat-link" href="#beat-10"><rect class="hit" x="0" y="1707" width="1010" height="156" fill="transparent"/><title>THE DANCE FLOOR</title></a>
+<a class="beat-link" href="#beat-11"><rect class="hit" x="0" y="1942" width="1010" height="156" fill="transparent"/><title>THE NEXT MORNING</title></a>
+</g>
+<line x1="60" y1="2311.4" x2="950" y2="2311.4" stroke="#ded7cb"/>
+<text x="60" y="2345.4" font-family="Georgia, serif" font-size="31" fill="#22201d">Palm Springs (2020) — the braid</text>
+<text x="60" y="2371.4" font-size="15.5" fill="#6f675c">11 beats, 7 lanes, 90 minutes. Time runs down the page.</text>
+<text x="60" y="2397.4" font-size="14.5" font-style="italic" fill="#9a9086">Row spacing widens before the coda — time passes there.</text>
+<text x="60" y="2423.4" font-size="14.5" font-style="italic" fill="#9a9086">Each beat names the rubric category its shape belongs to.</text>
+<text x="60" y="2449.4" font-size="14.5" font-style="italic" fill="#9a9086">Scored 28/30 on the rubric — top band: the meet, the pairing and the split all fire in one day</text>
+</svg>

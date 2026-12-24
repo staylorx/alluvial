@@ -129,6 +129,39 @@ changes — belong here.
 
 ### Changed
 
+- **The Python pipeline is retired; the reference corpus is committed as
+  goldens** (ALL-81). The renderer gate compared against a corpus GENERATED at
+  test time by the Python engine (`dart/tool/render_reference.py` +
+  `number_corpus.py` → `%TEMP%/alluvial-reference`), so deleting Python would
+  have evaporated the byte-identity gate. It was frozen first:
+  `dart/packages/alluvial_render/test/goldens/` now commits all 133 SVG
+  artifacts (32 braids × default, colour-blind, mini, Okabe–Ito + 5 two-clock
+  charts), the 32 spec JSONs and `numbers.tsv` (CPython's own rounding, 548
+  rows), with a `manifest.json` listing every file, its SHA-256 and the counts.
+  `corpus_paths.dart` points the suite at the committed fixture by default (the
+  `ALLUVIAL_REFERENCE`, `ALLUVIAL_STORE` and `ALLUVIAL_NUMBERS` overrides are
+  kept), a missing or tampered golden FAILS rather than skips, and the manifest
+  test checks every store story is covered and none is stale. Refreshing a
+  golden is a deliberate `dart run tool/render_goldens.dart` — verified to
+  reproduce the frozen Python bytes exactly (SVGs, spec JSON and manifest).
+  `scripts/` and `dart/tool/*.py` are gone, and the store schema gate
+  (`alluvial validate`) joined `melos run gate`. Every retired script has a
+  disposition: `story_chart.py`, `alluvial_vlib.py`, `reorder_chart.py`,
+  `rubric27.py` → `alluvial_render` (renderers, builder, rubric prose);
+  `stories_yaml.py` → store + validator; `story_note.py`, `note_to_json.py` →
+  `alluvial note` (ALL-60); `web/build_page.py` → `alluvial page` (ALL-61);
+  `web/build_eleventy.py` → `alluvial_cli/tool/build_site.dart` (verified
+  byte-identical against the committed site: 100 charts + `stories.json`);
+  `dart/tool/render_reference.py` → `alluvial_render/tool/render_goldens.dart`;
+  `dart/tool/number_corpus.py` retired with its output frozen as the fixture;
+  `verify_stories.py`'s schema checks live in the Dart validator, and its
+  text-collision sweep is out of scope because a chart's bytes are golden-gated;
+  the legacy authored demos (`alluvial_np2.py`, `alluvial_vertical.py`,
+  `dresses27_vertical.py`, `fellowship_alluvial.py`, `fellowship_vertical.py`,
+  `normal_people_alluvial.py`) are out of scope — their outputs sit in `out/`
+  and the store owns the charts now. The docs and all 37 story headers name the
+  Dart commands only.
+
 - **`out/notes/*.md` are the notes the loop writes** (ALL-79): the committed
   notes were films-era artifacts — no `rubric:` row, `chart_path: /movies/…`,
   `data_source:` pointing at the removed `stories/*.json` store, and no

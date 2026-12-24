@@ -1,0 +1,188 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="1010" height="2456" viewBox="0 0 1010 2456" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="dots-ito" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d8d2c8"/></pattern>
+<pattern id="cb-ito-dex" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#E69F00" fill-opacity="0.95"/>
+</pattern>
+<pattern id="cb-ito-syd" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#56B4E9" fill-opacity="0.85"/>
+<path d="M0,9 L9,0" fill="none" stroke="#3f7c9e" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-dave" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#009E73" fill-opacity="0.75"/>
+<path d="M0,0 L9,9" fill="none" stroke="#076e52" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-rick" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#F0E442" fill-opacity="0.65"/>
+<path d="M4.5,4.5 m-1.7,0 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0" fill="none" stroke="#a39b32" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-maggie" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#0072B2" fill-opacity="0.55"/>
+<path d="M4.5,1 V8 M1,4.5 H8" fill="none" stroke="#07517b" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-beth" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#D55E00" fill-opacity="0.45"/>
+<path d="M1,1 L8,8 M8,1 L1,8" fill="none" stroke="#914407" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+</defs>
+<rect width="1010" height="2456" fill="#faf7f2"/>
+<rect x="0" y="210.0" width="1010" height="1900.0" fill="url(#dots-ito)" opacity="0.55"/>
+<line x1="70" y1="300.0" x2="545.0" y2="300.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="300.0" x2="556.0" y2="300.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="465.0" x2="545.0" y2="465.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="465.0" x2="556.0" y2="465.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="630.0" x2="545.0" y2="630.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="630.0" x2="556.0" y2="630.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="795.0" x2="545.0" y2="795.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="795.0" x2="556.0" y2="795.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="960.0" x2="545.0" y2="960.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="960.0" x2="556.0" y2="960.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1125.0" x2="545.0" y2="1125.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1125.0" x2="556.0" y2="1125.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1290.0" x2="545.0" y2="1290.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1290.0" x2="556.0" y2="1290.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1455.0" x2="545.0" y2="1455.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1455.0" x2="556.0" y2="1455.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1620.0" x2="545.0" y2="1620.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1620.0" x2="556.0" y2="1620.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1785.0" x2="545.0" y2="1785.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1785.0" x2="556.0" y2="1785.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="2020.0" x2="545.0" y2="2020.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="2020.0" x2="556.0" y2="2020.0" stroke="#ded7cb" stroke-width="1"/>
+<text x="570.0" y="288.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE TAO OF STEVE</text>
+<text x="570.0" y="316.0" font-size="16" fill="#9a9086">≈ 0–6 min</text>
+<text x="570.0" y="346.0" font-size="16.5" font-style="italic" fill="#7d7568">Dex lays out his three rules of seduction</text>
+<text x="570.0" y="369.0" font-size="16.5" font-style="italic" fill="#7d7568">for friends who have heard it before</text>
+<text x="570.0" y="400.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ PHILOSOPHY — the code he lives by</text>
+<text x="570.0" y="422.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="422.0" font-size="24.0" font-weight="700" fill="#1b57c4">Dex</text>
+<text x="705" y="422.0" font-size="20.2" font-weight="700" fill="#6e9078">Dave</text>
+<text x="767" y="422.0" font-size="18.4" font-weight="700" fill="#9c6552">Rick</text>
+<text x="824" y="422.0" font-size="15.4" font-weight="700" fill="#b09a4e">Maggie</text>
+<text x="894" y="422.0" font-size="15.4" font-weight="700" fill="#8d7fa8">Beth</text>
+<text x="570.0" y="453.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE OLD GIRLFRIEND</text>
+<text x="570.0" y="481.0" font-size="16" fill="#9a9086">≈ 8–16 min</text>
+<text x="570.0" y="511.0" font-size="16.5" font-style="italic" fill="#7d7568">Dex meets Syd, a college girlfriend</text>
+<text x="570.0" y="534.0" font-size="16.5" font-style="italic" fill="#7d7568">he can't remember; she never forgot</text>
+<text x="570.0" y="565.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ MEET-CUTE — she remembers; he does not</text>
+<text x="570.0" y="587.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="587.0" font-size="22.9" font-weight="700" fill="#d0316a">Syd</text>
+<text x="570.0" y="618.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE METHOD</text>
+<text x="570.0" y="646.0" font-size="16" fill="#9a9086">≈ 18–30 min</text>
+<text x="570.0" y="676.0" font-size="16.5" font-style="italic" fill="#7d7568">Dex runs the Tao on Syd and</text>
+<text x="570.0" y="699.0" font-size="16.5" font-style="italic" fill="#7d7568">she is immune to every move</text>
+<text x="570.0" y="730.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ COURTSHIP — the technique meets its match</text>
+<text x="570.0" y="783.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE KINDERGARTEN</text>
+<text x="570.0" y="811.0" font-size="16" fill="#9a9086">≈ 30–38 min</text>
+<text x="570.0" y="841.0" font-size="16.5" font-style="italic" fill="#7d7568">Dex teaches kindergarten by day</text>
+<text x="570.0" y="864.0" font-size="16.5" font-style="italic" fill="#7d7568">and works the Tao by night</text>
+<text x="570.0" y="895.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CHARACTER — the double life of a Steve</text>
+<text x="570.0" y="948.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE CAMPING TRIP</text>
+<text x="570.0" y="976.0" font-size="16" fill="#9a9086">≈ 38–48 min</text>
+<text x="570.0" y="1006.0" font-size="16.5" font-style="italic" fill="#7d7568">On a camping trip with Syd, Dex</text>
+<text x="570.0" y="1029.0" font-size="16.5" font-style="italic" fill="#7d7568">doubles over with chest pains</text>
+<text x="570.0" y="1060.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CRISIS — the body interrupts the act</text>
+<text x="570.0" y="1113.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE HOSPITAL</text>
+<text x="570.0" y="1141.0" font-size="16" fill="#9a9086">≈ 48–55 min</text>
+<text x="570.0" y="1171.0" font-size="16.5" font-style="italic" fill="#7d7568">A doctor says it was only heartburn</text>
+<text x="570.0" y="1194.0" font-size="16.5" font-style="italic" fill="#7d7568">then warns him about his lifestyle</text>
+<text x="570.0" y="1225.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ WARNING — the patient does not hear it</text>
+<text x="570.0" y="1278.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE HUSBAND</text>
+<text x="570.0" y="1306.0" font-size="16" fill="#9a9086">≈ 55–65 min</text>
+<text x="570.0" y="1336.0" font-size="16.5" font-style="italic" fill="#7d7568">A husband punches Dex in the face</text>
+<text x="570.0" y="1359.0" font-size="16.5" font-style="italic" fill="#7d7568">in front of his kindergarten class</text>
+<text x="570.0" y="1390.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ COMEUPPANCE — the bill for the Tao</text>
+<text x="570.0" y="1443.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">SHE STAYS</text>
+<text x="570.0" y="1471.0" font-size="16" fill="#9a9086">≈ 65–72 min</text>
+<text x="570.0" y="1501.0" font-size="16.5" font-style="italic" fill="#7d7568">Syd comes to his house to console him</text>
+<text x="570.0" y="1524.0" font-size="16.5" font-style="italic" fill="#7d7568">and they end up sleeping together</text>
+<text x="570.0" y="1555.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CHEMISTRY — the method dissolves</text>
+<text x="570.0" y="1608.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">SHE LEARNS THE TAO</text>
+<text x="570.0" y="1636.0" font-size="16" fill="#9a9086">≈ 72–80 min</text>
+<text x="570.0" y="1666.0" font-size="16.5" font-style="italic" fill="#7d7568">Syd learns about the Tao of Steve</text>
+<text x="570.0" y="1689.0" font-size="16.5" font-style="italic" fill="#7d7568">and leaves him in disgust</text>
+<text x="570.0" y="1720.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BREAKUP — she was a conquest, not a partner</text>
+<text x="570.0" y="1773.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">DEX CHANGES</text>
+<text x="570.0" y="1801.0" font-size="16" fill="#9a9086">≈ 80–85 min</text>
+<text x="570.0" y="1831.0" font-size="16.5" font-style="italic" fill="#7d7568">Dex admits the philosophy was</text>
+<text x="570.0" y="1854.0" font-size="16.5" font-style="italic" fill="#7d7568">a way to hide from real feeling</text>
+<text x="570.0" y="1885.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ TURN — he decides to change</text>
+<text x="570.0" y="2008.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">NEW YORK</text>
+<text x="570.0" y="2036.0" font-size="16" fill="#9a9086">the coda</text>
+<text x="570.0" y="2066.0" font-size="16.5" font-style="italic" fill="#7d7568">Syd leaves him a message in New York</text>
+<text x="570.0" y="2089.0" font-size="16.5" font-style="italic" fill="#7d7568">then Dex walks in, ready to try</text>
+<text x="570.0" y="2120.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CODA — the Steve arrives without a method</text>
+<path d="M 370.4 465.0 C 370.4 489.4 373.3 498.6 373.3 523.0 L 375.3 523.0 C 375.3 498.6 378.1 489.4 378.1 465.0 Z" fill="url(#cb-ito-maggie)" fill-opacity="1"/>
+<path d="M 380.9 465.0 C 380.9 489.4 383.7 498.6 383.7 523.0 L 385.7 523.0 C 385.7 498.6 388.6 489.4 388.6 465.0 Z" fill="url(#cb-ito-beth)" fill-opacity="1"/>
+<path d="M 263.7 795.0 C 263.7 819.4 269.3 828.6 269.3 853.0 L 271.3 853.0 C 271.3 828.6 276.9 819.4 276.9 795.0 Z" fill="url(#cb-ito-dave)" fill-opacity="1"/>
+<path d="M 279.6 795.0 C 279.6 819.4 284.1 828.6 284.1 853.0 L 286.1 853.0 C 286.1 828.6 290.6 819.4 290.6 795.0 Z" fill="url(#cb-ito-rick)" fill-opacity="1"/>
+<path d="M 91.3 300.0 C 91.3 369.3 96.2 395.7 96.2 465.0 L 114.9 465.0 C 114.9 395.7 110.0 369.3 110.0 300.0 Z" fill="url(#cb-ito-dex)" fill-opacity="1"/>
+<path d="M 96.2 465.0 C 96.2 534.3 294.2 560.7 294.2 630.0 L 313.0 630.0 C 313.0 560.7 114.9 534.3 114.9 465.0 Z" fill="url(#cb-ito-dex)" fill-opacity="1"/>
+<path d="M 294.2 630.0 C 294.2 699.3 106.1 725.7 106.1 795.0 L 124.8 795.0 C 124.8 725.7 313.0 699.3 313.0 630.0 Z" fill="url(#cb-ito-dex)" fill-opacity="1"/>
+<path d="M 106.1 795.0 C 106.1 864.3 294.2 890.7 294.2 960.0 L 313.0 960.0 C 313.0 890.7 124.8 864.3 124.8 795.0 Z" fill="url(#cb-ito-dex)" fill-opacity="1"/>
+<path d="M 294.2 960.0 C 294.2 1029.3 304.1 1055.7 304.1 1125.0 L 322.9 1125.0 C 322.9 1055.7 313.0 1029.3 313.0 960.0 Z" fill="url(#cb-ito-dex)" fill-opacity="1"/>
+<path d="M 304.1 1125.0 C 304.1 1194.3 304.1 1220.7 304.1 1290.0 L 322.9 1290.0 C 322.9 1220.7 322.9 1194.3 322.9 1125.0 Z" fill="url(#cb-ito-dex)" fill-opacity="1"/>
+<path d="M 304.1 1290.0 C 304.1 1359.3 294.2 1385.7 294.2 1455.0 L 313.0 1455.0 C 313.0 1385.7 322.9 1359.3 322.9 1290.0 Z" fill="url(#cb-ito-dex)" fill-opacity="1"/>
+<path d="M 294.2 1455.0 C 294.2 1524.3 294.2 1550.7 294.2 1620.0 L 313.0 1620.0 C 313.0 1550.7 313.0 1524.3 313.0 1455.0 Z" fill="url(#cb-ito-dex)" fill-opacity="1"/>
+<path d="M 294.2 1620.0 C 294.2 1689.3 304.1 1715.7 304.1 1785.0 L 322.9 1785.0 C 322.9 1715.7 313.0 1689.3 313.0 1620.0 Z" fill="url(#cb-ito-dex)" fill-opacity="1"/>
+<path d="M 304.1 1785.0 C 304.1 1883.7 294.2 1921.3 294.2 2020.0 L 313.0 2020.0 C 313.0 1921.3 322.9 1883.7 322.9 1785.0 Z" fill="url(#cb-ito-dex)" fill-opacity="1"/>
+<path d="M 117.7 465.0 C 117.7 534.3 315.7 560.7 315.7 630.0 L 332.7 630.0 C 332.7 560.7 134.7 534.3 134.7 465.0 Z" fill="url(#cb-ito-syd)" fill-opacity="1"/>
+<path d="M 315.7 1455.0 C 315.7 1524.3 315.7 1550.7 315.7 1620.0 L 332.7 1620.0 C 332.7 1550.7 332.7 1524.3 332.7 1455.0 Z" fill="url(#cb-ito-syd)" fill-opacity="1"/>
+<path d="M 112.7 300.0 C 112.7 369.3 234.0 395.7 234.0 465.0 L 247.2 465.0 C 247.2 395.7 125.9 369.3 125.9 300.0 Z" fill="url(#cb-ito-dave)" fill-opacity="1"/>
+<path d="M 128.7 300.0 C 128.7 369.3 250.0 395.7 250.0 465.0 L 261.0 465.0 C 261.0 395.7 139.7 369.3 139.7 300.0 Z" fill="url(#cb-ito-rick)" fill-opacity="1"/>
+<path d="M 331.0 300.0 C 331.0 369.3 370.4 395.7 370.4 465.0 L 378.1 465.0 C 378.1 395.7 338.7 369.3 338.7 300.0 Z" fill="url(#cb-ito-maggie)" fill-opacity="1"/>
+<path d="M 341.5 300.0 C 341.5 369.3 380.9 395.7 380.9 465.0 L 388.6 465.0 C 388.6 395.7 349.2 369.3 349.2 300.0 Z" fill="url(#cb-ito-beth)" fill-opacity="1"/>
+<text x="100.6" y="63" font-size="24.0" font-weight="700" text-anchor="middle" fill="#1b57c4">Dex</text>
+<text x="119.3" y="100" font-size="20.2" font-weight="700" text-anchor="middle" fill="#6e9078">Dave</text>
+<text x="134.2" y="139" font-size="18.4" font-weight="700" text-anchor="middle" fill="#9c6552">Rick</text>
+<text x="334.9" y="56" font-size="15.4" font-weight="700" text-anchor="middle" fill="#b09a4e">Maggie</text>
+<text x="345.3" y="96" font-size="15.4" font-weight="700" text-anchor="middle" fill="#8d7fa8">Beth</text>
+<line x1="100.6" y1="70" x2="100.6" y2="286.0" stroke="#1b57c4" stroke-width="1" opacity="0.28"/>
+<line x1="119.3" y1="107" x2="119.3" y2="286.0" stroke="#6e9078" stroke-width="1" opacity="0.28"/>
+<line x1="134.2" y1="146" x2="134.2" y2="286.0" stroke="#9c6552" stroke-width="1" opacity="0.28"/>
+<line x1="334.9" y1="63" x2="334.9" y2="286.0" stroke="#b09a4e" stroke-width="1" opacity="0.28"/>
+<line x1="345.3" y1="103" x2="345.3" y2="286.0" stroke="#8d7fa8" stroke-width="1" opacity="0.28"/>
+<text x="60" y="2192.0" font-size="13" font-weight="700" letter-spacing="1.1" fill="#9a9086">LANES — label size follows strand width, symbol = identity, hue = Okabe–Ito</text>
+<rect x="60" y="2217" width="19" height="19" rx="2" fill="url(#cb-ito-dex)" fill-opacity="1"/>
+<text x="85" y="2227" font-size="24.0" font-weight="600" fill="#2b2622">Dex</text>
+<rect x="147" y="2217" width="17" height="18" rx="2" fill="url(#cb-ito-syd)" fill-opacity="1"/>
+<text x="170" y="2226" font-size="22.9" font-weight="600" fill="#2b2622">Syd</text>
+<rect x="231" y="2216" width="13" height="16" rx="2" fill="url(#cb-ito-dave)" fill-opacity="1"/>
+<text x="250" y="2224" font-size="20.2" font-weight="600" fill="#2b2622">Dave</text>
+<rect x="317" y="2215" width="11" height="15" rx="2" fill="url(#cb-ito-rick)" fill-opacity="1"/>
+<text x="334" y="2222" font-size="18.4" font-weight="600" fill="#2b2622">Rick</text>
+<rect x="397" y="2214" width="11" height="12" rx="2" fill="url(#cb-ito-maggie)" fill-opacity="1"/>
+<text x="411" y="2220" font-size="15.4" font-weight="600" fill="#2b2622">Maggie</text>
+<rect x="485" y="2214" width="11" height="12" rx="2" fill="url(#cb-ito-beth)" fill-opacity="1"/>
+<text x="499" y="2220" font-size="15.4" font-weight="600" fill="#2b2622">Beth</text>
+<text x="60" y="2258" font-size="14" font-style="italic" fill="#8b8377">Hatched lane = off-page.</text>
+<g class="beat-rows">
+<rect class="rowmark" id="itochart-01" data-beat="01" x="0" y="222" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-02" data-beat="02" x="0" y="387" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-03" data-beat="03" x="0" y="552" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-04" data-beat="04" x="0" y="717" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-05" data-beat="05" x="0" y="882" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-06" data-beat="06" x="0" y="1047" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-07" data-beat="07" x="0" y="1212" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-08" data-beat="08" x="0" y="1377" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-09" data-beat="09" x="0" y="1542" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-10" data-beat="10" x="0" y="1707" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-11" data-beat="11" x="0" y="1942" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<a class="beat-link" href="#beat-01"><rect class="hit" x="0" y="222" width="1010" height="156" fill="transparent"/><title>THE TAO OF STEVE</title></a>
+<a class="beat-link" href="#beat-02"><rect class="hit" x="0" y="387" width="1010" height="156" fill="transparent"/><title>THE OLD GIRLFRIEND</title></a>
+<a class="beat-link" href="#beat-03"><rect class="hit" x="0" y="552" width="1010" height="156" fill="transparent"/><title>THE METHOD</title></a>
+<a class="beat-link" href="#beat-04"><rect class="hit" x="0" y="717" width="1010" height="156" fill="transparent"/><title>THE KINDERGARTEN</title></a>
+<a class="beat-link" href="#beat-05"><rect class="hit" x="0" y="882" width="1010" height="156" fill="transparent"/><title>THE CAMPING TRIP</title></a>
+<a class="beat-link" href="#beat-06"><rect class="hit" x="0" y="1047" width="1010" height="156" fill="transparent"/><title>THE HOSPITAL</title></a>
+<a class="beat-link" href="#beat-07"><rect class="hit" x="0" y="1212" width="1010" height="156" fill="transparent"/><title>THE HUSBAND</title></a>
+<a class="beat-link" href="#beat-08"><rect class="hit" x="0" y="1377" width="1010" height="156" fill="transparent"/><title>SHE STAYS</title></a>
+<a class="beat-link" href="#beat-09"><rect class="hit" x="0" y="1542" width="1010" height="156" fill="transparent"/><title>SHE LEARNS THE TAO</title></a>
+<a class="beat-link" href="#beat-10"><rect class="hit" x="0" y="1707" width="1010" height="156" fill="transparent"/><title>DEX CHANGES</title></a>
+<a class="beat-link" href="#beat-11"><rect class="hit" x="0" y="1942" width="1010" height="156" fill="transparent"/><title>NEW YORK</title></a>
+</g>
+<line x1="60" y1="2288.4" x2="950" y2="2288.4" stroke="#ded7cb"/>
+<text x="60" y="2322.4" font-family="Georgia, serif" font-size="31" fill="#22201d">The Tao of Steve (2000) — the braid</text>
+<text x="60" y="2348.4" font-size="15.5" fill="#6f675c">11 beats, 6 lanes, 87 minutes. Time runs down the page.</text>
+<text x="60" y="2374.4" font-size="14.5" font-style="italic" fill="#9a9086">Row spacing widens before the coda — time passes there.</text>
+<text x="60" y="2400.4" font-size="14.5" font-style="italic" fill="#9a9086">Each beat names the rubric category its shape belongs to.</text>
+<text x="60" y="2426.4" font-size="14.5" font-style="italic" fill="#9a9086">Ito colour-blind mode: each strand carries its own symbol and an Okabe–Ito hue; the darker the ribbon, the heavier the character.</text>
+</svg>

@@ -1,0 +1,452 @@
+{
+ "H": 2456,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "blake": [
+    "Blake",
+    24,
+    "#6e9078"
+   ],
+   "donny": [
+    "Donny",
+    18,
+    "#b09a4e"
+   ],
+   "isabella": [
+    "Isabella",
+    14,
+    "#8d7fa8"
+   ],
+   "josh": [
+    "Josh",
+    30,
+    "#d0316a"
+   ],
+   "natalie": [
+    "Natalie",
+    34,
+    "#1b57c4"
+   ],
+   "whitney": [
+    "Whitney",
+    20,
+    "#9c6552"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE LESSON",
+    "cap": [
+     "a girl is told love is for other people",
+     "and grows up believing it"
+    ],
+    "cap_extra": [
+     "▸ SETUP — where the rule comes from",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "natalie"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "natalie"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–6 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE ARCHITECT WHO ISN'T",
+    "cap": [
+     "Natalie draws plans nobody signs,",
+     "while Whitney defends the genre"
+    ],
+    "cap_extra": [
+     "▸ STRUCTURE — the office she can't hold",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "whitney",
+     "josh"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "natalie"
+      ]
+     ],
+     [
+      350.0,
+      [
+       "whitney"
+      ]
+     ],
+     [
+      590.0,
+      [
+       "josh"
+      ]
+     ]
+    ],
+    "loc": "≈ 6–16 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE MUGGING",
+    "cap": [
+     "a stranger flirts; she is knocked out",
+     "and wakes up inside a rom-com"
+    ],
+    "cap_extra": [
+     "▸ STRUCTURE — the fall into the trope",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "natalie"
+      ]
+     ]
+    ],
+    "loc": "≈ 16–24 min",
+    "stubs": []
+   },
+   {
+    "beat": "WAKING UP IN THE PENTHOUSE",
+    "cap": [
+     "she wakes in a penthouse and a billionaire",
+     "is already in love with her"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — the genre hands her a man",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "blake"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "natalie",
+       "blake"
+      ]
+     ]
+    ],
+    "loc": "≈ 24–32 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE GAY BEST FRIEND NEXT DOOR",
+    "cap": [
+     "Donny, once a misogynist, is now",
+     "the best friend with all the advice"
+    ],
+    "cap_extra": [
+     "▸ BFF — the trope supplies a confidant",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "donny"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "natalie"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "donny"
+      ]
+     ]
+    ],
+    "loc": "≈ 32–40 min",
+    "stubs": []
+   },
+   {
+    "beat": "JOSH IS ENGAGED",
+    "cap": [
+     "Josh is engaged to Isabella, and",
+     "Natalie finds she wanted him"
+    ],
+    "cap_extra": [
+     "▸ CHEMISTRY — she finally sees her friend",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "isabella"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "natalie"
+      ]
+     ],
+     [
+      403.9,
+      [
+       "josh",
+       "isabella"
+      ]
+     ]
+    ],
+    "loc": "≈ 40–48 min",
+    "stubs": [
+     [
+      "isabella",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "BLAKE'S COURTSHIP",
+    "cap": [
+     "Blake stages the courtship in songs and",
+     "slow motion; she feels nothing"
+    ],
+    "cap_extra": [
+     "▸ STRUCTURE — a seduction with no substance",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "natalie",
+       "blake"
+      ]
+     ]
+    ],
+    "loc": "≈ 48–58 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE FANTASY BREAKS",
+    "cap": [
+     "the fantasy sours; she sends Blake",
+     "away and stops believing it"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — the trope turns on her",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "natalie"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "blake"
+      ]
+     ]
+    ],
+    "loc": "≈ 58–68 min",
+    "stubs": []
+   },
+   {
+    "beat": "BACK IN THE REAL WORLD",
+    "cap": [
+     "she wakes with the nerve she never",
+     "had and pitches her own plan"
+    ],
+    "cap_extra": [
+     "▸ STRUCTURE — the fantasy lets go",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "natalie"
+      ]
+     ],
+     [
+      350.0,
+      [
+       "blake"
+      ]
+     ],
+     [
+      590.0,
+      [
+       "whitney"
+      ]
+     ]
+    ],
+    "loc": "≈ 68–78 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE REFLECTION",
+    "cap": [
+     "Josh was never watching the billboard;",
+     "he was watching her reflection"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — the confession she can hear",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "natalie",
+       "josh"
+      ]
+     ]
+    ],
+    "loc": "≈ 78–85 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE SONG",
+    "cap": [
+     "the cast admits they have been inside",
+     "a romantic comedy the whole time"
+    ],
+    "cap_extra": [
+     "▸ EBERT — the film names its own machine",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "natalie",
+       "josh"
+      ]
+     ],
+     [
+      344.6,
+      [
+       "whitney"
+      ]
+     ],
+     [
+      506.4,
+      [
+       "donny"
+      ]
+     ],
+     [
+      668.2,
+      [
+       "blake"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "blake": 20.2,
+   "donny": 17.5,
+   "isabella": 15.4,
+   "josh": 22.5,
+   "natalie": 24.0,
+   "whitney": 18.4
+  },
+  "legend_font": {
+   "blake": 20.2,
+   "donny": 17.5,
+   "isabella": 15.4,
+   "josh": 22.5,
+   "natalie": 24.0,
+   "whitney": 18.4
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "natalie",
+   "josh",
+   "blake",
+   "whitney",
+   "donny",
+   "isabella"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "Isn't It Romantic (2019) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 6 lanes, 88 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 21/30 on the rubric — the parody earns the categories it is taking apart",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

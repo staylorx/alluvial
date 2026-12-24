@@ -1,7 +1,7 @@
 # AGENTS.md — instructions for agents working in this repo
 
-The alluvial story store — a folder of authored YAML, the Python pipeline that
-draws it, and the Dart port that reads, checks, writes and redraws it.
+The alluvial story store — a folder of authored YAML, and the Dart workspace
+that reads, checks, writes and redraws it.
 
 ## Reading order
 
@@ -16,28 +16,36 @@ If this file contradicts the bible, the bible wins until changed by proposal.
 
 ## What this repo is
 
-Two halves of one thing:
-
-- **`scripts/` + `stories/` + `out/` + `web/`** — the original Python pipeline
-  that produced every approved chart, the story store itself, the committed
-  SVGs, and the Eleventy publisher. `stories/<key>.yaml` is the source of truth;
-  read [`STORY-SCHEMA.md`](STORY-SCHEMA.md) before touching one.
-- **`dart/`** — a Dart pub workspace (Topology B) that ports the store, the
-  validator, an agent-facing CLI and **both renderers**. Both are byte-identical
-  to the Python engine, and byte-identity is the gate. Start at
-  [`dart/README.md`](dart/README.md).
+- **`stories/` + `out/` + `web/`** — the story store itself and its committed
+  artifacts. `stories/<key>.yaml` is the source of truth; read
+  [`STORY-SCHEMA.md`](STORY-SCHEMA.md) before touching one.
+- **`dart/`** — a Dart pub workspace (Topology B) that owns the whole pipeline:
+  the store, the validator, an agent-facing CLI, **both renderers**, the page
+  builder, the site publisher and the renderer goldens. There is no Python in
+  this repo (ALL-81); the original Python pipeline is retired, and its approved
+  output is frozen as the committed goldens the renderers must reproduce byte
+  for byte. Start at [`dart/README.md`](dart/README.md).
 
 ## Local wiring
 
-- `cd dart && melos run gate` — the workspace gate: analyze clean, then every
-  package's suite. The workspace root is not a package, so `dart test` there
-  exits 65; `melos run <task>` is the one entry point (§2.1, §11).
-- `python dart/tool/render_reference.py <dir>` + `number_corpus.py <dir>` —
-  generate the reference corpus the renderer gate compares against. The Dart
-  side SKIPS when it is absent; it never invents a reference. (Spelled `python`,
-  not `python3`: the Windows dev host's `python3` is a pyenv-win shim with no
-  version selected, so it fails as written; use `python3` on POSIX.)
-- `python scripts/stories_yaml.py validate` — the Python-side store gate.
+- `cd dart && dart run melos run gate` — the workspace gate: analyze clean, the
+  store canonical (`store-format`), the store schema-valid (`validate`), then
+  every package's suite. `melos` is not on `PATH`; call it through `dart run`.
+  The workspace root is not a package, so `dart test` there exits 65;
+  `melos run <task>` is the one entry point (§2.1, §11).
+- The reference goldens are COMMITTED at
+  `dart/packages/alluvial_render/test/goldens/` (SVGs + spec JSON +
+  `numbers.tsv` + `manifest.json`), and the suites read them by default — no
+  interpreter, no generation step, no skip when a file is missing (a broken
+  checkout fails). `numbers.tsv` records CPython's own formatting and is frozen;
+  it is never regenerated. Refreshing a golden is a deliberate act:
+  `cd dart/packages/alluvial_render && dart run tool/render_goldens.dart`
+  rewrites the SVGs, spec JSON and manifest from the Dart renderers and the diff
+  of the goldens is the review. `ALLUVIAL_REFERENCE`, `ALLUVIAL_STORE` and
+  `ALLUVIAL_NUMBERS` still point the suites at another corpus, store or fixture.
+- `cd dart/packages/alluvial_cli && dart run tool/build_site.dart <site-clone>`
+  — emit the staylorx.com charts and `stories.json` (the port of the retired
+  `web/build_eleventy.py`; byte-identical for the same store).
 - Never `git add -A` here: a parallel session can leave unrelated edits in the
   tree. Stage by path.
 

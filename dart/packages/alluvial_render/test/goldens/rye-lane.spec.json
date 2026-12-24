@@ -1,0 +1,449 @@
+{
+ "H": 2291,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "dom": [
+    "Dom",
+    34,
+    "#1b57c4"
+   ],
+   "eric": [
+    "Eric",
+    16,
+    "#b09a4e"
+   ],
+   "gia": [
+    "Gia",
+    18,
+    "#6e9078"
+   ],
+   "jules": [
+    "Jules",
+    20,
+    "#9c6552"
+   ],
+   "mona": [
+    "Mona",
+    12,
+    "#6f8f96"
+   ],
+   "nathan": [
+    "Nathan",
+    15,
+    "#8d7fa8"
+   ],
+   "yas": [
+    "Yas",
+    33,
+    "#d0316a"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE TOILET AT THE EXHIBITION",
+    "cap": [
+     "Dom is crying in the toilet at a friend's",
+     "art show; Yas walks in on him"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — a shared cubicle, not a marriage",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "dom",
+     "yas",
+     "nathan"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "dom",
+       "yas"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "nathan"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–7 min",
+    "stubs": []
+   },
+   {
+    "beat": "RYE LANE MARKET",
+    "cap": [
+     "they walk the market and trade stories",
+     "of the breakups that brought them here"
+    ],
+    "cap_extra": [
+     "▸ CHEMISTRY — two strangers, one afternoon",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "dom",
+       "yas"
+      ]
+     ]
+    ],
+    "loc": "≈ 7–18 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE RESTAURANT",
+    "cap": [
+     "Yas crashes Dom's lunch with Gia and",
+     "Eric, posing as the woman he met singing"
+    ],
+    "cap_extra": [
+     "▸ CONFRONTATION — the ex, met on her own terms",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "gia",
+     "eric"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "dom",
+       "yas"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "gia",
+       "eric"
+      ]
+     ]
+    ],
+    "loc": "≈ 18–30 min",
+    "stubs": [
+     [
+      "gia",
+      "out",
+      null
+     ],
+     [
+      "eric",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "LUNCH AT THE TORTILLA SHOP",
+    "cap": [
+     "over lunch Yas explains why Jules was",
+     "wrong; Dom suggests stealing her record"
+    ],
+    "cap_extra": [
+     "▸ CONFESSION — the second breakup, told plainly",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "dom",
+       "yas"
+      ]
+     ]
+    ],
+    "loc": "≈ 30–42 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE HUNT FOR THE KEY",
+    "cap": [
+     "they hunt for Jules's spare key and Dom",
+     "is caught in the knickers drawer"
+    ],
+    "cap_extra": [
+     [
+      "▸ CAPER — the plan fails in a stranger's",
+      "hallway"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "dom",
+       "yas"
+      ]
+     ]
+    ],
+    "loc": "≈ 42–52 min",
+    "stubs": []
+   },
+   {
+    "beat": "MONA'S KARAOKE BAR",
+    "cap": [
+     "to win the key they must sing karaoke,",
+     "and Yas kisses Dom on the way out"
+    ],
+    "cap_extra": [
+     "▸ CHEMISTRY — the duet is the date",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "mona"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "dom",
+       "yas"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "mona"
+      ]
+     ]
+    ],
+    "loc": "≈ 52–62 min",
+    "stubs": [
+     [
+      "mona",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE BREAK-IN",
+    "cap": [
+     "Jules and his girlfriend catch them; he",
+     "says he did the dumping; Dom storms off"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — the lie, not the ex, ends the day",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "jules"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "dom",
+       "yas"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "jules"
+      ]
+     ]
+    ],
+    "loc": "≈ 62–72 min",
+    "stubs": [
+     [
+      "jules",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "MONTHS APART",
+    "cap": [
+     "months pass; both date other people but",
+     "neither can forget the other"
+    ],
+    "cap_extra": [
+     "▸ THE GAP — separate lanes for the first time",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "dom"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "yas"
+      ]
+     ]
+    ],
+    "loc": "≈ 72–78 min",
+    "stubs": []
+   },
+   {
+    "beat": "NATHAN'S SECOND EXHIBITION",
+    "cap": [
+     "at Nathan's second show Dom takes a call",
+     "and Yas waves to him from a boat"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — the tourist-wave, turned into a vow",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "dom"
+      ]
+     ],
+     [
+      350.0,
+      [
+       "yas"
+      ]
+     ],
+     [
+      590.0,
+      [
+       "nathan"
+      ]
+     ]
+    ],
+    "loc": "≈ 78–80 min",
+    "stubs": [
+     [
+      "nathan",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE EMBRACE AT THE RIVER",
+    "cap": [
+     "he runs down to the river and waits for",
+     "the boat to land; they kiss"
+    ],
+    "cap_extra": [
+     "▸ PAGE ONE — the pair share a lane again",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "dom",
+       "yas"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "dom": 24.0,
+   "eric": 16.5,
+   "gia": 17.5,
+   "jules": 18.4,
+   "mona": 14.3,
+   "nathan": 15.9,
+   "yas": 23.6
+  },
+  "legend_font": {
+   "dom": 24.0,
+   "eric": 16.5,
+   "gia": 17.5,
+   "jules": 18.4,
+   "mona": 14.3,
+   "nathan": 15.9,
+   "yas": 23.6
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "dom",
+   "yas",
+   "gia",
+   "jules",
+   "eric",
+   "nathan",
+   "mona"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "Rye Lane (2023) — the braid",
+    "title"
+   ],
+   [
+    "10 beats, 7 lanes, 82 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 26/30 on the rubric — one day, two breakups, and a walk that never leaves the pair's side of the page",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1855.0
+  ]
+ }
+}

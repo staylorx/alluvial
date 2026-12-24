@@ -1,0 +1,450 @@
+{
+ "H": 2456,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "george": [
+    "George",
+    16,
+    "#8d7fa8"
+   ],
+   "glenn": [
+    "Glenn",
+    19,
+    "#9c6552"
+   ],
+   "holly": [
+    "Holly",
+    14,
+    "#b08a94"
+   ],
+   "julia": [
+    "Julia",
+    31,
+    "#d0316a"
+   ],
+   "linda": [
+    "Linda",
+    18,
+    "#6e9078"
+   ],
+   "robbie": [
+    "Robbie",
+    34,
+    "#1b57c4"
+   ],
+   "rosie": [
+    "Rosie",
+    15,
+    "#6f8f96"
+   ],
+   "sammy": [
+    "Sammy",
+    17,
+    "#b09a4e"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE FIRST RECEPTION",
+    "cap": [
+     "Robbie's band plays a reception; he is",
+     "engaged to Linda and sure of his life"
+    ],
+    "cap_extra": [
+     "▸ OPENING — the job and the wedding he expects",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "robbie",
+     "linda",
+     "sammy",
+     "george"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "robbie",
+       "linda"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "sammy",
+       "george"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–8 min",
+    "stubs": []
+   },
+   {
+    "beat": "LEFT AT THE ALTAR",
+    "cap": [
+     "Linda leaves a note on the wedding day and",
+     "walks out; Robbie is left at the altar"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — she leaves before the vows",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "robbie"
+      ]
+     ]
+    ],
+    "loc": "≈ 10–20 min",
+    "stubs": []
+   },
+   {
+    "beat": "\"LOVE STINKS\"",
+    "cap": [
+     "Shattered, Robbie hijacks another reception",
+     "with 'Love Stinks' and insults the guests"
+    ],
+    "cap_extra": [
+     "▸ LOW POINT — the job becomes the wound",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "robbie",
+       "sammy",
+       "george"
+      ]
+     ]
+    ],
+    "loc": "≈ 22–30 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE WAITRESS",
+    "cap": [
+     "Robbie meets Julia, a waitress working the",
+     "same receptions; they talk and hit it off"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — two people already promised",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "julia"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "robbie",
+       "julia"
+      ]
+     ]
+    ],
+    "loc": "≈ 30–38 min",
+    "stubs": []
+   },
+   {
+    "beat": "HELPING JULIA PLAN",
+    "cap": [
+     "Julia is engaged to Glenn; Robbie helps her",
+     "plan the wedding and they grow closer"
+    ],
+    "cap_extra": [
+     "▸ FRIENDSHIP — the aisle he starts walking",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "glenn",
+     "holly"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "robbie",
+       "julia"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "glenn"
+      ]
+     ],
+     [
+      562.3,
+      [
+       "sammy",
+       "holly"
+      ]
+     ]
+    ],
+    "loc": "≈ 40–52 min",
+    "stubs": []
+   },
+   {
+    "beat": "ROSIE'S ADVICE",
+    "cap": [
+     "Rosie, his grandmother, tells him not to",
+     "give up on love; she is on his side"
+    ],
+    "cap_extra": [
+     "▸ ADVICE — the elder voice in his corner",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "rosie"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "robbie",
+       "rosie"
+      ]
+     ]
+    ],
+    "loc": "≈ 52–60 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE SONG FOR JULIA",
+    "cap": [
+     "Robbie writes Julia a song and sings it to",
+     "her; she is heading out to see Glenn"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — the first song meant only for her",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "robbie",
+       "julia"
+      ]
+     ]
+    ],
+    "loc": "≈ 60–70 min",
+    "stubs": []
+   },
+   {
+    "beat": "LINDA, IN LAS VEGAS",
+    "cap": [
+     "In Las Vegas Julia sees Robbie with Linda",
+     "and misreads it; she pulls away from him"
+    ],
+    "cap_extra": [
+     "▸ MISREAD — neither says what they mean",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "robbie",
+       "linda"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "julia"
+      ]
+     ]
+    ],
+    "loc": "≈ 70–80 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE PLANE WEDDING",
+    "cap": [
+     "Glenn and Julia's wedding is set on a plane",
+     "to Las Vegas that same day; Robbie learns"
+    ],
+    "cap_extra": [
+     "▸ THE CLOCK — a wedding nobody told him about",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "julia",
+       "glenn"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "robbie"
+      ]
+     ]
+    ],
+    "loc": "≈ 80–88 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE RACE TO THE AIRPORT",
+    "cap": [
+     "Rosie, Sammy, George and Holly get him to",
+     "the airport and onto the plane in time"
+    ],
+    "cap_extra": [
+     "▸ THE RACE — the friends get him aboard",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "robbie",
+       "sammy",
+       "george",
+       "rosie",
+       "holly"
+      ]
+     ]
+    ],
+    "loc": "≈ 88–94 min",
+    "stubs": []
+   },
+   {
+    "beat": "GROW OLD WITH YOU",
+    "cap": [
+     "Robbie takes the cabin microphone and sings",
+     "'Grow Old with You'; Julia walks from Glenn"
+    ],
+    "cap_extra": [
+     "▸ GRAND GESTURE — the song lands this time",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "robbie",
+       "julia"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "glenn"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "george": 16.5,
+   "glenn": 17.9,
+   "holly": 15.4,
+   "julia": 22.9,
+   "linda": 17.5,
+   "robbie": 24.0,
+   "rosie": 15.9,
+   "sammy": 17.0
+  },
+  "legend_font": {
+   "george": 16.5,
+   "glenn": 17.9,
+   "holly": 15.4,
+   "julia": 22.9,
+   "linda": 17.5,
+   "robbie": 24.0,
+   "rosie": 15.9,
+   "sammy": 17.0
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "robbie",
+   "julia",
+   "linda",
+   "glenn",
+   "sammy",
+   "george",
+   "rosie",
+   "holly"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "The Wedding Singer (1998) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 8 lanes, 96 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 25/30 on the rubric",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

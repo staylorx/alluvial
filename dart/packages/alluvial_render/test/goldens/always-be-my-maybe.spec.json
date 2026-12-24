@@ -1,0 +1,450 @@
+{
+ "H": 2291,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "brandon": [
+    "Brandon",
+    16,
+    "#9c6552"
+   ],
+   "dad": [
+    "Marcus' dad",
+    15,
+    "#8d7fa8"
+   ],
+   "jenny": [
+    "Jenny",
+    15,
+    "#b09a4e"
+   ],
+   "judy": [
+    "Judy",
+    18,
+    "#6e9078"
+   ],
+   "keanu": [
+    "Keanu",
+    18,
+    "#6f8f96"
+   ],
+   "marcus": [
+    "Marcus",
+    31,
+    "#d0316a"
+   ],
+   "sasha": [
+    "Sasha",
+    32,
+    "#1b57c4"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "NEXT DOOR",
+    "cap": [
+     "two kids next door in San Francisco; his",
+     "mother feeds her when her parents don't"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — a childhood, not a courtship",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "sasha",
+     "marcus",
+     "judy",
+     "dad"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "sasha",
+       "marcus"
+      ]
+     ],
+     [
+      412.6,
+      [
+       "judy"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "dad"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–8 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE TEENAGE FLING",
+    "cap": [
+     "his mother dies; grief, then sex, then a",
+     "fight that ends sixteen years of contact"
+    ],
+    "cap_extra": [
+     [
+      "▸ BREAKUP — the wound the film keeps returning",
+      "to"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "sasha",
+       "marcus"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "judy"
+      ]
+     ]
+    ],
+    "loc": "≈ 8–20 min",
+    "stubs": [
+     [
+      "judy",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "SIXTEEN YEARS LATER",
+    "cap": [
+     "she is a famous chef with a fiancé and a",
+     "cookbook; he still plays the same rooms"
+    ],
+    "cap_extra": [
+     "▸ THE SPLIT — two lives, one city",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "brandon",
+     "jenny"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "sasha",
+       "brandon"
+      ]
+     ],
+     [
+      421.6,
+      [
+       "marcus",
+       "jenny",
+       "dad"
+      ]
+     ]
+    ],
+    "loc": "≈ 20–28 min",
+    "stubs": []
+   },
+   {
+    "beat": "BRANDON IS CANCELLED",
+    "cap": [
+     "he delays the wedding once more; she ends",
+     "it and comes home to open a restaurant"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — her career outranks his timetables",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "sasha",
+       "brandon"
+      ]
+     ],
+     [
+      421.6,
+      [
+       "marcus",
+       "jenny",
+       "dad"
+      ]
+     ]
+    ],
+    "loc": "≈ 28–35 min",
+    "stubs": [
+     [
+      "brandon",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE AIR CONDITIONING",
+    "cap": [
+     "he and his father fit the air conditioning",
+     "in her rented house; old friction returns"
+    ],
+    "cap_extra": [
+     "▸ THE RE-MEET — sixteen years in one doorway",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "sasha",
+       "marcus",
+       "dad"
+      ]
+     ]
+    ],
+    "loc": "≈ 35–45 min",
+    "stubs": []
+   },
+   {
+    "beat": "FRIENDS AGAIN",
+    "cap": [
+     "they walk, eat and laugh again; he tells",
+     "his father he is not over her at all"
+    ],
+    "cap_extra": [
+     "▸ FRIENDSHIP — the old ease comes back",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "sasha",
+       "marcus"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "dad"
+      ]
+     ]
+    ],
+    "loc": "≈ 45–55 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE DOUBLE DATE",
+    "cap": [
+     "a double date with Keanu Reeves ends in",
+     "a brawl, a confession and a walked-out Jenny"
+    ],
+    "cap_extra": [
+     "▸ THE TURN — every truth said in the worst room",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "keanu"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "sasha",
+       "keanu"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "marcus",
+       "jenny"
+      ]
+     ]
+    ],
+    "loc": "≈ 55–70 min",
+    "stubs": [
+     [
+      "jenny",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "HER OPENING",
+    "cap": [
+     "he takes her back to the neighborhood;",
+     "at her opening he feels like a guest"
+    ],
+    "cap_extra": [
+     "▸ THE STRAIN — her world keeps shrinking his",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "sasha",
+       "marcus"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "dad"
+      ]
+     ]
+    ],
+    "loc": "≈ 70–85 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE ARGUMENT",
+    "cap": [
+     "an argument ends the evening; she flies",
+     "back to New York and stops replying"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — both right, neither listening",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "sasha",
+       "marcus"
+      ]
+     ]
+    ],
+    "loc": "≈ 85–95 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE SONG",
+    "cap": [
+     "he flies to New York and plays her a song",
+     "at her own restaurant; she takes him back"
+    ],
+    "cap_extra": [
+     "▸ THE GESTURE — he shows up, which is the point",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "sasha",
+       "marcus"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "brandon": 17.0,
+   "dad": 16.4,
+   "jenny": 16.4,
+   "judy": 18.0,
+   "keanu": 18.0,
+   "marcus": 23.6,
+   "sasha": 24.0
+  },
+  "legend_font": {
+   "brandon": 17.0,
+   "dad": 16.4,
+   "jenny": 16.4,
+   "judy": 18.0,
+   "keanu": 18.0,
+   "marcus": 23.6,
+   "sasha": 24.0
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "sasha",
+   "marcus",
+   "judy",
+   "brandon",
+   "jenny",
+   "dad",
+   "keanu"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "Always Be My Maybe (2019) — the braid",
+    "title"
+   ],
+   [
+    "10 beats, 7 lanes, 101 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 29/30 on the rubric — 29 — ties When Harry Met Sally at the top of the table",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1855.0
+  ]
+ }
+}

@@ -1,0 +1,432 @@
+{
+ "H": 2430,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "beth": [
+    "Beth",
+    14,
+    "#8d7fa8"
+   ],
+   "dave": [
+    "Dave",
+    24,
+    "#6e9078"
+   ],
+   "dex": [
+    "Dex",
+    34,
+    "#1b57c4"
+   ],
+   "maggie": [
+    "Maggie",
+    14,
+    "#b09a4e"
+   ],
+   "rick": [
+    "Rick",
+    20,
+    "#9c6552"
+   ],
+   "syd": [
+    "Syd",
+    31,
+    "#d0316a"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE TAO OF STEVE",
+    "cap": [
+     "Dex lays out his three rules of seduction",
+     "for friends who have heard it before"
+    ],
+    "cap_extra": [
+     "▸ PHILOSOPHY — the code he lives by",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "dex",
+     "dave",
+     "rick",
+     "maggie",
+     "beth"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "dex",
+       "dave",
+       "rick"
+      ]
+     ],
+     [
+      518.4,
+      [
+       "maggie",
+       "beth"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–6 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE OLD GIRLFRIEND",
+    "cap": [
+     "Dex meets Syd, a college girlfriend",
+     "he can't remember; she never forgot"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — she remembers; he does not",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "syd"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "dex",
+       "syd"
+      ]
+     ],
+     [
+      350.0,
+      [
+       "dave",
+       "rick"
+      ]
+     ],
+     [
+      590.0,
+      [
+       "maggie",
+       "beth"
+      ]
+     ]
+    ],
+    "loc": "≈ 8–16 min",
+    "stubs": [
+     [
+      "maggie",
+      "out",
+      null
+     ],
+     [
+      "beth",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE METHOD",
+    "cap": [
+     "Dex runs the Tao on Syd and",
+     "she is immune to every move"
+    ],
+    "cap_extra": [
+     "▸ COURTSHIP — the technique meets its match",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "dex",
+       "syd"
+      ]
+     ]
+    ],
+    "loc": "≈ 18–30 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE KINDERGARTEN",
+    "cap": [
+     "Dex teaches kindergarten by day",
+     "and works the Tao by night"
+    ],
+    "cap_extra": [
+     "▸ CHARACTER — the double life of a Steve",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "dex"
+      ]
+     ],
+     [
+      403.9,
+      [
+       "dave",
+       "rick"
+      ]
+     ]
+    ],
+    "loc": "≈ 30–38 min",
+    "stubs": [
+     [
+      "dave",
+      "out",
+      null
+     ],
+     [
+      "rick",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE CAMPING TRIP",
+    "cap": [
+     "On a camping trip with Syd, Dex",
+     "doubles over with chest pains"
+    ],
+    "cap_extra": [
+     "▸ CRISIS — the body interrupts the act",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "dex",
+       "syd"
+      ]
+     ]
+    ],
+    "loc": "≈ 38–48 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE HOSPITAL",
+    "cap": [
+     "A doctor says it was only heartburn",
+     "then warns him about his lifestyle"
+    ],
+    "cap_extra": [
+     "▸ WARNING — the patient does not hear it",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "dex"
+      ]
+     ]
+    ],
+    "loc": "≈ 48–55 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE HUSBAND",
+    "cap": [
+     "A husband punches Dex in the face",
+     "in front of his kindergarten class"
+    ],
+    "cap_extra": [
+     "▸ COMEUPPANCE — the bill for the Tao",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "dex"
+      ]
+     ]
+    ],
+    "loc": "≈ 55–65 min",
+    "stubs": []
+   },
+   {
+    "beat": "SHE STAYS",
+    "cap": [
+     "Syd comes to his house to console him",
+     "and they end up sleeping together"
+    ],
+    "cap_extra": [
+     "▸ CHEMISTRY — the method dissolves",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "dex",
+       "syd"
+      ]
+     ]
+    ],
+    "loc": "≈ 65–72 min",
+    "stubs": []
+   },
+   {
+    "beat": "SHE LEARNS THE TAO",
+    "cap": [
+     "Syd learns about the Tao of Steve",
+     "and leaves him in disgust"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — she was a conquest, not a partner",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "dex",
+       "syd"
+      ]
+     ]
+    ],
+    "loc": "≈ 72–80 min",
+    "stubs": []
+   },
+   {
+    "beat": "DEX CHANGES",
+    "cap": [
+     "Dex admits the philosophy was",
+     "a way to hide from real feeling"
+    ],
+    "cap_extra": [
+     "▸ TURN — he decides to change",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "dex"
+      ]
+     ]
+    ],
+    "loc": "≈ 80–85 min",
+    "stubs": []
+   },
+   {
+    "beat": "NEW YORK",
+    "cap": [
+     "Syd leaves him a message in New York",
+     "then Dex walks in, ready to try"
+    ],
+    "cap_extra": [
+     "▸ CODA — the Steve arrives without a method",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "dex",
+       "syd"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "beth": 15.4,
+   "dave": 20.2,
+   "dex": 24.0,
+   "maggie": 15.4,
+   "rick": 18.4,
+   "syd": 22.9
+  },
+  "legend_font": {
+   "beth": 15.4,
+   "dave": 20.2,
+   "dex": 24.0,
+   "maggie": 15.4,
+   "rick": 18.4,
+   "syd": 22.9
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "dex",
+   "syd",
+   "dave",
+   "rick",
+   "maggie",
+   "beth"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "The Tao of Steve (2000) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 6 lanes, 87 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

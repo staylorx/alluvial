@@ -1,0 +1,495 @@
+{
+ "H": 2689,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "aurelia": [
+    "Aurelia",
+    22,
+    "#b09a4e"
+   ],
+   "billy": [
+    "Billy",
+    26,
+    "#6f8f96"
+   ],
+   "daniel": [
+    "Daniel",
+    30,
+    "#6e9078"
+   ],
+   "harry": [
+    "Harry",
+    24,
+    "#8d7fa8"
+   ],
+   "jamie": [
+    "Jamie",
+    32,
+    "#1b57c4"
+   ],
+   "karen": [
+    "Karen",
+    32,
+    "#d0316a"
+   ],
+   "others": [
+    "others",
+    20,
+    "#b08a94"
+   ],
+   "sam": [
+    "Sam",
+    30,
+    "#9c6552"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE ARRIVALS GATE",
+    "cap": [
+     "the Prime Minister's voiceover plays over",
+     "families",
+     "embracing at Heathrow before Christmas"
+    ],
+    "cap_extra": [
+     "▸ FRAME — the arrivals hall the film ends in",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "others"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–5 min",
+    "stubs": []
+   },
+   {
+    "beat": "BILLY MACK",
+    "cap": [
+     "Billy Mack records a novelty Christmas single",
+     "and",
+     "mocks it while manager Joe books the chat shows"
+    ],
+    "cap_extra": [
+     "▸ BFF — Joe takes the jokes and stays",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "billy"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "billy"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 5–12 min",
+    "stubs": []
+   },
+   {
+    "beat": "DOWNING STREET",
+    "cap": [
+     "New prime minister David meets Natalie, a",
+     "junior",
+     "staffer at Number 10, and likes her at once"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — Downing Street, of all places",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 15–22 min",
+    "stubs": []
+   },
+   {
+    "beat": "JAMIE'S HOME TRUTH",
+    "cap": [
+     "Jamie finds his girlfriend with his own brother",
+     "and",
+     "leaves London to write in the south of France"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — he puts a country between them",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "jamie"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "jamie"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 18–25 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE HOUSEKEEPER",
+    "cap": [
+     "At the French house Jamie falls for Aurelia,",
+     "who",
+     "keeps the place and shares not one word of",
+     "English"
+    ],
+    "cap_extra": [
+     [
+      "▸ MEET-CUTE — they fall in love by sign",
+      "language"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [
+     "aurelia"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "jamie",
+       "aurelia"
+      ]
+     ]
+    ],
+    "loc": "≈ 25–35 min",
+    "stubs": []
+   },
+   {
+    "beat": "DANIEL AND SAM",
+    "cap": [
+     "Daniel is bringing up his stepson Sam alone;",
+     "his",
+     "wife has died and Sam loves a girl in his class"
+    ],
+    "cap_extra": [
+     "▸ FAMILY — grief and a crush in one house",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "daniel",
+     "sam"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "daniel",
+       "sam"
+      ]
+     ]
+    ],
+    "loc": "≈ 30–42 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE NECKLACE",
+    "cap": [
+     "Harry buys a gold necklace for his assistant",
+     "Mia;",
+     "his wife Karen sees him pay and says nothing"
+    ],
+    "cap_extra": [
+     [
+      "▸ BREAKUP — the marriage turns on a shop",
+      "counter"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "harry"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "karen"
+      ]
+     ]
+    ],
+    "loc": "≈ 60–75 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE SCHOOL CONCERT",
+    "cap": [
+     "Sam has learned the drums to impress Joanna and",
+     "plays the school Christmas show to reach her"
+    ],
+    "cap_extra": [
+     [
+      "▸ GESTURE — the stepfather sits in the front",
+      "row"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "daniel",
+       "sam"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 85–95 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE CUE CARDS",
+    "cap": [
+     "Mark calls at Juliet's door on Christmas Eve",
+     "with",
+     "cards that say he loves her, then walks away"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — a confession that asks for nothing",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 95–105 min",
+    "stubs": []
+   },
+   {
+    "beat": "CHRISTMAS EVE",
+    "cap": [
+     "Karen unwraps a Joni Mitchell CD instead of the",
+     "necklace, and cries in the bedroom on her own"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — she thanks him and keeps the peace",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "harry",
+       "others"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "karen"
+      ]
+     ]
+    ],
+    "loc": "≈ 100–108 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE AIRPORT RUN",
+    "cap": [
+     "Sam runs past airport security to tell Joanna",
+     "he",
+     "loves her before her flight back to America"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — the boy outruns the film's grownups",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "daniel",
+       "sam"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 108–118 min",
+    "stubs": []
+   },
+   {
+    "beat": "ARRIVALS",
+    "cap": [
+     "At Heathrow arrivals Jamie proposes to Aurelia",
+     "in",
+     "Portuguese, and the film returns where it began"
+    ],
+    "cap_extra": [
+     "▸ CODA — back where the voiceover started",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "jamie",
+       "aurelia"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "daniel",
+       "sam"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "others"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "aurelia": 19.9,
+   "billy": 21.6,
+   "daniel": 23.2,
+   "harry": 20.8,
+   "jamie": 24.0,
+   "karen": 24.0,
+   "others": 19.0,
+   "sam": 23.2
+  },
+  "legend_font": {
+   "aurelia": 19.9,
+   "billy": 21.6,
+   "daniel": 23.2,
+   "harry": 20.8,
+   "jamie": 24.0,
+   "karen": 24.0,
+   "others": 19.0,
+   "sam": 23.2
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "jamie",
+   "karen",
+   "daniel",
+   "sam",
+   "billy",
+   "harry",
+   "aurelia",
+   "others"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "Love Actually (2003) — the braid",
+    "title"
+   ],
+   [
+    "12 beats, 8 lanes, 135 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 19/30 on the rubric",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   1950.0,
+   2185.0
+  ]
+ }
+}

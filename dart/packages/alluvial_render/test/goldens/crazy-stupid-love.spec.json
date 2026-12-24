@@ -1,0 +1,532 @@
+{
+ "H": 2269,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "cal": [
+    "Cal",
+    32,
+    "#1b57c4"
+   ],
+   "emily": [
+    "Emily",
+    28,
+    "#d0316a"
+   ],
+   "hannah": [
+    "Hannah",
+    24,
+    "#b09a4e"
+   ],
+   "jacob": [
+    "Jacob",
+    26,
+    "#6e9078"
+   ],
+   "jessica": [
+    "Jessica",
+    16,
+    "#6f8f96"
+   ],
+   "robbie": [
+    "Robbie",
+    18,
+    "#8d7fa8"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE CAR RIDE",
+    "cap": [
+     "she says she slept with someone;",
+     "he opens the door and gets out"
+    ],
+    "cap_extra": [
+     "▸ the split happens in minute nine",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "cal"
+      ]
+     ],
+     [
+      290.0,
+      [
+       "emily"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "robbie"
+      ]
+     ],
+     [
+      650.0,
+      [
+       "jessica"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–10 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE BAR",
+    "cap": [
+     "Jacob takes the sad man in hand",
+     "and rebuilds him as a stranger"
+    ],
+    "cap_extra": [
+     "▸ the best-friend category, inverted",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "cal",
+       "jacob"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "emily"
+      ]
+     ],
+     [
+      562.3,
+      [
+       "robbie",
+       "jessica"
+      ]
+     ]
+    ],
+    "loc": "≈ 10–25 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE BABYSITTER",
+    "cap": [
+     "Robbie is in love with Jessica,",
+     "who is fifteen and unimpressed"
+    ],
+    "cap_extra": [
+     "▸ the wrong-scale crush",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "cal",
+       "jacob"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "robbie",
+       "jessica"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "emily"
+      ]
+     ]
+    ],
+    "loc": "≈ 25–35 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE NEW CAL",
+    "cap": [
+     "he sleeps with nine women and",
+     "still texts his wife at midnight"
+    ],
+    "cap_extra": [
+     "▸ chemistry, wearing a new suit",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "cal"
+      ]
+     ],
+     [
+      271.8,
+      [
+       "jacob"
+      ]
+     ],
+     [
+      433.6,
+      [
+       "emily"
+      ]
+     ],
+     [
+      595.4,
+      [
+       "robbie",
+       "jessica"
+      ]
+     ]
+    ],
+    "loc": "≈ 35–48 min",
+    "stubs": []
+   },
+   {
+    "beat": "HANNAH",
+    "cap": [
+     "Jacob meets the one woman",
+     "who does not want the move"
+    ],
+    "cap_extra": [
+     "▸ the bar's own meet-cute",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "cal"
+      ]
+     ],
+     [
+      256.9,
+      [
+       "jacob",
+       "hannah"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "emily"
+      ]
+     ],
+     [
+      616.9,
+      [
+       "robbie",
+       "jessica"
+      ]
+     ]
+    ],
+    "loc": "≈ 48–62 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE CONFESSION",
+    "cap": [
+     "Emily tells Cal the affair was",
+     "a cry, and he half hears it"
+    ],
+    "cap_extra": [
+     "▸ the split is still live",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "cal"
+      ]
+     ],
+     [
+      256.9,
+      [
+       "emily"
+      ]
+     ],
+     [
+      403.9,
+      [
+       "jacob",
+       "hannah"
+      ]
+     ],
+     [
+      616.9,
+      [
+       "robbie",
+       "jessica"
+      ]
+     ]
+    ],
+    "loc": "≈ 62–72 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE SPEECH",
+    "cap": [
+     "Robbie's graduation speech is",
+     "the film's thesis, said out loud"
+    ],
+    "cap_extra": [
+     "▸ the ebert scene, plainly",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "cal"
+      ]
+     ],
+     [
+      256.9,
+      [
+       "emily"
+      ]
+     ],
+     [
+      403.9,
+      [
+       "jacob",
+       "hannah"
+      ]
+     ],
+     [
+      616.9,
+      [
+       "robbie",
+       "jessica"
+      ]
+     ]
+    ],
+    "loc": "≈ 72–84 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE DINNER",
+    "cap": [
+     "every strand lands in one house:",
+     "the wife, the lover, the son, the sitter"
+    ],
+    "cap_extra": [
+     "▸ the collision the film built to",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "cal",
+       "emily"
+      ]
+     ],
+     [
+      350.0,
+      [
+       "jacob",
+       "hannah"
+      ]
+     ],
+     [
+      590.0,
+      [
+       "robbie",
+       "jessica"
+      ]
+     ]
+    ],
+    "loc": "≈ 84–96 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE YARD",
+    "cap": [
+     "the drunk speech in the garden;",
+     "the film decides who means it"
+    ],
+    "cap_extra": [
+     "▸ the gesture, badly timed",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "cal",
+       "emily"
+      ]
+     ],
+     [
+      301.6,
+      [
+       "jacob"
+      ]
+     ],
+     [
+      433.7,
+      [
+       "hannah"
+      ]
+     ],
+     [
+      565.8,
+      [
+       "robbie"
+      ]
+     ],
+     [
+      697.9,
+      [
+       "jessica"
+      ]
+     ]
+    ],
+    "loc": "≈ 96–108 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE PARK",
+    "cap": [
+     "Cal and Emily sit on a bench with",
+     "the marriage still unresolved"
+    ],
+    "cap_extra": [
+     "▸ no tidy ending, on purpose",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "cal",
+       "emily"
+      ]
+     ],
+     [
+      323.1,
+      [
+       "jacob",
+       "hannah"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "robbie"
+      ]
+     ],
+     [
+      683.1,
+      [
+       "jessica"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "cal": 24.0,
+   "emily": 22.4,
+   "hannah": 20.8,
+   "jacob": 21.6,
+   "jessica": 17.0,
+   "robbie": 18.0
+  },
+  "legend_font": {
+   "cal": 24.0,
+   "emily": 22.4,
+   "hannah": 20.8,
+   "jacob": 21.6,
+   "jessica": 17.0,
+   "robbie": 18.0
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "cal",
+   "emily",
+   "jacob",
+   "hannah",
+   "robbie",
+   "jessica"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "Crazy, Stupid, Love (2011) — the braid",
+    "title"
+   ],
+   [
+    "10 beats, 6 lanes, 118 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 24/30 on the rubric — the ensemble keeps splitting into pairs that then collide",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1855.0
+  ]
+ }
+}

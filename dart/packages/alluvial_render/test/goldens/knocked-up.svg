@@ -1,0 +1,158 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="1010" height="2456" viewBox="0 0 1010 2456" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d8d2c8"/></pattern></defs>
+<rect width="1010" height="2456" fill="#faf7f2"/>
+<rect x="0" y="210.0" width="1010" height="1900.0" fill="url(#dots)" opacity="0.55"/>
+<line x1="70" y1="300.0" x2="545.0" y2="300.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="300.0" x2="556.0" y2="300.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="465.0" x2="545.0" y2="465.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="465.0" x2="556.0" y2="465.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="630.0" x2="545.0" y2="630.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="630.0" x2="556.0" y2="630.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="795.0" x2="545.0" y2="795.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="795.0" x2="556.0" y2="795.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="960.0" x2="545.0" y2="960.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="960.0" x2="556.0" y2="960.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1125.0" x2="545.0" y2="1125.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1125.0" x2="556.0" y2="1125.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1290.0" x2="545.0" y2="1290.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1290.0" x2="556.0" y2="1290.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1455.0" x2="545.0" y2="1455.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1455.0" x2="556.0" y2="1455.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1620.0" x2="545.0" y2="1620.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1620.0" x2="556.0" y2="1620.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1785.0" x2="545.0" y2="1785.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1785.0" x2="556.0" y2="1785.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="2020.0" x2="545.0" y2="2020.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="2020.0" x2="556.0" y2="2020.0" stroke="#ded7cb" stroke-width="1"/>
+<text x="570.0" y="288.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE NIGHTCLUB</text>
+<text x="570.0" y="316.0" font-size="16" fill="#9a9086">≈ 8–18 min</text>
+<text x="570.0" y="346.0" font-size="16.5" font-style="italic" fill="#7d7568">alison meets ben at a club the night of her</text>
+<text x="570.0" y="369.0" font-size="16.5" font-style="italic" fill="#7d7568">promotion; they drink and sleep together</text>
+<text x="570.0" y="400.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ MEET-CUTE — the whole premise in one night</text>
+<text x="570.0" y="422.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="422.0" font-size="24.0" font-weight="700" fill="#1b57c4">Ben</text>
+<text x="705" y="422.0" font-size="24.0" font-weight="700" fill="#d0316a">Alison</text>
+<text x="570.0" y="453.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE MORNING AFTER</text>
+<text x="570.0" y="481.0" font-size="16" fill="#9a9086">≈ 18–28 min</text>
+<text x="570.0" y="511.0" font-size="16.5" font-style="italic" fill="#7d7568">over breakfast they find they have nothing</text>
+<text x="570.0" y="534.0" font-size="16.5" font-style="italic" fill="#7d7568">in common; ben goes home disappointed</text>
+<text x="570.0" y="565.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ FALSE ENDING — no reason to stay</text>
+<text x="570.0" y="618.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">EIGHT WEEKS LATER</text>
+<text x="570.0" y="646.0" font-size="16" fill="#9a9086">≈ 28–38 min</text>
+<text x="570.0" y="676.0" font-size="16.5" font-style="italic" fill="#7d7568">alison's morning sickness hits during an</text>
+<text x="570.0" y="699.0" font-size="16.5" font-style="italic" fill="#7d7568">interview, and she learns she is pregnant</text>
+<text x="570.0" y="730.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ DISCOVERY — one night becomes nine months</text>
+<text x="570.0" y="783.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">BEN SIGNS ON</text>
+<text x="570.0" y="811.0" font-size="16" fill="#9a9086">≈ 38–50 min</text>
+<text x="570.0" y="841.0" font-size="16.5" font-style="italic" fill="#7d7568">alison calls ben; he shows up for the</text>
+<text x="570.0" y="864.0" font-size="16.5" font-style="italic" fill="#7d7568">doctor's appointments and tries to help</text>
+<text x="570.0" y="895.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ GESTURE — the slacker turns up anyway</text>
+<text x="570.0" y="948.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">MEETING THE FAMILY</text>
+<text x="570.0" y="976.0" font-size="16" fill="#9a9086">≈ 50–62 min</text>
+<text x="570.0" y="1006.0" font-size="16.5" font-style="italic" fill="#7d7568">ben meets debbie and pete, alison's sister</text>
+<text x="570.0" y="1029.0" font-size="16.5" font-style="italic" fill="#7d7568">and brother-in-law, and bonds with pete</text>
+<text x="570.0" y="1060.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BFF — the friendship that carries the B plot</text>
+<text x="570.0" y="1082.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="1082.0" font-size="21.3" font-weight="700" fill="#6e9078">Debbie</text>
+<text x="739" y="1082.0" font-size="21.3" font-weight="700" fill="#9c6552">Pete</text>
+<text x="570.0" y="1113.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE ROOMMATES</text>
+<text x="570.0" y="1141.0" font-size="16" fill="#9a9086">≈ 62–70 min</text>
+<text x="570.0" y="1171.0" font-size="16.5" font-style="italic" fill="#7d7568">ben's jobless roommates run a celebrity</text>
+<text x="570.0" y="1194.0" font-size="16.5" font-style="italic" fill="#7d7568">nudity website and mock his new life</text>
+<text x="570.0" y="1225.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BFF — the friends he has to grow past</text>
+<text x="570.0" y="1247.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="1247.0" font-size="18.7" font-weight="700" fill="#b09a4e">the friends</text>
+<text x="570.0" y="1278.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">DEBBIE'S SUSPICIONS</text>
+<text x="570.0" y="1306.0" font-size="16" fill="#9a9086">≈ 70–82 min</text>
+<text x="570.0" y="1336.0" font-size="16.5" font-style="italic" fill="#7d7568">debbie suspects pete is cheating and their</text>
+<text x="570.0" y="1359.0" font-size="16.5" font-style="italic" fill="#7d7568">marriage comes apart beside the romance</text>
+<text x="570.0" y="1390.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ OBSTACLE — the marriage in the next room</text>
+<text x="570.0" y="1443.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">VEGAS WITHOUT HER</text>
+<text x="570.0" y="1471.0" font-size="16" fill="#9a9086">≈ 82–95 min</text>
+<text x="570.0" y="1501.0" font-size="16.5" font-style="italic" fill="#7d7568">ben goes to las vegas with pete for the</text>
+<text x="570.0" y="1524.0" font-size="16.5" font-style="italic" fill="#7d7568">fantasy baseball draft, leaving alison</text>
+<text x="570.0" y="1555.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ ESCAPADE — pete's escape hatch, lent out</text>
+<text x="570.0" y="1608.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE SPLIT</text>
+<text x="570.0" y="1636.0" font-size="16" fill="#9a9086">≈ 95–110 min</text>
+<text x="570.0" y="1666.0" font-size="16.5" font-style="italic" fill="#7d7568">ben and alison break up, and debbie and</text>
+<text x="570.0" y="1689.0" font-size="16.5" font-style="italic" fill="#7d7568">pete's marriage is falling apart too</text>
+<text x="570.0" y="1720.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BREAKUP — the middle act's whole point</text>
+<text x="570.0" y="1773.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">BEN GROWS UP</text>
+<text x="570.0" y="1801.0" font-size="16" fill="#9a9086">≈ 110–120 min</text>
+<text x="570.0" y="1831.0" font-size="16.5" font-style="italic" fill="#7d7568">ben reads up on pregnancy with his friends</text>
+<text x="570.0" y="1854.0" font-size="16.5" font-style="italic" fill="#7d7568">and finds a place of his own to be ready</text>
+<text x="570.0" y="1885.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ TURN — the slacker starts to show up</text>
+<text x="570.0" y="2008.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE BIRTH</text>
+<text x="570.0" y="2036.0" font-size="16" fill="#9a9086">the coda</text>
+<text x="570.0" y="2066.0" font-size="16.5" font-style="italic" fill="#7d7568">alison goes into labor; ben reaches the</text>
+<text x="570.0" y="2089.0" font-size="16.5" font-style="italic" fill="#7d7568">hospital and stays for the birth</text>
+<text x="570.0" y="2120.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ END — a family of a kind nobody planned</text>
+<path d="M 120.4 1785.0 C 120.4 1809.4 124.9 1818.6 124.9 1843.0 L 126.9 1843.0 C 126.9 1818.6 131.4 1809.4 131.4 1785.0 Z" fill="#b09a4e" fill-opacity="0.8"/>
+<path d="M 106.4 300.0 C 106.4 369.3 294.0 395.7 294.0 465.0 L 312.1 465.0 C 312.1 395.7 124.6 369.3 124.6 300.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 294.0 795.0 C 294.0 864.3 96.0 890.7 96.0 960.0 L 114.1 960.0 C 114.1 890.7 312.1 864.3 312.1 795.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 96.0 960.0 C 96.0 1029.3 297.6 1055.7 297.6 1125.0 L 315.7 1125.0 C 315.7 1055.7 114.1 1029.3 114.1 960.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 297.6 1125.0 C 297.6 1194.3 294.0 1220.7 294.0 1290.0 L 312.1 1290.0 C 312.1 1220.7 315.7 1194.3 315.7 1125.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 294.0 1290.0 C 294.0 1359.3 97.9 1385.7 97.9 1455.0 L 116.0 1455.0 C 116.0 1385.7 312.1 1359.3 312.1 1290.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 97.9 1455.0 C 97.9 1524.3 106.4 1550.7 106.4 1620.0 L 124.6 1620.0 C 124.6 1550.7 116.0 1524.3 116.0 1455.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 106.4 1620.0 C 106.4 1689.3 99.5 1715.7 99.5 1785.0 L 117.7 1785.0 C 117.7 1715.7 124.6 1689.3 124.6 1620.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 99.5 1785.0 C 99.5 1883.7 294.0 1921.3 294.0 2020.0 L 312.1 2020.0 C 312.1 1921.3 117.7 1883.7 117.7 1785.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 304.4 300.0 C 304.4 369.3 314.9 395.7 314.9 465.0 L 333.0 465.0 C 333.0 395.7 322.6 369.3 322.6 300.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 314.9 465.0 C 314.9 534.3 304.4 560.7 304.4 630.0 L 322.6 630.0 C 322.6 560.7 333.0 534.3 333.0 465.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 304.4 630.0 C 304.4 699.3 314.9 725.7 314.9 795.0 L 333.0 795.0 C 333.0 725.7 322.6 699.3 322.6 630.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 314.9 795.0 C 314.9 864.3 116.9 890.7 116.9 960.0 L 135.0 960.0 C 135.0 890.7 333.0 864.3 333.0 795.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 314.9 1290.0 C 314.9 1359.3 295.9 1385.7 295.9 1455.0 L 314.0 1455.0 C 314.0 1385.7 333.0 1359.3 333.0 1290.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 295.9 1455.0 C 295.9 1524.3 205.4 1550.7 205.4 1620.0 L 223.6 1620.0 C 223.6 1550.7 314.0 1524.3 314.0 1455.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 205.4 1620.0 C 205.4 1689.3 295.9 1715.7 295.9 1785.0 L 314.0 1785.0 C 314.0 1715.7 223.6 1689.3 223.6 1620.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 295.9 1785.0 C 295.9 1883.7 314.9 1921.3 314.9 2020.0 L 333.0 2020.0 C 333.0 1921.3 314.0 1883.7 314.0 1785.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 99.8 1290.0 C 99.8 1359.3 316.8 1385.7 316.8 1455.0 L 331.1 1455.0 C 331.1 1385.7 114.1 1359.3 114.1 1290.0 Z" fill="#6e9078" fill-opacity="0.82"/>
+<path d="M 316.8 1455.0 C 316.8 1524.3 306.4 1550.7 306.4 1620.0 L 320.6 1620.0 C 320.6 1550.7 331.1 1524.3 331.1 1455.0 Z" fill="#6e9078" fill-opacity="0.82"/>
+<path d="M 306.4 1620.0 C 306.4 1689.3 316.8 1715.7 316.8 1785.0 L 331.1 1785.0 C 331.1 1715.7 320.6 1689.3 320.6 1620.0 Z" fill="#6e9078" fill-opacity="0.82"/>
+<path d="M 116.9 1290.0 C 116.9 1359.3 118.8 1385.7 118.8 1455.0 L 133.1 1455.0 C 133.1 1385.7 131.2 1359.3 131.2 1290.0 Z" fill="#9c6552" fill-opacity="0.82"/>
+<path d="M 118.8 1455.0 C 118.8 1524.3 405.4 1550.7 405.4 1620.0 L 419.6 1620.0 C 419.6 1550.7 133.1 1524.3 133.1 1455.0 Z" fill="#9c6552" fill-opacity="0.82"/>
+<text x="115.5" y="63" font-size="24.0" font-weight="700" text-anchor="middle" fill="#1b57c4">Ben</text>
+<text x="313.5" y="63" font-size="24.0" font-weight="700" text-anchor="middle" fill="#d0316a">Alison</text>
+<line x1="115.5" y1="70" x2="115.5" y2="286.0" stroke="#1b57c4" stroke-width="1" opacity="0.28"/>
+<line x1="313.5" y1="70" x2="313.5" y2="286.0" stroke="#d0316a" stroke-width="1" opacity="0.28"/>
+<text x="60" y="2192.0" font-size="13" font-weight="700" letter-spacing="1.1" fill="#9a9086">LANES — label size follows strand width</text>
+<rect x="60" y="2219" width="18" height="15" rx="2" fill="#1b57c4" fill-opacity="0.85"/>
+<text x="84" y="2227" font-size="24.0" font-weight="600" fill="#2b2622">Ben</text>
+<rect x="146" y="2219" width="18" height="15" rx="2" fill="#d0316a" fill-opacity="0.85"/>
+<text x="170" y="2227" font-size="24.0" font-weight="600" fill="#2b2622">Alison</text>
+<rect x="273" y="2218" width="14" height="13" rx="2" fill="#6e9078" fill-opacity="0.85"/>
+<text x="293" y="2225" font-size="21.3" font-weight="600" fill="#2b2622">Debbie</text>
+<rect x="387" y="2218" width="14" height="13" rx="2" fill="#9c6552" fill-opacity="0.85"/>
+<text x="407" y="2225" font-size="21.3" font-weight="600" fill="#2b2622">Pete</text>
+<rect x="476" y="2217" width="11" height="12" rx="2" fill="#b09a4e" fill-opacity="0.85"/>
+<text x="493" y="2223" font-size="18.7" font-weight="600" fill="#2b2622">the friends</text>
+<text x="60" y="2258" font-size="14" font-style="italic" fill="#8b8377">Hatched lane = off-page.</text>
+<g class="beat-rows">
+<rect class="rowmark" id="chart-01" data-beat="01" x="0" y="222" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-02" data-beat="02" x="0" y="387" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-03" data-beat="03" x="0" y="552" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-04" data-beat="04" x="0" y="717" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-05" data-beat="05" x="0" y="882" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-06" data-beat="06" x="0" y="1047" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-07" data-beat="07" x="0" y="1212" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-08" data-beat="08" x="0" y="1377" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-09" data-beat="09" x="0" y="1542" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-10" data-beat="10" x="0" y="1707" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-11" data-beat="11" x="0" y="1942" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<a class="beat-link" href="#beat-01"><rect class="hit" x="0" y="222" width="1010" height="156" fill="transparent"/><title>THE NIGHTCLUB</title></a>
+<a class="beat-link" href="#beat-02"><rect class="hit" x="0" y="387" width="1010" height="156" fill="transparent"/><title>THE MORNING AFTER</title></a>
+<a class="beat-link" href="#beat-03"><rect class="hit" x="0" y="552" width="1010" height="156" fill="transparent"/><title>EIGHT WEEKS LATER</title></a>
+<a class="beat-link" href="#beat-04"><rect class="hit" x="0" y="717" width="1010" height="156" fill="transparent"/><title>BEN SIGNS ON</title></a>
+<a class="beat-link" href="#beat-05"><rect class="hit" x="0" y="882" width="1010" height="156" fill="transparent"/><title>MEETING THE FAMILY</title></a>
+<a class="beat-link" href="#beat-06"><rect class="hit" x="0" y="1047" width="1010" height="156" fill="transparent"/><title>THE ROOMMATES</title></a>
+<a class="beat-link" href="#beat-07"><rect class="hit" x="0" y="1212" width="1010" height="156" fill="transparent"/><title>DEBBIE'S SUSPICIONS</title></a>
+<a class="beat-link" href="#beat-08"><rect class="hit" x="0" y="1377" width="1010" height="156" fill="transparent"/><title>VEGAS WITHOUT HER</title></a>
+<a class="beat-link" href="#beat-09"><rect class="hit" x="0" y="1542" width="1010" height="156" fill="transparent"/><title>THE SPLIT</title></a>
+<a class="beat-link" href="#beat-10"><rect class="hit" x="0" y="1707" width="1010" height="156" fill="transparent"/><title>BEN GROWS UP</title></a>
+<a class="beat-link" href="#beat-11"><rect class="hit" x="0" y="1942" width="1010" height="156" fill="transparent"/><title>THE BIRTH</title></a>
+</g>
+<line x1="60" y1="2288.4" x2="950" y2="2288.4" stroke="#ded7cb"/>
+<text x="60" y="2322.4" font-family="Georgia, serif" font-size="31" fill="#22201d">Knocked Up (2007) — the braid</text>
+<text x="60" y="2348.4" font-size="15.5" fill="#6f675c">11 beats, 5 lanes, 129 minutes. Time runs down the page.</text>
+<text x="60" y="2374.4" font-size="14.5" font-style="italic" fill="#9a9086">Row spacing widens before the coda — time passes there.</text>
+<text x="60" y="2400.4" font-size="14.5" font-style="italic" fill="#9a9086">Each beat names the rubric category its shape belongs to.</text>
+<text x="60" y="2426.4" font-size="14.5" font-style="italic" fill="#9a9086">Scored 22/30 on the rubric — the rare comedy that keeps the marriage in frame</text>
+</svg>

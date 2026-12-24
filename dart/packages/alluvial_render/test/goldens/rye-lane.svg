@@ -1,0 +1,160 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="1010" height="2291" viewBox="0 0 1010 2291" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d8d2c8"/></pattern></defs>
+<rect width="1010" height="2291" fill="#faf7f2"/>
+<rect x="0" y="210.0" width="1010" height="1735.0" fill="url(#dots)" opacity="0.55"/>
+<line x1="70" y1="300.0" x2="545.0" y2="300.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="300.0" x2="556.0" y2="300.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="465.0" x2="545.0" y2="465.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="465.0" x2="556.0" y2="465.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="630.0" x2="545.0" y2="630.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="630.0" x2="556.0" y2="630.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="795.0" x2="545.0" y2="795.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="795.0" x2="556.0" y2="795.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="960.0" x2="545.0" y2="960.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="960.0" x2="556.0" y2="960.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1125.0" x2="545.0" y2="1125.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1125.0" x2="556.0" y2="1125.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1290.0" x2="545.0" y2="1290.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1290.0" x2="556.0" y2="1290.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1455.0" x2="545.0" y2="1455.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1455.0" x2="556.0" y2="1455.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1620.0" x2="545.0" y2="1620.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1620.0" x2="556.0" y2="1620.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1855.0" x2="545.0" y2="1855.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1855.0" x2="556.0" y2="1855.0" stroke="#ded7cb" stroke-width="1"/>
+<text x="570.0" y="288.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE TOILET AT THE EXHIBITION</text>
+<text x="570.0" y="316.0" font-size="16" fill="#9a9086">≈ 0–7 min</text>
+<text x="570.0" y="346.0" font-size="16.5" font-style="italic" fill="#7d7568">Dom is crying in the toilet at a friend's</text>
+<text x="570.0" y="369.0" font-size="16.5" font-style="italic" fill="#7d7568">art show; Yas walks in on him</text>
+<text x="570.0" y="400.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ MEET-CUTE — a shared cubicle, not a marriage</text>
+<text x="570.0" y="422.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="422.0" font-size="24.0" font-weight="700" fill="#1b57c4">Dom</text>
+<text x="705" y="422.0" font-size="23.6" font-weight="700" fill="#d0316a">Yas</text>
+<text x="761" y="422.0" font-size="15.9" font-weight="700" fill="#8d7fa8">Nathan</text>
+<text x="570.0" y="453.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">RYE LANE MARKET</text>
+<text x="570.0" y="481.0" font-size="16" fill="#9a9086">≈ 7–18 min</text>
+<text x="570.0" y="511.0" font-size="16.5" font-style="italic" fill="#7d7568">they walk the market and trade stories</text>
+<text x="570.0" y="534.0" font-size="16.5" font-style="italic" fill="#7d7568">of the breakups that brought them here</text>
+<text x="570.0" y="565.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CHEMISTRY — two strangers, one afternoon</text>
+<text x="570.0" y="618.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE RESTAURANT</text>
+<text x="570.0" y="646.0" font-size="16" fill="#9a9086">≈ 18–30 min</text>
+<text x="570.0" y="676.0" font-size="16.5" font-style="italic" fill="#7d7568">Yas crashes Dom's lunch with Gia and</text>
+<text x="570.0" y="699.0" font-size="16.5" font-style="italic" fill="#7d7568">Eric, posing as the woman he met singing</text>
+<text x="570.0" y="730.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CONFRONTATION — the ex, met on her own terms</text>
+<text x="570.0" y="752.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="752.0" font-size="17.5" font-weight="700" fill="#6e9078">Gia</text>
+<text x="693" y="752.0" font-size="16.5" font-weight="700" fill="#b09a4e">Eric</text>
+<text x="570.0" y="783.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">LUNCH AT THE TORTILLA SHOP</text>
+<text x="570.0" y="811.0" font-size="16" fill="#9a9086">≈ 30–42 min</text>
+<text x="570.0" y="841.0" font-size="16.5" font-style="italic" fill="#7d7568">over lunch Yas explains why Jules was</text>
+<text x="570.0" y="864.0" font-size="16.5" font-style="italic" fill="#7d7568">wrong; Dom suggests stealing her record</text>
+<text x="570.0" y="895.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CONFESSION — the second breakup, told plainly</text>
+<text x="570.0" y="948.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE HUNT FOR THE KEY</text>
+<text x="570.0" y="976.0" font-size="16" fill="#9a9086">≈ 42–52 min</text>
+<text x="570.0" y="1006.0" font-size="16.5" font-style="italic" fill="#7d7568">they hunt for Jules's spare key and Dom</text>
+<text x="570.0" y="1029.0" font-size="16.5" font-style="italic" fill="#7d7568">is caught in the knickers drawer</text>
+<text x="570.0" y="1060.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CAPER — the plan fails in a stranger's</text>
+<text x="570.0" y="1082.0" font-size="15.5" font-weight="700" fill="#8a6a1f">hallway</text>
+<text x="570.0" y="1113.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">MONA'S KARAOKE BAR</text>
+<text x="570.0" y="1141.0" font-size="16" fill="#9a9086">≈ 52–62 min</text>
+<text x="570.0" y="1171.0" font-size="16.5" font-style="italic" fill="#7d7568">to win the key they must sing karaoke,</text>
+<text x="570.0" y="1194.0" font-size="16.5" font-style="italic" fill="#7d7568">and Yas kisses Dom on the way out</text>
+<text x="570.0" y="1225.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CHEMISTRY — the duet is the date</text>
+<text x="570.0" y="1247.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="1247.0" font-size="14.3" font-weight="700" fill="#6f8f96">Mona</text>
+<text x="570.0" y="1278.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE BREAK-IN</text>
+<text x="570.0" y="1306.0" font-size="16" fill="#9a9086">≈ 62–72 min</text>
+<text x="570.0" y="1336.0" font-size="16.5" font-style="italic" fill="#7d7568">Jules and his girlfriend catch them; he</text>
+<text x="570.0" y="1359.0" font-size="16.5" font-style="italic" fill="#7d7568">says he did the dumping; Dom storms off</text>
+<text x="570.0" y="1390.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BREAKUP — the lie, not the ex, ends the day</text>
+<text x="570.0" y="1412.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="1412.0" font-size="18.4" font-weight="700" fill="#9c6552">Jules</text>
+<text x="570.0" y="1443.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">MONTHS APART</text>
+<text x="570.0" y="1471.0" font-size="16" fill="#9a9086">≈ 72–78 min</text>
+<text x="570.0" y="1501.0" font-size="16.5" font-style="italic" fill="#7d7568">months pass; both date other people but</text>
+<text x="570.0" y="1524.0" font-size="16.5" font-style="italic" fill="#7d7568">neither can forget the other</text>
+<text x="570.0" y="1555.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE GAP — separate lanes for the first time</text>
+<text x="570.0" y="1608.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">NATHAN'S SECOND EXHIBITION</text>
+<text x="570.0" y="1636.0" font-size="16" fill="#9a9086">≈ 78–80 min</text>
+<text x="570.0" y="1666.0" font-size="16.5" font-style="italic" fill="#7d7568">at Nathan's second show Dom takes a call</text>
+<text x="570.0" y="1689.0" font-size="16.5" font-style="italic" fill="#7d7568">and Yas waves to him from a boat</text>
+<text x="570.0" y="1720.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ GESTURE — the tourist-wave, turned into a vow</text>
+<text x="570.0" y="1843.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE EMBRACE AT THE RIVER</text>
+<text x="570.0" y="1871.0" font-size="16" fill="#9a9086">the coda</text>
+<text x="570.0" y="1901.0" font-size="16.5" font-style="italic" fill="#7d7568">he runs down to the river and waits for</text>
+<text x="570.0" y="1924.0" font-size="16.5" font-style="italic" fill="#7d7568">the boat to land; they kiss</text>
+<text x="570.0" y="1955.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ PAGE ONE — the pair share a lane again</text>
+<path d="M 302.8 630.0 C 302.8 654.4 306.7 663.6 306.7 688.0 L 308.7 688.0 C 308.7 663.6 312.7 654.4 312.7 630.0 Z" fill="#6e9078" fill-opacity="0.8"/>
+<path d="M 315.4 630.0 C 315.4 654.4 318.8 663.6 318.8 688.0 L 320.8 688.0 C 320.8 663.6 324.2 654.4 324.2 630.0 Z" fill="#b09a4e" fill-opacity="0.8"/>
+<path d="M 346.6 1125.0 C 346.6 1149.4 348.9 1158.6 348.9 1183.0 L 350.9 1183.0 C 350.9 1158.6 353.2 1149.4 353.2 1125.0 Z" fill="#6f8f96" fill-opacity="0.8"/>
+<path d="M 344.4 1290.0 C 344.4 1314.4 348.9 1323.6 348.9 1348.0 L 350.9 1348.0 C 350.9 1323.6 355.4 1314.4 355.4 1290.0 Z" fill="#9c6552" fill-opacity="0.8"/>
+<path d="M 375.4 1620.0 C 375.4 1644.4 378.5 1653.6 378.5 1678.0 L 380.5 1678.0 C 380.5 1653.6 383.6 1644.4 383.6 1620.0 Z" fill="#8d7fa8" fill-opacity="0.8"/>
+<path d="M 95.7 300.0 C 95.7 369.3 293.7 395.7 293.7 465.0 L 312.4 465.0 C 312.4 395.7 114.4 369.3 114.4 300.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 293.7 465.0 C 293.7 534.3 95.7 560.7 95.7 630.0 L 114.4 630.0 C 114.4 560.7 312.4 534.3 312.4 465.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 95.7 630.0 C 95.7 699.3 293.7 725.7 293.7 795.0 L 312.4 795.0 C 312.4 725.7 114.4 699.3 114.4 630.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 293.7 795.0 C 293.7 864.3 293.7 890.7 293.7 960.0 L 312.4 960.0 C 312.4 890.7 312.4 864.3 312.4 795.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 293.7 960.0 C 293.7 1029.3 95.7 1055.7 95.7 1125.0 L 114.4 1125.0 C 114.4 1055.7 312.4 1029.3 312.4 960.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 95.7 1125.0 C 95.7 1194.3 95.7 1220.7 95.7 1290.0 L 114.4 1290.0 C 114.4 1220.7 114.4 1194.3 114.4 1125.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 95.7 1290.0 C 95.7 1359.3 106.1 1385.7 106.1 1455.0 L 124.8 1455.0 C 124.8 1385.7 114.4 1359.3 114.4 1290.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 106.1 1455.0 C 106.1 1524.3 106.1 1550.7 106.1 1620.0 L 124.8 1620.0 C 124.8 1550.7 124.8 1524.3 124.8 1455.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 106.1 1620.0 C 106.1 1718.7 293.7 1756.3 293.7 1855.0 L 312.4 1855.0 C 312.4 1756.3 124.8 1718.7 124.8 1620.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 117.1 300.0 C 117.1 369.3 315.1 395.7 315.1 465.0 L 333.3 465.0 C 333.3 395.7 135.3 369.3 135.3 300.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 315.1 465.0 C 315.1 534.3 117.1 560.7 117.1 630.0 L 135.3 630.0 C 135.3 560.7 333.3 534.3 333.3 465.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 117.1 630.0 C 117.1 699.3 315.1 725.7 315.1 795.0 L 333.3 795.0 C 333.3 725.7 135.3 699.3 135.3 630.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 315.1 795.0 C 315.1 864.3 315.1 890.7 315.1 960.0 L 333.3 960.0 C 333.3 890.7 333.3 864.3 333.3 795.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 315.1 960.0 C 315.1 1029.3 117.1 1055.7 117.1 1125.0 L 135.3 1125.0 C 135.3 1055.7 333.3 1029.3 333.3 960.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 117.1 1125.0 C 117.1 1194.3 117.1 1220.7 117.1 1290.0 L 135.3 1290.0 C 135.3 1220.7 135.3 1194.3 135.3 1125.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 117.1 1290.0 C 117.1 1359.3 304.4 1385.7 304.4 1455.0 L 322.6 1455.0 C 322.6 1385.7 135.3 1359.3 135.3 1290.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 304.4 1455.0 C 304.4 1524.3 238.4 1550.7 238.4 1620.0 L 256.6 1620.0 C 256.6 1550.7 322.6 1524.3 322.6 1455.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 238.4 1620.0 C 238.4 1718.7 315.1 1756.3 315.1 1855.0 L 333.3 1855.0 C 333.3 1756.3 256.6 1718.7 256.6 1620.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<text x="105.0" y="63" font-size="24.0" font-weight="700" text-anchor="middle" fill="#1b57c4">Dom</text>
+<text x="126.2" y="103" font-size="23.6" font-weight="700" text-anchor="middle" fill="#d0316a">Yas</text>
+<text x="349.9" y="57" font-size="15.9" font-weight="700" text-anchor="middle" fill="#8d7fa8">Nathan</text>
+<line x1="105.0" y1="70" x2="105.0" y2="286.0" stroke="#1b57c4" stroke-width="1" opacity="0.28"/>
+<line x1="126.2" y1="110" x2="126.2" y2="286.0" stroke="#d0316a" stroke-width="1" opacity="0.28"/>
+<line x1="349.9" y1="64" x2="349.9" y2="286.0" stroke="#8d7fa8" stroke-width="1" opacity="0.28"/>
+<text x="60" y="2027.0" font-size="13" font-weight="700" letter-spacing="1.1" fill="#9a9086">LANES — label size follows strand width</text>
+<rect x="60" y="2054" width="19" height="15" rx="2" fill="#1b57c4" fill-opacity="0.85"/>
+<text x="85" y="2062" font-size="24.0" font-weight="600" fill="#2b2622">Dom</text>
+<rect x="147" y="2054" width="18" height="15" rx="2" fill="#d0316a" fill-opacity="0.85"/>
+<text x="171" y="2061" font-size="23.6" font-weight="600" fill="#2b2622">Yas</text>
+<rect x="233" y="2051" width="10" height="11" rx="2" fill="#6e9078" fill-opacity="0.85"/>
+<text x="249" y="2057" font-size="17.5" font-weight="600" fill="#2b2622">Gia</text>
+<rect x="300" y="2052" width="11" height="11" rx="2" fill="#9c6552" fill-opacity="0.85"/>
+<text x="317" y="2057" font-size="18.4" font-weight="600" fill="#2b2622">Jules</text>
+<rect x="391" y="2051" width="9" height="10" rx="2" fill="#b09a4e" fill-opacity="0.85"/>
+<text x="406" y="2056" font-size="16.5" font-weight="600" fill="#2b2622">Eric</text>
+<rect x="465" y="2050" width="8" height="10" rx="2" fill="#8d7fa8" fill-opacity="0.85"/>
+<text x="479" y="2055" font-size="15.9" font-weight="600" fill="#2b2622">Nathan</text>
+<rect x="554" y="2050" width="7" height="9" rx="2" fill="#6f8f96" fill-opacity="0.85"/>
+<text x="567" y="2054" font-size="14.3" font-weight="600" fill="#2b2622">Mona</text>
+<text x="60" y="2093" font-size="14" font-style="italic" fill="#8b8377">Hatched lane = off-page.</text>
+<g class="beat-rows">
+<rect class="rowmark" id="chart-01" data-beat="01" x="0" y="222" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-02" data-beat="02" x="0" y="387" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-03" data-beat="03" x="0" y="552" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-04" data-beat="04" x="0" y="717" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-05" data-beat="05" x="0" y="882" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-06" data-beat="06" x="0" y="1047" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-07" data-beat="07" x="0" y="1212" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-08" data-beat="08" x="0" y="1377" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-09" data-beat="09" x="0" y="1542" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-10" data-beat="10" x="0" y="1777" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<a class="beat-link" href="#beat-01"><rect class="hit" x="0" y="222" width="1010" height="156" fill="transparent"/><title>THE TOILET AT THE EXHIBITION</title></a>
+<a class="beat-link" href="#beat-02"><rect class="hit" x="0" y="387" width="1010" height="156" fill="transparent"/><title>RYE LANE MARKET</title></a>
+<a class="beat-link" href="#beat-03"><rect class="hit" x="0" y="552" width="1010" height="156" fill="transparent"/><title>THE RESTAURANT</title></a>
+<a class="beat-link" href="#beat-04"><rect class="hit" x="0" y="717" width="1010" height="156" fill="transparent"/><title>LUNCH AT THE TORTILLA SHOP</title></a>
+<a class="beat-link" href="#beat-05"><rect class="hit" x="0" y="882" width="1010" height="156" fill="transparent"/><title>THE HUNT FOR THE KEY</title></a>
+<a class="beat-link" href="#beat-06"><rect class="hit" x="0" y="1047" width="1010" height="156" fill="transparent"/><title>MONA'S KARAOKE BAR</title></a>
+<a class="beat-link" href="#beat-07"><rect class="hit" x="0" y="1212" width="1010" height="156" fill="transparent"/><title>THE BREAK-IN</title></a>
+<a class="beat-link" href="#beat-08"><rect class="hit" x="0" y="1377" width="1010" height="156" fill="transparent"/><title>MONTHS APART</title></a>
+<a class="beat-link" href="#beat-09"><rect class="hit" x="0" y="1542" width="1010" height="156" fill="transparent"/><title>NATHAN'S SECOND EXHIBITION</title></a>
+<a class="beat-link" href="#beat-10"><rect class="hit" x="0" y="1777" width="1010" height="156" fill="transparent"/><title>THE EMBRACE AT THE RIVER</title></a>
+</g>
+<line x1="60" y1="2123.4" x2="950" y2="2123.4" stroke="#ded7cb"/>
+<text x="60" y="2157.4" font-family="Georgia, serif" font-size="31" fill="#22201d">Rye Lane (2023) — the braid</text>
+<text x="60" y="2183.4" font-size="15.5" fill="#6f675c">10 beats, 7 lanes, 82 minutes. Time runs down the page.</text>
+<text x="60" y="2209.4" font-size="14.5" font-style="italic" fill="#9a9086">Row spacing widens before the coda — time passes there.</text>
+<text x="60" y="2235.4" font-size="14.5" font-style="italic" fill="#9a9086">Each beat names the rubric category its shape belongs to.</text>
+<text x="60" y="2261.4" font-size="14.5" font-style="italic" fill="#9a9086">Scored 26/30 on the rubric — one day, two breakups, and a walk that never leaves the pair's side of the page</text>
+</svg>

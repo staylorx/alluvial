@@ -1,0 +1,447 @@
+{
+ "H": 2456,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "azmat": [
+    "Azmat",
+    16,
+    "#b09a4e"
+   ],
+   "beth": [
+    "Beth",
+    20,
+    "#6e9078"
+   ],
+   "emily": [
+    "Emily",
+    32,
+    "#d0316a"
+   ],
+   "kumail": [
+    "Kumail",
+    34,
+    "#1b57c4"
+   ],
+   "naveed": [
+    "Naveed",
+    14,
+    "#6f8f96"
+   ],
+   "others": [
+    "others",
+    12,
+    "#b08a94"
+   ],
+   "sharmeen": [
+    "Sharmeen",
+    16,
+    "#8d7fa8"
+   ],
+   "terry": [
+    "Terry",
+    18,
+    "#9c6552"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE COMEDY CLUB",
+    "cap": [
+     "Kumail performs standup; Emily heckles him",
+     "and they leave together"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — heckling as flirtation",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "kumail",
+     "emily",
+     "naveed"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "kumail",
+       "emily"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "naveed"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–10 min",
+    "stubs": []
+   },
+   {
+    "beat": "DATING ACROSS THE GAP",
+    "cap": [
+     "they date for months, keeping Kumail's",
+     "family in the dark"
+    ],
+    "cap_extra": [
+     "▸ ROMANCE — the ordinary middle",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "kumail",
+       "emily"
+      ]
+     ]
+    ],
+    "loc": "≈ 10–25 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE PHOTOS",
+    "cap": [
+     "Emily finds the photos of marriage",
+     "candidates and ends the relationship"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — it flows from who he is",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "kumail",
+       "emily"
+      ]
+     ]
+    ],
+    "loc": "≈ 25–35 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE MONTREAL AUDITION",
+    "cap": [
+     "Kumail wins an audition for Montreal and",
+     "sleeps with a woman from the audience"
+    ],
+    "cap_extra": [
+     "▸ DISTRACTION — the wrong turn",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "kumail"
+      ]
+     ]
+    ],
+    "loc": "≈ 35–45 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE FAMILY DINNERS",
+    "cap": [
+     "Kumail's parents keep producing marriage",
+     "candidates he will not consider"
+    ],
+    "cap_extra": [
+     "▸ PRESSURE — two worlds pulling apart",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "azmat",
+     "sharmeen",
+     "others"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "kumail",
+       "azmat",
+       "sharmeen",
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 45–55 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE CALL",
+    "cap": [
+     "Emily is hospitalised with a lung infection;",
+     "Kumail races to her side"
+    ],
+    "cap_extra": [
+     "▸ CRISIS — the plot turns",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "emily"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "kumail"
+      ]
+     ]
+    ],
+    "loc": "≈ 55–65 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE COMA",
+    "cap": [
+     "doctors put Emily in a medical coma and",
+     "her parents Beth and Terry fly in"
+    ],
+    "cap_extra": [
+     "▸ ARRIVAL — two families, one corridor",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "beth",
+     "terry"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "emily"
+      ]
+     ],
+     [
+      318.7,
+      [
+       "beth",
+       "terry"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "kumail"
+      ]
+     ]
+    ],
+    "loc": "≈ 65–78 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE VIGIL",
+    "cap": [
+     "Kumail stays at the hospital; Beth and",
+     "Terry slowly let him in"
+    ],
+    "cap_extra": [
+     "▸ BONDING — the corridor makes a family",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kumail",
+       "beth",
+       "terry"
+      ]
+     ],
+     [
+      581.7,
+      [
+       "emily"
+      ]
+     ]
+    ],
+    "loc": "≈ 78–90 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE HECKLERS",
+    "cap": [
+     "Beth and Terry defend Kumail from hecklers",
+     "at his set, then drink with him"
+    ],
+    "cap_extra": [
+     "▸ ALLIANCE — they take his side",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "kumail",
+       "beth",
+       "terry"
+      ]
+     ]
+    ],
+    "loc": "≈ 90–102 min",
+    "stubs": []
+   },
+   {
+    "beat": "EMILY WAKES",
+    "cap": [
+     "Emily wakes and learns Kumail never left;",
+     "she still cannot take him back"
+    ],
+    "cap_extra": [
+     "▸ AFTERMATH — the truth, plainly",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kumail",
+       "emily"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "beth",
+       "terry"
+      ]
+     ]
+    ],
+    "loc": "≈ 102–112 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE CHOICE",
+    "cap": [
+     "Kumail refuses the arranged marriage and",
+     "goes to Emily; they start again"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — he chooses her",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "kumail",
+       "emily"
+      ]
+     ]
+    ],
+    "loc": "≈ 112–120 min",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "azmat": 16.5,
+   "beth": 18.4,
+   "emily": 23.3,
+   "kumail": 24.0,
+   "naveed": 15.4,
+   "others": 14.3,
+   "sharmeen": 16.5,
+   "terry": 17.5
+  },
+  "legend_font": {
+   "azmat": 16.5,
+   "beth": 18.4,
+   "emily": 23.3,
+   "kumail": 24.0,
+   "naveed": 15.4,
+   "others": 14.3,
+   "sharmeen": 16.5,
+   "terry": 17.5
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "kumail",
+   "emily",
+   "beth",
+   "terry",
+   "azmat",
+   "sharmeen",
+   "naveed",
+   "others"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "The Big Sick (2017) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 8 lanes, 120 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 26/30 on the rubric",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

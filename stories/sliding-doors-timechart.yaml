@@ -1,6 +1,6 @@
 # A film's two-clock chart: as screened vs as it happened.
 #
-# Schema: schema/timechart.schema.json   (enforced — run: python scripts/stories_yaml.py validate)
+# Schema: schema/timechart.schema.json   (enforced — run: dart run melos run validate, from dart/)
 # yaml-language-server: $schema=schema/timechart.schema.json
 #
 # Editing notes:

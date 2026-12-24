@@ -1,0 +1,176 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="1010" height="2689" viewBox="0 0 1010 2689" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d8d2c8"/></pattern></defs>
+<rect width="1010" height="2689" fill="#faf7f2"/>
+<rect x="0" y="210.0" width="1010" height="2065.0" fill="url(#dots)" opacity="0.55"/>
+<line x1="70" y1="300.0" x2="545.0" y2="300.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="300.0" x2="556.0" y2="300.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="465.0" x2="545.0" y2="465.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="465.0" x2="556.0" y2="465.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="630.0" x2="545.0" y2="630.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="630.0" x2="556.0" y2="630.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="795.0" x2="545.0" y2="795.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="795.0" x2="556.0" y2="795.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="960.0" x2="545.0" y2="960.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="960.0" x2="556.0" y2="960.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1125.0" x2="545.0" y2="1125.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1125.0" x2="556.0" y2="1125.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1290.0" x2="545.0" y2="1290.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1290.0" x2="556.0" y2="1290.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1455.0" x2="545.0" y2="1455.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1455.0" x2="556.0" y2="1455.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1620.0" x2="545.0" y2="1620.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1620.0" x2="556.0" y2="1620.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1785.0" x2="545.0" y2="1785.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1785.0" x2="556.0" y2="1785.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1950.0" x2="545.0" y2="1950.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1950.0" x2="556.0" y2="1950.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="2185.0" x2="545.0" y2="2185.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="2185.0" x2="556.0" y2="2185.0" stroke="#ded7cb" stroke-width="1"/>
+<text x="570.0" y="288.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE ARRIVALS GATE</text>
+<text x="570.0" y="316.0" font-size="16" fill="#9a9086">≈ 0–5 min</text>
+<text x="570.0" y="346.0" font-size="16.5" font-style="italic" fill="#7d7568">the Prime Minister's voiceover plays over</text>
+<text x="570.0" y="369.0" font-size="16.5" font-style="italic" fill="#7d7568">families</text>
+<text x="570.0" y="392.0" font-size="16.5" font-style="italic" fill="#7d7568">embracing at Heathrow before Christmas</text>
+<text x="570.0" y="423.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ FRAME — the arrivals hall the film ends in</text>
+<text x="570.0" y="445.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="445.0" font-size="19.0" font-weight="700" fill="#b08a94">others</text>
+<text x="570.0" y="453.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">BILLY MACK</text>
+<text x="570.0" y="481.0" font-size="16" fill="#9a9086">≈ 5–12 min</text>
+<text x="570.0" y="511.0" font-size="16.5" font-style="italic" fill="#7d7568">Billy Mack records a novelty Christmas single</text>
+<text x="570.0" y="534.0" font-size="16.5" font-style="italic" fill="#7d7568">and</text>
+<text x="570.0" y="557.0" font-size="16.5" font-style="italic" fill="#7d7568">mocks it while manager Joe books the chat shows</text>
+<text x="570.0" y="588.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BFF — Joe takes the jokes and stays</text>
+<text x="570.0" y="610.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="610.0" font-size="21.6" font-weight="700" fill="#6f8f96">Billy</text>
+<text x="570.0" y="618.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">DOWNING STREET</text>
+<text x="570.0" y="646.0" font-size="16" fill="#9a9086">≈ 15–22 min</text>
+<text x="570.0" y="676.0" font-size="16.5" font-style="italic" fill="#7d7568">New prime minister David meets Natalie, a</text>
+<text x="570.0" y="699.0" font-size="16.5" font-style="italic" fill="#7d7568">junior</text>
+<text x="570.0" y="722.0" font-size="16.5" font-style="italic" fill="#7d7568">staffer at Number 10, and likes her at once</text>
+<text x="570.0" y="753.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ MEET-CUTE — Downing Street, of all places</text>
+<text x="570.0" y="783.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">JAMIE'S HOME TRUTH</text>
+<text x="570.0" y="811.0" font-size="16" fill="#9a9086">≈ 18–25 min</text>
+<text x="570.0" y="841.0" font-size="16.5" font-style="italic" fill="#7d7568">Jamie finds his girlfriend with his own brother</text>
+<text x="570.0" y="864.0" font-size="16.5" font-style="italic" fill="#7d7568">and</text>
+<text x="570.0" y="887.0" font-size="16.5" font-style="italic" fill="#7d7568">leaves London to write in the south of France</text>
+<text x="570.0" y="918.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BREAKUP — he puts a country between them</text>
+<text x="570.0" y="940.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="940.0" font-size="24.0" font-weight="700" fill="#1b57c4">Jamie</text>
+<text x="570.0" y="948.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE HOUSEKEEPER</text>
+<text x="570.0" y="976.0" font-size="16" fill="#9a9086">≈ 25–35 min</text>
+<text x="570.0" y="1006.0" font-size="16.5" font-style="italic" fill="#7d7568">At the French house Jamie falls for Aurelia,</text>
+<text x="570.0" y="1029.0" font-size="16.5" font-style="italic" fill="#7d7568">who</text>
+<text x="570.0" y="1052.0" font-size="16.5" font-style="italic" fill="#7d7568">keeps the place and shares not one word of</text>
+<text x="570.0" y="1075.0" font-size="16.5" font-style="italic" fill="#7d7568">English</text>
+<text x="570.0" y="1106.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ MEET-CUTE — they fall in love by sign</text>
+<text x="570.0" y="1128.0" font-size="15.5" font-weight="700" fill="#8a6a1f">language</text>
+<text x="570.0" y="1150.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="1150.0" font-size="19.9" font-weight="700" fill="#b09a4e">Aurelia</text>
+<text x="570.0" y="1113.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">DANIEL AND SAM</text>
+<text x="570.0" y="1141.0" font-size="16" fill="#9a9086">≈ 30–42 min</text>
+<text x="570.0" y="1171.0" font-size="16.5" font-style="italic" fill="#7d7568">Daniel is bringing up his stepson Sam alone;</text>
+<text x="570.0" y="1194.0" font-size="16.5" font-style="italic" fill="#7d7568">his</text>
+<text x="570.0" y="1217.0" font-size="16.5" font-style="italic" fill="#7d7568">wife has died and Sam loves a girl in his class</text>
+<text x="570.0" y="1248.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ FAMILY — grief and a crush in one house</text>
+<text x="570.0" y="1270.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="1270.0" font-size="23.2" font-weight="700" fill="#6e9078">Daniel</text>
+<text x="746" y="1270.0" font-size="23.2" font-weight="700" fill="#9c6552">Sam</text>
+<text x="570.0" y="1278.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE NECKLACE</text>
+<text x="570.0" y="1306.0" font-size="16" fill="#9a9086">≈ 60–75 min</text>
+<text x="570.0" y="1336.0" font-size="16.5" font-style="italic" fill="#7d7568">Harry buys a gold necklace for his assistant</text>
+<text x="570.0" y="1359.0" font-size="16.5" font-style="italic" fill="#7d7568">Mia;</text>
+<text x="570.0" y="1382.0" font-size="16.5" font-style="italic" fill="#7d7568">his wife Karen sees him pay and says nothing</text>
+<text x="570.0" y="1413.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BREAKUP — the marriage turns on a shop</text>
+<text x="570.0" y="1435.0" font-size="15.5" font-weight="700" fill="#8a6a1f">counter</text>
+<text x="570.0" y="1443.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE SCHOOL CONCERT</text>
+<text x="570.0" y="1471.0" font-size="16" fill="#9a9086">≈ 85–95 min</text>
+<text x="570.0" y="1501.0" font-size="16.5" font-style="italic" fill="#7d7568">Sam has learned the drums to impress Joanna and</text>
+<text x="570.0" y="1524.0" font-size="16.5" font-style="italic" fill="#7d7568">plays the school Christmas show to reach her</text>
+<text x="570.0" y="1555.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ GESTURE — the stepfather sits in the front</text>
+<text x="570.0" y="1577.0" font-size="15.5" font-weight="700" fill="#8a6a1f">row</text>
+<text x="570.0" y="1608.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE CUE CARDS</text>
+<text x="570.0" y="1636.0" font-size="16" fill="#9a9086">≈ 95–105 min</text>
+<text x="570.0" y="1666.0" font-size="16.5" font-style="italic" fill="#7d7568">Mark calls at Juliet's door on Christmas Eve</text>
+<text x="570.0" y="1689.0" font-size="16.5" font-style="italic" fill="#7d7568">with</text>
+<text x="570.0" y="1712.0" font-size="16.5" font-style="italic" fill="#7d7568">cards that say he loves her, then walks away</text>
+<text x="570.0" y="1743.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ GESTURE — a confession that asks for nothing</text>
+<text x="570.0" y="1773.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">CHRISTMAS EVE</text>
+<text x="570.0" y="1801.0" font-size="16" fill="#9a9086">≈ 100–108 min</text>
+<text x="570.0" y="1831.0" font-size="16.5" font-style="italic" fill="#7d7568">Karen unwraps a Joni Mitchell CD instead of the</text>
+<text x="570.0" y="1854.0" font-size="16.5" font-style="italic" fill="#7d7568">necklace, and cries in the bedroom on her own</text>
+<text x="570.0" y="1885.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BREAKUP — she thanks him and keeps the peace</text>
+<text x="570.0" y="1938.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE AIRPORT RUN</text>
+<text x="570.0" y="1966.0" font-size="16" fill="#9a9086">≈ 108–118 min</text>
+<text x="570.0" y="1996.0" font-size="16.5" font-style="italic" fill="#7d7568">Sam runs past airport security to tell Joanna</text>
+<text x="570.0" y="2019.0" font-size="16.5" font-style="italic" fill="#7d7568">he</text>
+<text x="570.0" y="2042.0" font-size="16.5" font-style="italic" fill="#7d7568">loves her before her flight back to America</text>
+<text x="570.0" y="2073.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ GESTURE — the boy outruns the film's grownups</text>
+<text x="570.0" y="2173.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">ARRIVALS</text>
+<text x="570.0" y="2201.0" font-size="16" fill="#9a9086">the coda</text>
+<text x="570.0" y="2231.0" font-size="16.5" font-style="italic" fill="#7d7568">At Heathrow arrivals Jamie proposes to Aurelia</text>
+<text x="570.0" y="2254.0" font-size="16.5" font-style="italic" fill="#7d7568">in</text>
+<text x="570.0" y="2277.0" font-size="16.5" font-style="italic" fill="#7d7568">Portuguese, and the film returns where it began</text>
+<text x="570.0" y="2308.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CODA — back where the voiceover started</text>
+<path d="M 106.7 795.0 C 106.7 864.3 297.3 890.7 297.3 960.0 L 314.9 960.0 C 314.9 890.7 124.3 864.3 124.3 795.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 97.6 1950.0 C 97.6 2048.7 244.9 2086.3 244.9 2185.0 L 261.4 2185.0 C 261.4 2086.3 114.1 2048.7 114.1 1950.0 Z" fill="#6e9078" fill-opacity="0.82"/>
+<path d="M 116.9 1950.0 C 116.9 2048.7 264.1 2086.3 264.1 2185.0 L 280.6 2185.0 C 280.6 2086.3 133.4 2048.7 133.4 1950.0 Z" fill="#9c6552" fill-opacity="0.82"/>
+<path d="M 308.0 300.0 C 308.0 369.3 308.0 395.7 308.0 465.0 L 319.0 465.0 C 319.0 395.7 319.0 369.3 319.0 300.0 Z" fill="#b08a94" fill-opacity="0.82"/>
+<path d="M 308.0 465.0 C 308.0 534.3 308.0 560.7 308.0 630.0 L 319.0 630.0 C 319.0 560.7 319.0 534.3 319.0 465.0 Z" fill="#b08a94" fill-opacity="0.82"/>
+<path d="M 308.0 630.0 C 308.0 699.3 308.0 725.7 308.0 795.0 L 319.0 795.0 C 319.0 725.7 319.0 699.3 319.0 630.0 Z" fill="#b08a94" fill-opacity="0.82"/>
+<path d="M 344.4 1455.0 C 344.4 1524.3 308.0 1550.7 308.0 1620.0 L 319.0 1620.0 C 319.0 1550.7 355.4 1524.3 355.4 1455.0 Z" fill="#b08a94" fill-opacity="0.82"/>
+<path d="M 308.0 1620.0 C 308.0 1689.3 118.0 1715.7 118.0 1785.0 L 129.0 1785.0 C 129.0 1715.7 319.0 1689.3 319.0 1620.0 Z" fill="#b08a94" fill-opacity="0.82"/>
+<path d="M 118.0 1785.0 C 118.0 1854.3 344.4 1880.7 344.4 1950.0 L 355.4 1950.0 C 355.4 1880.7 129.0 1854.3 129.0 1785.0 Z" fill="#b08a94" fill-opacity="0.82"/>
+<path d="M 344.4 1950.0 C 344.4 2048.7 404.5 2086.3 404.5 2185.0 L 415.5 2185.0 C 415.5 2086.3 355.4 2048.7 355.4 1950.0 Z" fill="#b08a94" fill-opacity="0.82"/>
+<text x="313.5" y="59" font-size="19.0" font-weight="700" text-anchor="middle" fill="#b08a94">others</text>
+<line x1="313.5" y1="66" x2="313.5" y2="286.0" stroke="#b08a94" stroke-width="1" opacity="0.28"/>
+<text x="60" y="2425.0" font-size="13" font-weight="700" letter-spacing="1.1" fill="#9a9086">LANES — label size follows strand width</text>
+<rect x="60" y="2452" width="18" height="15" rx="2" fill="#1b57c4" fill-opacity="0.85"/>
+<text x="84" y="2460" font-size="24.0" font-weight="600" fill="#2b2622">Jamie</text>
+<rect x="173" y="2452" width="18" height="15" rx="2" fill="#d0316a" fill-opacity="0.85"/>
+<text x="197" y="2460" font-size="24.0" font-weight="600" fill="#2b2622">Karen</text>
+<rect x="286" y="2452" width="16" height="14" rx="2" fill="#6e9078" fill-opacity="0.85"/>
+<text x="308" y="2459" font-size="23.2" font-weight="600" fill="#2b2622">Daniel</text>
+<rect x="408" y="2452" width="16" height="14" rx="2" fill="#9c6552" fill-opacity="0.85"/>
+<text x="430" y="2459" font-size="23.2" font-weight="600" fill="#2b2622">Sam</text>
+<rect x="491" y="2451" width="14" height="13" rx="2" fill="#6f8f96" fill-opacity="0.85"/>
+<text x="511" y="2458" font-size="21.6" font-weight="600" fill="#2b2622">Billy</text>
+<rect x="594" y="2451" width="13" height="13" rx="2" fill="#8d7fa8" fill-opacity="0.85"/>
+<text x="613" y="2457" font-size="20.8" font-weight="600" fill="#2b2622">Harry</text>
+<rect x="693" y="2451" width="12" height="12" rx="2" fill="#b09a4e" fill-opacity="0.85"/>
+<text x="711" y="2457" font-size="19.9" font-weight="600" fill="#2b2622">Aurelia</text>
+<rect x="811" y="2450" width="11" height="12" rx="2" fill="#b08a94" fill-opacity="0.85"/>
+<text x="828" y="2456" font-size="19.0" font-weight="600" fill="#2b2622">others</text>
+<text x="60" y="2491" font-size="14" font-style="italic" fill="#8b8377">Hatched lane = off-page.</text>
+<g class="beat-rows">
+<rect class="rowmark" id="chart-01" data-beat="01" x="0" y="222" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-02" data-beat="02" x="0" y="387" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-03" data-beat="03" x="0" y="552" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-04" data-beat="04" x="0" y="717" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-05" data-beat="05" x="0" y="882" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-06" data-beat="06" x="0" y="1047" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-07" data-beat="07" x="0" y="1212" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-08" data-beat="08" x="0" y="1377" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-09" data-beat="09" x="0" y="1542" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-10" data-beat="10" x="0" y="1707" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-11" data-beat="11" x="0" y="1872" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-12" data-beat="12" x="0" y="2107" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<a class="beat-link" href="#beat-01"><rect class="hit" x="0" y="222" width="1010" height="156" fill="transparent"/><title>THE ARRIVALS GATE</title></a>
+<a class="beat-link" href="#beat-02"><rect class="hit" x="0" y="387" width="1010" height="156" fill="transparent"/><title>BILLY MACK</title></a>
+<a class="beat-link" href="#beat-03"><rect class="hit" x="0" y="552" width="1010" height="156" fill="transparent"/><title>DOWNING STREET</title></a>
+<a class="beat-link" href="#beat-04"><rect class="hit" x="0" y="717" width="1010" height="156" fill="transparent"/><title>JAMIE'S HOME TRUTH</title></a>
+<a class="beat-link" href="#beat-05"><rect class="hit" x="0" y="882" width="1010" height="156" fill="transparent"/><title>THE HOUSEKEEPER</title></a>
+<a class="beat-link" href="#beat-06"><rect class="hit" x="0" y="1047" width="1010" height="156" fill="transparent"/><title>DANIEL AND SAM</title></a>
+<a class="beat-link" href="#beat-07"><rect class="hit" x="0" y="1212" width="1010" height="156" fill="transparent"/><title>THE NECKLACE</title></a>
+<a class="beat-link" href="#beat-08"><rect class="hit" x="0" y="1377" width="1010" height="156" fill="transparent"/><title>THE SCHOOL CONCERT</title></a>
+<a class="beat-link" href="#beat-09"><rect class="hit" x="0" y="1542" width="1010" height="156" fill="transparent"/><title>THE CUE CARDS</title></a>
+<a class="beat-link" href="#beat-10"><rect class="hit" x="0" y="1707" width="1010" height="156" fill="transparent"/><title>CHRISTMAS EVE</title></a>
+<a class="beat-link" href="#beat-11"><rect class="hit" x="0" y="1872" width="1010" height="156" fill="transparent"/><title>THE AIRPORT RUN</title></a>
+<a class="beat-link" href="#beat-12"><rect class="hit" x="0" y="2107" width="1010" height="156" fill="transparent"/><title>ARRIVALS</title></a>
+</g>
+<line x1="60" y1="2521.4" x2="950" y2="2521.4" stroke="#ded7cb"/>
+<text x="60" y="2555.4" font-family="Georgia, serif" font-size="31" fill="#22201d">Love Actually (2003) — the braid</text>
+<text x="60" y="2581.4" font-size="15.5" fill="#6f675c">12 beats, 8 lanes, 135 minutes. Time runs down the page.</text>
+<text x="60" y="2607.4" font-size="14.5" font-style="italic" fill="#9a9086">Row spacing widens before the coda — time passes there.</text>
+<text x="60" y="2633.4" font-size="14.5" font-style="italic" fill="#9a9086">Each beat names the rubric category its shape belongs to.</text>
+<text x="60" y="2659.4" font-size="14.5" font-style="italic" fill="#9a9086">Scored 19/30 on the rubric</text>
+</svg>

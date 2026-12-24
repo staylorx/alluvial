@@ -59,7 +59,8 @@ that matter most:
 - **`runtime_min`** — a film's running time. Leave it off for a play or a
   novel; there is no honest number, so don't invent one.
 - **`rubric`** — the rubric that grades a story, if any: today `romcom-27`, the
-  27-point romcom rubric in `scripts/rubric27.py`. **Declared, never assumed.**
+  27-point romcom rubric whose wording lives in `alluvial_render`'s
+  `rubric_prose.dart`. **Declared, never assumed.**
   The rubrics are romcom-movie instruments and a story may or may not be one, so
   a story with no `rubric` gets no categories, no score note and no rubric text
   on its page — say nothing rather than implying the romcom rubric.
@@ -96,7 +97,7 @@ that matter most:
   - **`enter` / `stubs`** — a first appearance and a final exit. **`stubs` must
     name the character's LAST PRESENT beat**, not the beat after (the renderer
     draws the off-page hatch from that beat's lane, so a stub on a beat where the
-    character is absent raises `KeyError`).
+    character is absent is a data defect the validator reports).
 
 ## Hard limits
 
@@ -111,11 +112,14 @@ that matter most:
 ## Check your work
 
 ```bash
-python3 /home/installer/hermes/projects/alluvial/scripts/story_chart.py <slug>
+cd dart
+dart run alluvial_cli:alluvial validate --store ../stories
+dart run alluvial_cli:alluvial chart <slug> --store ../stories --out <slug>.svg
 ```
 
-Prints the story's beat/lane counts and which beats carry a rubric category. It
-must run without error.
+The validator must report 0 invalid (it enforces the hard limits and the
+declared-grading rule); `chart` draws the story as the page embeds it and must
+run without error.
 
 ## What NOT to do
 

@@ -11,7 +11,7 @@ import 'yaml_writer.dart';
 const List<String> filmBraidHeader = [
   "# A film's braid chart: who stands with whom, beat by beat.",
   '#',
-  '# Schema: schema/story.schema.json   (enforced — run: python scripts/stories_yaml.py validate)',
+  '# Schema: schema/story.schema.json   (enforced — run: dart run melos run validate, from dart/)',
   '# yaml-language-server: \$schema=schema/story.schema.json',
   '#',
   '# Editing notes:',

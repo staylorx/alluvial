@@ -1,0 +1,223 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="1010" height="2505" viewBox="0 0 1010 2505" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="dots-alt" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d8d2c8"/></pattern>
+<pattern id="cb-alt-patrick" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#1b57c4" fill-opacity="0.95"/>
+</pattern>
+<pattern id="cb-alt-kat" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#d0316a" fill-opacity="0.867"/>
+<path d="M0,9 L9,0" fill="none" stroke="#8e274c" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-alt-bianca" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#6e9078" fill-opacity="0.783"/>
+<path d="M0,0 L9,9" fill="none" stroke="#4e6555" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-alt-cameron" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#9c6552" fill-opacity="0.7"/>
+<path d="M4.5,4.5 m-1.7,0 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0" fill="none" stroke="#6c493c" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-alt-joey" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#b09a4e" fill-opacity="0.617"/>
+<path d="M4.5,1 V8 M1,4.5 H8" fill="none" stroke="#796b3a" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-alt-michael" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#8d7fa8" fill-opacity="0.533"/>
+<path d="M1,1 L8,8 M8,1 L1,8" fill="none" stroke="#635a74" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-alt-walter" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#6f8f96" fill-opacity="0.45"/>
+<path d="M4.5,1 V8" fill="none" stroke="#4f6468" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+</defs>
+<rect width="1010" height="2505" fill="#faf7f2"/>
+<rect x="0" y="210.0" width="1010" height="1900.0" fill="url(#dots-alt)" opacity="0.55"/>
+<line x1="70" y1="300.0" x2="545.0" y2="300.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="300.0" x2="556.0" y2="300.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="465.0" x2="545.0" y2="465.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="465.0" x2="556.0" y2="465.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="630.0" x2="545.0" y2="630.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="630.0" x2="556.0" y2="630.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="795.0" x2="545.0" y2="795.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="795.0" x2="556.0" y2="795.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="960.0" x2="545.0" y2="960.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="960.0" x2="556.0" y2="960.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1125.0" x2="545.0" y2="1125.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1125.0" x2="556.0" y2="1125.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1290.0" x2="545.0" y2="1290.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1290.0" x2="556.0" y2="1290.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1455.0" x2="545.0" y2="1455.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1455.0" x2="556.0" y2="1455.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1620.0" x2="545.0" y2="1620.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1620.0" x2="556.0" y2="1620.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1785.0" x2="545.0" y2="1785.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1785.0" x2="556.0" y2="1785.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="2020.0" x2="545.0" y2="2020.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="2020.0" x2="556.0" y2="2020.0" stroke="#ded7cb" stroke-width="1"/>
+<text x="570.0" y="288.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE FIRST DAY</text>
+<text x="570.0" y="316.0" font-size="16" fill="#9a9086">≈ 0–8 min</text>
+<text x="570.0" y="346.0" font-size="16.5" font-style="italic" fill="#7d7568">Bianca wants to date; Kat wants none of it</text>
+<text x="570.0" y="369.0" font-size="16.5" font-style="italic" fill="#7d7568">Cameron spots Bianca across the quad</text>
+<text x="570.0" y="400.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ MEET-CUTE — Cameron falls for Bianca, not Kat</text>
+<text x="570.0" y="422.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="422.0" font-size="24.0" font-weight="700" fill="#d0316a">Kat</text>
+<text x="705" y="422.0" font-size="20.8" font-weight="700" fill="#6e9078">Bianca</text>
+<text x="794" y="422.0" font-size="17.5" font-weight="700" fill="#b09a4e">Joey</text>
+<text x="849" y="422.0" font-size="20.8" font-weight="700" fill="#9c6552">Cameron</text>
+<text x="648" y="443.75" font-size="15.9" font-weight="700" fill="#8d7fa8">Michael</text>
+<text x="570.0" y="453.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE DATING RULE</text>
+<text x="570.0" y="481.0" font-size="16" fill="#9a9086">≈ 8–18 min</text>
+<text x="570.0" y="511.0" font-size="16.5" font-style="italic" fill="#7d7568">Dad's rule: Bianca dates only if Kat does</text>
+<text x="570.0" y="534.0" font-size="16.5" font-style="italic" fill="#7d7568">Cameron is smitten; Joey is only competing</text>
+<text x="570.0" y="565.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE RULE — a father's ban becomes the plot</text>
+<text x="570.0" y="587.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="587.0" font-size="15.3" font-weight="700" fill="#6f8f96">Walter</text>
+<text x="570.0" y="618.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">HIRING PATRICK</text>
+<text x="570.0" y="646.0" font-size="16" fill="#9a9086">≈ 18–28 min</text>
+<text x="570.0" y="676.0" font-size="16.5" font-style="italic" fill="#7d7568">Cameron pays Patrick to take Kat out</text>
+<text x="570.0" y="699.0" font-size="16.5" font-style="italic" fill="#7d7568">Joey funds it, for reasons of his own</text>
+<text x="570.0" y="730.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE GAMBIT — the romance starts as a</text>
+<text x="570.0" y="752.0" font-size="15.5" font-weight="700" fill="#8a6a1f">transaction</text>
+<text x="570.0" y="774.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="774.0" font-size="24.0" font-weight="700" fill="#1b57c4">Patrick</text>
+<text x="570.0" y="783.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE COURTSHIP</text>
+<text x="570.0" y="811.0" font-size="16" fill="#9a9086">≈ 28–44 min</text>
+<text x="570.0" y="841.0" font-size="16.5" font-style="italic" fill="#7d7568">Patrick needles Kat; she refuses every approach</text>
+<text x="570.0" y="864.0" font-size="16.5" font-style="italic" fill="#7d7568">She softens only when he asks about her music</text>
+<text x="570.0" y="895.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ COURTSHIP — the chemistry is real under the</text>
+<text x="570.0" y="917.0" font-size="15.5" font-weight="700" fill="#8a6a1f">deal</text>
+<text x="570.0" y="948.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE SONG</text>
+<text x="570.0" y="976.0" font-size="16" fill="#9a9086">≈ 44–54 min</text>
+<text x="570.0" y="1006.0" font-size="16.5" font-style="italic" fill="#7d7568">Patrick serenades Kat over the school speakers</text>
+<text x="570.0" y="1029.0" font-size="16.5" font-style="italic" fill="#7d7568">The band joins in; security drags him away</text>
+<text x="570.0" y="1060.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ GESTURE — a paid stunt that turns sincere</text>
+<text x="570.0" y="1113.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE PARTY</text>
+<text x="570.0" y="1141.0" font-size="16" fill="#9a9086">≈ 54–64 min</text>
+<text x="570.0" y="1171.0" font-size="16.5" font-style="italic" fill="#7d7568">Kat drinks too much; Patrick carries her home</text>
+<text x="570.0" y="1194.0" font-size="16.5" font-style="italic" fill="#7d7568">Bianca drinks too and Cameron covers for her</text>
+<text x="570.0" y="1225.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE PARTY — both sisters drop their guard</text>
+<text x="570.0" y="1278.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE PROM</text>
+<text x="570.0" y="1306.0" font-size="16" fill="#9a9086">≈ 64–74 min</text>
+<text x="570.0" y="1336.0" font-size="16.5" font-style="italic" fill="#7d7568">Joey admits he bet on Bianca; she hits him</text>
+<text x="570.0" y="1359.0" font-size="16.5" font-style="italic" fill="#7d7568">Cameron stops hiding how he feels about her</text>
+<text x="570.0" y="1390.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ PROM — the night the bets surface</text>
+<text x="570.0" y="1443.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE PAYOFF SURFACES</text>
+<text x="570.0" y="1471.0" font-size="16" fill="#9a9086">≈ 74–80 min</text>
+<text x="570.0" y="1501.0" font-size="16.5" font-style="italic" fill="#7d7568">Kat learns Cameron paid Patrick to date her</text>
+<text x="570.0" y="1524.0" font-size="16.5" font-style="italic" fill="#7d7568">The whole courtship was somebody's errand</text>
+<text x="570.0" y="1555.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BREAKUP — she was the assignment</text>
+<text x="570.0" y="1608.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE POEM</text>
+<text x="570.0" y="1636.0" font-size="16" fill="#9a9086">≈ 80–88 min</text>
+<text x="570.0" y="1666.0" font-size="16.5" font-style="italic" fill="#7d7568">Kat reads her poem aloud in English class</text>
+<text x="570.0" y="1689.0" font-size="16.5" font-style="italic" fill="#7d7568">It lists what she hates; the last line isn't</text>
+<text x="570.0" y="1712.0" font-size="16.5" font-style="italic" fill="#7d7568">hate</text>
+<text x="570.0" y="1743.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CONFESSION — the title, finally said in</text>
+<text x="570.0" y="1765.0" font-size="15.5" font-weight="700" fill="#8a6a1f">public</text>
+<text x="570.0" y="1773.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE GUITAR</text>
+<text x="570.0" y="1801.0" font-size="16" fill="#9a9086">≈ 88–94 min</text>
+<text x="570.0" y="1831.0" font-size="16.5" font-style="italic" fill="#7d7568">Patrick gives Kat the guitar she wanted</text>
+<text x="570.0" y="1854.0" font-size="16.5" font-style="italic" fill="#7d7568">He paid for it with the money Joey gave him</text>
+<text x="570.0" y="1885.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ MAKE-GOOD — he buys the truth with the lie's</text>
+<text x="570.0" y="1907.0" font-size="15.5" font-weight="700" fill="#8a6a1f">cash</text>
+<text x="570.0" y="2008.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE END OF TERM</text>
+<text x="570.0" y="2036.0" font-size="16" fill="#9a9086">the coda</text>
+<text x="570.0" y="2066.0" font-size="16.5" font-style="italic" fill="#7d7568">Kat and Patrick together; Bianca with Cameron</text>
+<text x="570.0" y="2089.0" font-size="16.5" font-style="italic" fill="#7d7568">Dad keeps the rule and lets them date</text>
+<text x="570.0" y="2120.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CODA — the house rule finally loosens</text>
+<path d="M 387.9 630.0 C 387.9 699.3 96.5 725.7 96.5 795.0 L 114.1 795.0 C 114.1 725.7 405.5 699.3 405.5 630.0 Z" fill="url(#cb-alt-patrick)" fill-opacity="1"/>
+<path d="M 96.5 795.0 C 96.5 864.3 221.5 890.7 221.5 960.0 L 239.1 960.0 C 239.1 890.7 114.1 864.3 114.1 795.0 Z" fill="url(#cb-alt-patrick)" fill-opacity="1"/>
+<path d="M 221.5 960.0 C 221.5 1029.3 116.9 1055.7 116.9 1125.0 L 134.5 1125.0 C 134.5 1055.7 239.1 1029.3 239.1 960.0 Z" fill="url(#cb-alt-patrick)" fill-opacity="1"/>
+<path d="M 116.9 1125.0 C 116.9 1194.3 314.9 1220.7 314.9 1290.0 L 332.5 1290.0 C 332.5 1220.7 134.5 1194.3 134.5 1125.0 Z" fill="url(#cb-alt-patrick)" fill-opacity="1"/>
+<path d="M 314.9 1290.0 C 314.9 1359.3 195.7 1385.7 195.7 1455.0 L 213.3 1455.0 C 213.3 1385.7 332.5 1359.3 332.5 1290.0 Z" fill="url(#cb-alt-patrick)" fill-opacity="1"/>
+<path d="M 195.7 1455.0 C 195.7 1524.3 221.5 1550.7 221.5 1620.0 L 239.1 1620.0 C 239.1 1550.7 213.3 1524.3 213.3 1455.0 Z" fill="url(#cb-alt-patrick)" fill-opacity="1"/>
+<path d="M 221.5 1620.0 C 221.5 1689.3 116.9 1715.7 116.9 1785.0 L 134.5 1785.0 C 134.5 1715.7 239.1 1689.3 239.1 1620.0 Z" fill="url(#cb-alt-patrick)" fill-opacity="1"/>
+<path d="M 116.9 1785.0 C 116.9 1883.7 116.9 1921.3 116.9 2020.0 L 134.5 2020.0 C 134.5 1921.3 134.5 1883.7 134.5 1785.0 Z" fill="url(#cb-alt-patrick)" fill-opacity="1"/>
+<path d="M 106.7 300.0 C 106.7 369.3 235.7 395.7 235.7 465.0 L 253.3 465.0 C 253.3 395.7 124.3 369.3 124.3 300.0 Z" fill="url(#cb-alt-kat)" fill-opacity="1"/>
+<path d="M 116.9 795.0 C 116.9 864.3 106.7 890.7 106.7 960.0 L 124.3 960.0 C 124.3 890.7 134.5 864.3 134.5 795.0 Z" fill="url(#cb-alt-kat)" fill-opacity="1"/>
+<path d="M 106.7 960.0 C 106.7 1029.3 96.5 1055.7 96.5 1125.0 L 114.1 1125.0 C 114.1 1055.7 124.3 1029.3 124.3 960.0 Z" fill="url(#cb-alt-kat)" fill-opacity="1"/>
+<path d="M 96.5 1125.0 C 96.5 1194.3 294.5 1220.7 294.5 1290.0 L 312.1 1290.0 C 312.1 1220.7 114.1 1194.3 114.1 1125.0 Z" fill="url(#cb-alt-kat)" fill-opacity="1"/>
+<path d="M 294.5 1290.0 C 294.5 1359.3 106.7 1385.7 106.7 1455.0 L 124.3 1455.0 C 124.3 1385.7 312.1 1359.3 312.1 1290.0 Z" fill="url(#cb-alt-kat)" fill-opacity="1"/>
+<path d="M 106.7 1455.0 C 106.7 1524.3 106.7 1550.7 106.7 1620.0 L 124.3 1620.0 C 124.3 1550.7 124.3 1524.3 124.3 1455.0 Z" fill="url(#cb-alt-kat)" fill-opacity="1"/>
+<path d="M 106.7 1620.0 C 106.7 1689.3 96.5 1715.7 96.5 1785.0 L 114.1 1785.0 C 114.1 1715.7 124.3 1689.3 124.3 1620.0 Z" fill="url(#cb-alt-kat)" fill-opacity="1"/>
+<path d="M 96.5 1785.0 C 96.5 1883.7 96.5 1921.3 96.5 2020.0 L 114.1 2020.0 C 114.1 1921.3 114.1 1883.7 114.1 1785.0 Z" fill="url(#cb-alt-kat)" fill-opacity="1"/>
+<path d="M 197.9 300.0 C 197.9 369.3 113.8 395.7 113.8 465.0 L 127.0 465.0 C 127.0 395.7 211.1 369.3 211.1 300.0 Z" fill="url(#cb-alt-bianca)" fill-opacity="1"/>
+<path d="M 218.1 795.0 C 218.1 864.3 330.5 890.7 330.5 960.0 L 343.7 960.0 C 343.7 890.7 231.3 864.3 231.3 795.0 Z" fill="url(#cb-alt-bianca)" fill-opacity="1"/>
+<path d="M 330.5 960.0 C 330.5 1029.3 218.1 1055.7 218.1 1125.0 L 231.3 1125.0 C 231.3 1055.7 343.7 1029.3 343.7 960.0 Z" fill="url(#cb-alt-bianca)" fill-opacity="1"/>
+<path d="M 218.1 1125.0 C 218.1 1194.3 100.9 1220.7 100.9 1290.0 L 114.1 1290.0 C 114.1 1220.7 231.3 1194.3 231.3 1125.0 Z" fill="url(#cb-alt-bianca)" fill-opacity="1"/>
+<path d="M 100.9 1290.0 C 100.9 1359.3 415.9 1385.7 415.9 1455.0 L 429.1 1455.0 C 429.1 1385.7 114.1 1359.3 114.1 1290.0 Z" fill="url(#cb-alt-bianca)" fill-opacity="1"/>
+<path d="M 415.9 1455.0 C 415.9 1524.3 330.5 1550.7 330.5 1620.0 L 343.7 1620.0 C 343.7 1550.7 429.1 1524.3 429.1 1455.0 Z" fill="url(#cb-alt-bianca)" fill-opacity="1"/>
+<path d="M 330.5 1620.0 C 330.5 1689.3 248.2 1715.7 248.2 1785.0 L 261.4 1785.0 C 261.4 1715.7 343.7 1689.3 343.7 1620.0 Z" fill="url(#cb-alt-bianca)" fill-opacity="1"/>
+<path d="M 248.2 1785.0 C 248.2 1883.7 248.2 1921.3 248.2 2020.0 L 261.4 2020.0 C 261.4 1921.3 261.4 1883.7 261.4 1785.0 Z" fill="url(#cb-alt-bianca)" fill-opacity="1"/>
+<path d="M 370.6 300.0 C 370.6 369.3 326.9 395.7 326.9 465.0 L 340.1 465.0 C 340.1 395.7 383.8 369.3 383.8 300.0 Z" fill="url(#cb-alt-cameron)" fill-opacity="1"/>
+<path d="M 326.9 465.0 C 326.9 534.3 103.7 560.7 103.7 630.0 L 116.9 630.0 C 116.9 560.7 340.1 534.3 340.1 465.0 Z" fill="url(#cb-alt-cameron)" fill-opacity="1"/>
+<path d="M 103.7 630.0 C 103.7 699.3 234.1 725.7 234.1 795.0 L 247.3 795.0 C 247.3 725.7 116.9 699.3 116.9 630.0 Z" fill="url(#cb-alt-cameron)" fill-opacity="1"/>
+<path d="M 234.1 795.0 C 234.1 864.3 346.4 890.7 346.4 960.0 L 359.6 960.0 C 359.6 890.7 247.3 864.3 247.3 795.0 Z" fill="url(#cb-alt-cameron)" fill-opacity="1"/>
+<path d="M 346.4 960.0 C 346.4 1029.3 234.1 1055.7 234.1 1125.0 L 247.3 1125.0 C 247.3 1055.7 359.6 1029.3 359.6 960.0 Z" fill="url(#cb-alt-cameron)" fill-opacity="1"/>
+<path d="M 234.1 1125.0 C 234.1 1194.3 116.9 1220.7 116.9 1290.0 L 130.1 1290.0 C 130.1 1220.7 247.3 1194.3 247.3 1125.0 Z" fill="url(#cb-alt-cameron)" fill-opacity="1"/>
+<path d="M 116.9 1290.0 C 116.9 1359.3 281.7 1385.7 281.7 1455.0 L 294.9 1455.0 C 294.9 1385.7 130.1 1359.3 130.1 1290.0 Z" fill="url(#cb-alt-cameron)" fill-opacity="1"/>
+<path d="M 281.7 1455.0 C 281.7 1524.3 346.4 1550.7 346.4 1620.0 L 359.6 1620.0 C 359.6 1550.7 294.9 1524.3 294.9 1455.0 Z" fill="url(#cb-alt-cameron)" fill-opacity="1"/>
+<path d="M 346.4 1620.0 C 346.4 1689.3 264.1 1715.7 264.1 1785.0 L 277.3 1785.0 C 277.3 1715.7 359.6 1689.3 359.6 1620.0 Z" fill="url(#cb-alt-cameron)" fill-opacity="1"/>
+<path d="M 264.1 1785.0 C 264.1 1883.7 264.1 1921.3 264.1 2020.0 L 277.3 2020.0 C 277.3 1921.3 277.3 1883.7 277.3 1785.0 Z" fill="url(#cb-alt-cameron)" fill-opacity="1"/>
+<path d="M 288.8 300.0 C 288.8 369.3 417.8 395.7 417.8 465.0 L 427.2 465.0 C 427.2 395.7 298.2 369.3 298.2 300.0 Z" fill="url(#cb-alt-joey)" fill-opacity="1"/>
+<path d="M 417.8 465.0 C 417.8 534.3 277.3 560.7 277.3 630.0 L 286.6 630.0 C 286.6 560.7 427.2 534.3 427.2 465.0 Z" fill="url(#cb-alt-joey)" fill-opacity="1"/>
+<path d="M 277.3 630.0 C 277.3 699.3 426.0 725.7 426.0 795.0 L 435.4 795.0 C 435.4 725.7 286.6 699.3 286.6 630.0 Z" fill="url(#cb-alt-joey)" fill-opacity="1"/>
+<path d="M 345.2 1125.0 C 345.2 1194.3 228.0 1220.7 228.0 1290.0 L 237.4 1290.0 C 237.4 1220.7 354.5 1194.3 354.5 1125.0 Z" fill="url(#cb-alt-joey)" fill-opacity="1"/>
+<path d="M 119.6 630.0 C 119.6 699.3 346.0 725.7 346.0 795.0 L 353.7 795.0 C 353.7 725.7 127.3 699.3 127.3 630.0 Z" fill="url(#cb-alt-michael)" fill-opacity="1"/>
+<path d="M 426.9 1125.0 C 426.9 1194.3 426.9 1220.7 426.9 1290.0 L 434.6 1290.0 C 434.6 1220.7 434.6 1194.3 434.6 1125.0 Z" fill="url(#cb-alt-michael)" fill-opacity="1"/>
+<path d="M 426.9 1290.0 C 426.9 1359.3 297.6 1385.7 297.6 1455.0 L 305.3 1455.0 C 305.3 1385.7 434.6 1359.3 434.6 1290.0 Z" fill="url(#cb-alt-michael)" fill-opacity="1"/>
+<text x="115.5" y="63" font-size="24.0" font-weight="700" text-anchor="middle" fill="#d0316a">Kat</text>
+<text x="204.5" y="61" font-size="20.8" font-weight="700" text-anchor="middle" fill="#6e9078">Bianca</text>
+<text x="377.2" y="61" font-size="20.8" font-weight="700" text-anchor="middle" fill="#9c6552">Cameron</text>
+<text x="293.5" y="58" font-size="17.5" font-weight="700" text-anchor="middle" fill="#b09a4e">Joey</text>
+<text x="390.4" y="97" font-size="15.9" font-weight="700" text-anchor="middle" fill="#8d7fa8">Michael</text>
+<line x1="115.5" y1="70" x2="115.5" y2="286.0" stroke="#d0316a" stroke-width="1" opacity="0.28"/>
+<line x1="204.5" y1="68" x2="204.5" y2="286.0" stroke="#6e9078" stroke-width="1" opacity="0.28"/>
+<line x1="377.2" y1="68" x2="377.2" y2="286.0" stroke="#9c6552" stroke-width="1" opacity="0.28"/>
+<line x1="293.5" y1="65" x2="293.5" y2="286.0" stroke="#b09a4e" stroke-width="1" opacity="0.28"/>
+<line x1="390.4" y1="104" x2="390.4" y2="286.0" stroke="#8d7fa8" stroke-width="1" opacity="0.28"/>
+<text x="60" y="2215.0" font-size="13" font-weight="700" letter-spacing="1.1" fill="#9a9086">LANES — label size follows strand width, symbol = identity, darkness = weight</text>
+<rect x="60" y="2240" width="18" height="19" rx="2" fill="url(#cb-alt-patrick)" fill-opacity="1"/>
+<text x="84" y="2250" font-size="24.0" font-weight="600" fill="#2b2622">Patrick</text>
+<rect x="200" y="2240" width="18" height="19" rx="2" fill="url(#cb-alt-kat)" fill-opacity="1"/>
+<text x="224" y="2250" font-size="24.0" font-weight="600" fill="#2b2622">Kat</text>
+<rect x="286" y="2239" width="13" height="17" rx="2" fill="url(#cb-alt-bianca)" fill-opacity="1"/>
+<text x="305" y="2247" font-size="20.8" font-weight="600" fill="#2b2622">Bianca</text>
+<rect x="397" y="2239" width="13" height="17" rx="2" fill="url(#cb-alt-cameron)" fill-opacity="1"/>
+<text x="416" y="2247" font-size="20.8" font-weight="600" fill="#2b2622">Cameron</text>
+<rect x="520" y="2238" width="11" height="14" rx="2" fill="url(#cb-alt-joey)" fill-opacity="1"/>
+<text x="535" y="2245" font-size="17.5" font-weight="600" fill="#2b2622">Joey</text>
+<rect x="596" y="2237" width="11" height="13" rx="2" fill="url(#cb-alt-michael)" fill-opacity="1"/>
+<text x="610" y="2243" font-size="15.9" font-weight="600" fill="#2b2622">Michael</text>
+<rect x="694" y="2237" width="11" height="12" rx="2" fill="url(#cb-alt-walter)" fill-opacity="1"/>
+<text x="707" y="2243" font-size="15.3" font-weight="600" fill="#2b2622">Walter</text>
+<text x="60" y="2281" font-size="14" font-style="italic" fill="#8b8377">Hatched lane = off-page.</text>
+<g class="beat-rows">
+<rect class="rowmark" id="cbchart-01" data-beat="01" x="0" y="222" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-02" data-beat="02" x="0" y="387" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-03" data-beat="03" x="0" y="552" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-04" data-beat="04" x="0" y="717" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-05" data-beat="05" x="0" y="882" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-06" data-beat="06" x="0" y="1047" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-07" data-beat="07" x="0" y="1212" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-08" data-beat="08" x="0" y="1377" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-09" data-beat="09" x="0" y="1542" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-10" data-beat="10" x="0" y="1707" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-11" data-beat="11" x="0" y="1942" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<a class="beat-link" href="#beat-01"><rect class="hit" x="0" y="222" width="1010" height="156" fill="transparent"/><title>THE FIRST DAY</title></a>
+<a class="beat-link" href="#beat-02"><rect class="hit" x="0" y="387" width="1010" height="156" fill="transparent"/><title>THE DATING RULE</title></a>
+<a class="beat-link" href="#beat-03"><rect class="hit" x="0" y="552" width="1010" height="156" fill="transparent"/><title>HIRING PATRICK</title></a>
+<a class="beat-link" href="#beat-04"><rect class="hit" x="0" y="717" width="1010" height="156" fill="transparent"/><title>THE COURTSHIP</title></a>
+<a class="beat-link" href="#beat-05"><rect class="hit" x="0" y="882" width="1010" height="156" fill="transparent"/><title>THE SONG</title></a>
+<a class="beat-link" href="#beat-06"><rect class="hit" x="0" y="1047" width="1010" height="156" fill="transparent"/><title>THE PARTY</title></a>
+<a class="beat-link" href="#beat-07"><rect class="hit" x="0" y="1212" width="1010" height="156" fill="transparent"/><title>THE PROM</title></a>
+<a class="beat-link" href="#beat-08"><rect class="hit" x="0" y="1377" width="1010" height="156" fill="transparent"/><title>THE PAYOFF SURFACES</title></a>
+<a class="beat-link" href="#beat-09"><rect class="hit" x="0" y="1542" width="1010" height="156" fill="transparent"/><title>THE POEM</title></a>
+<a class="beat-link" href="#beat-10"><rect class="hit" x="0" y="1707" width="1010" height="156" fill="transparent"/><title>THE GUITAR</title></a>
+<a class="beat-link" href="#beat-11"><rect class="hit" x="0" y="1942" width="1010" height="156" fill="transparent"/><title>THE END OF TERM</title></a>
+</g>
+<line x1="60" y1="2311.4" x2="950" y2="2311.4" stroke="#ded7cb"/>
+<text x="60" y="2345.4" font-family="Georgia, serif" font-size="31" fill="#22201d">10 Things I Hate About You (1999) — the braid</text>
+<text x="60" y="2371.4" font-size="15.5" fill="#6f675c">11 beats, 7 lanes, 97 minutes. Time runs down the page.</text>
+<text x="60" y="2397.4" font-size="14.5" font-style="italic" fill="#9a9086">Row spacing widens before the coda — time passes there.</text>
+<text x="60" y="2423.4" font-size="14.5" font-style="italic" fill="#9a9086">Each beat names the rubric category its shape belongs to.</text>
+<text x="60" y="2449.4" font-size="14.5" font-style="italic" fill="#9a9086">Scored 28/30 on the rubric — top band: the meet, the pairing and the public breakup all fire</text>
+<text x="60" y="2475.4" font-size="14.5" font-style="italic" fill="#9a9086">Colour-blind mode: each strand carries its own symbol; the darker the ribbon, the heavier the character. Hue is decoration only.</text>
+</svg>

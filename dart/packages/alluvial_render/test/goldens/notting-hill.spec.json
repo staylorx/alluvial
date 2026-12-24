@@ -1,0 +1,503 @@
+{
+ "H": 2434,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "anna": [
+    "Anna",
+    31,
+    "#d0316a"
+   ],
+   "bella": [
+    "Bella",
+    18,
+    "#8d7fa8"
+   ],
+   "bernie": [
+    "Bernie",
+    17,
+    "#6f8f96"
+   ],
+   "honey": [
+    "Honey",
+    20,
+    "#9c6552"
+   ],
+   "max": [
+    "Max",
+    19,
+    "#b09a4e"
+   ],
+   "spike": [
+    "Spike",
+    24,
+    "#6e9078"
+   ],
+   "will": [
+    "Will",
+    32,
+    "#1b57c4"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "SHE WALKS INTO THE SHOP",
+    "cap": [
+     "a famous face buys a book",
+     "and he says the wrong thing"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — an entrance, not a marriage",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "will",
+       "anna"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "spike"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–8 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE SPILLED JUICE",
+    "cap": [
+     "an apology, a kiss, and then",
+     "the phone call that reframes it"
+    ],
+    "cap_extra": [
+     "▸ CHEMISTRY — they are good at this part",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "will",
+       "anna"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "spike"
+      ]
+     ]
+    ],
+    "loc": "≈ 8–20 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE PRESS JUNKET",
+    "cap": [
+     "he poses as a journalist from",
+     "a horse magazine to reach her"
+    ],
+    "cap_extra": [
+     "▸ BFF — Spike, lending the haircut",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "will",
+       "anna"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "spike",
+       "bernie"
+      ]
+     ]
+    ],
+    "loc": "≈ 20–30 min",
+    "stubs": []
+   },
+   {
+    "beat": "HONEY'S BIRTHDAY",
+    "cap": [
+     "her world arrives at his table",
+     "the two worlds meet badly"
+    ],
+    "cap_extra": [
+     "▸ the dinner the film is remembered for",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "will",
+       "anna"
+      ]
+     ],
+     [
+      327.5,
+      [
+       "honey",
+       "max",
+       "bella"
+      ]
+     ],
+     [
+      612.5,
+      [
+       "spike",
+       "bernie"
+      ]
+     ]
+    ],
+    "loc": "≈ 30–45 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE HOTEL ROOM",
+    "cap": [
+     "he hears a man in her suite",
+     "and leaves without knocking"
+    ],
+    "cap_extra": [
+     "▸ the first split, and it is his choice",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "will"
+      ]
+     ],
+     [
+      350.0,
+      [
+       "anna"
+      ]
+     ],
+     [
+      590.0,
+      [
+       "spike"
+      ]
+     ]
+    ],
+    "loc": "≈ 45–55 min",
+    "stubs": []
+   },
+   {
+    "beat": "JUST A GIRL",
+    "cap": [
+     "she comes to the shop to explain",
+     "and says the line everybody quotes"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — the apology, offered first",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "will",
+       "anna"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "spike"
+      ]
+     ]
+    ],
+    "loc": "≈ 55–65 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE WALLED GARDEN",
+    "cap": [
+     "the dinner that ends in photographs",
+     "and a decision made for him"
+    ],
+    "cap_extra": [
+     "▸ chemistry, under a camera",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "will",
+       "anna"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "max",
+       "bella"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "spike"
+      ]
+     ]
+    ],
+    "loc": "≈ 65–75 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE STORY BREAKS",
+    "cap": [
+     "the papers print her life, and he",
+     "cannot see a place for himself in it"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — it flows from who he is",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "will",
+       "spike"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "anna"
+      ]
+     ],
+     [
+      562.3,
+      [
+       "max",
+       "bella"
+      ]
+     ]
+    ],
+    "loc": "≈ 75–82 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE YEAR ALONE",
+    "cap": [
+     "the seasons turn over the market",
+     "and he walks through all of them alone"
+    ],
+    "cap_extra": [
+     "▸ ebert",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "will",
+       "spike"
+      ]
+     ],
+     [
+      350.0,
+      [
+       "honey",
+       "max",
+       "bella"
+      ]
+     ],
+     [
+      664.5,
+      [
+       "bernie"
+      ]
+     ]
+    ],
+    "loc": "≈ 82–92 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE PRESS CONFERENCE",
+    "cap": [
+     "he turns up in the room and asks",
+     "her a question as a journalist"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — the airport run, indoors",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "will",
+       "anna"
+      ]
+     ],
+     [
+      327.5,
+      [
+       "honey",
+       "max",
+       "bella"
+      ]
+     ],
+     [
+      612.5,
+      [
+       "spike",
+       "bernie"
+      ]
+     ]
+    ],
+    "loc": "≈ 92–105 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE CODA",
+    "cap": [
+     "a bench, a garden, and a baby",
+     "between them on the grass"
+    ],
+    "cap_extra": [
+     "▸ the 28th dress, on a bench",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "will",
+       "anna"
+      ]
+     ],
+     [
+      421.6,
+      [
+       "honey",
+       "max",
+       "bella"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "anna": 23.6,
+   "bella": 18.0,
+   "bernie": 17.5,
+   "honey": 19.0,
+   "max": 18.5,
+   "spike": 20.8,
+   "will": 24.0
+  },
+  "legend_font": {
+   "anna": 23.6,
+   "bella": 18.0,
+   "bernie": 17.5,
+   "honey": 19.0,
+   "max": 18.5,
+   "spike": 20.8,
+   "will": 24.0
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "will",
+   "anna",
+   "spike",
+   "honey",
+   "max",
+   "bella",
+   "bernie"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "Notting Hill (1999) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 7 lanes, 124 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 27/30 on the rubric — 27 points on the rubric",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

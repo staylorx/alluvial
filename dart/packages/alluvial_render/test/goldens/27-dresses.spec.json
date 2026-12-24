@@ -1,0 +1,616 @@
+{
+ "H": 2482,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "casey": [
+    "Casey",
+    14,
+    "#b09a4e"
+   ],
+   "dresses": [
+    "the dresses",
+    12,
+    "#b08a94"
+   ],
+   "george": [
+    "George",
+    18,
+    "#6e9078"
+   ],
+   "jane": [
+    "Jane",
+    34,
+    "#1b57c4"
+   ],
+   "kevin": [
+    "Kevin",
+    28,
+    "#d0316a"
+   ],
+   "tess": [
+    "Tess",
+    18,
+    "#9c6552"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "TWO WEDDINGS, ONE NIGHT",
+    "cap": [
+     "Jane has been a bridesmaid 27 times",
+     "she shares a cab with a man in a tux"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — an entrance, not a marriage",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      120.0,
+      [
+       "dresses"
+      ]
+     ],
+     [
+      500.0,
+      [
+       "jane",
+       "kevin"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–10 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE COLUMN",
+    "cap": [
+     "George is back from the climbing trip",
+     "Kevin writes the column Jane despises"
+    ],
+    "cap_extra": [
+     "▸ CHEMISTRY — they argue beautifully",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "casey"
+    ],
+    "groups": [
+     [
+      120.0,
+      [
+       "dresses"
+      ]
+     ],
+     [
+      300.0,
+      [
+       "casey"
+      ]
+     ],
+     [
+      460.0,
+      [
+       "jane"
+      ]
+     ],
+     [
+      700.0,
+      [
+       "george"
+      ]
+     ],
+     [
+      580.0,
+      [
+       "kevin"
+      ]
+     ]
+    ],
+    "loc": "≈ 10–25 min",
+    "stubs": []
+   },
+   {
+    "beat": "TESS COMES HOME",
+    "cap": [
+     "Six months in Europe, one engagement party",
+     "Tess catches George before Jane can speak"
+    ],
+    "cap_extra": [
+     "▸ the loyalty trap springs",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "tess"
+    ],
+    "groups": [
+     [
+      120.0,
+      [
+       "dresses"
+      ]
+     ],
+     [
+      300.0,
+      [
+       "casey"
+      ]
+     ],
+     [
+      460.0,
+      [
+       "jane"
+      ]
+     ],
+     [
+      750.0,
+      [
+       "george",
+       "tess"
+      ]
+     ],
+     [
+      580.0,
+      [
+       "kevin"
+      ]
+     ]
+    ],
+    "loc": "≈ 25–35 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE ENGAGEMENT",
+    "cap": [
+     "Vegetarian, dogs, the outdoors — all borrowed",
+     "their mother's dress goes to Tess"
+    ],
+    "cap_extra": [
+     "▸ BFF — Casey, doing the actual work",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      120.0,
+      [
+       "dresses"
+      ]
+     ],
+     [
+      300.0,
+      [
+       "casey"
+      ]
+     ],
+     [
+      460.0,
+      [
+       "jane"
+      ]
+     ],
+     [
+      750.0,
+      [
+       "george",
+       "tess"
+      ]
+     ],
+     [
+      580.0,
+      [
+       "kevin"
+      ]
+     ]
+    ],
+    "loc": "≈ 35–50 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE BOATHOUSE",
+    "cap": [
+     "Jane plans her own dream wedding for her sister",
+     "Malcolm Doyle turns out to be Kevin"
+    ],
+    "cap_extra": [
+     "▸ chemistry, second gear",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      120.0,
+      [
+       "dresses"
+      ]
+     ],
+     [
+      300.0,
+      [
+       "casey"
+      ]
+     ],
+     [
+      460.0,
+      [
+       "jane"
+      ]
+     ],
+     [
+      750.0,
+      [
+       "george",
+       "tess"
+      ]
+     ],
+     [
+      540.0,
+      [
+       "kevin"
+      ]
+     ]
+    ],
+    "loc": "≈ 50–62 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE CLOSET",
+    "cap": [
+     "Twenty-seven dresses, one fashion show",
+     "the bride's happiness is paramount"
+    ],
+    "cap_extra": [
+     "▸ the scene the film is remembered for",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      120.0,
+      [
+       "dresses"
+      ]
+     ],
+     [
+      300.0,
+      [
+       "casey"
+      ]
+     ],
+     [
+      480.0,
+      [
+       "jane",
+       "kevin"
+      ]
+     ],
+     [
+      750.0,
+      [
+       "george",
+       "tess"
+      ]
+     ]
+    ],
+    "loc": "≈ 62–70 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE ARTICLE",
+    "cap": [
+     "The piece runs without her knowing",
+     "she ends it, and she is not wrong to"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — it flows from who he is",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      120.0,
+      [
+       "dresses"
+      ]
+     ],
+     [
+      300.0,
+      [
+       "casey"
+      ]
+     ],
+     [
+      460.0,
+      [
+       "jane"
+      ]
+     ],
+     [
+      750.0,
+      [
+       "george",
+       "tess"
+      ]
+     ],
+     [
+      610.0,
+      [
+       "kevin"
+      ]
+     ]
+    ],
+    "loc": "≈ 70–80 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE SLIDESHOW",
+    "cap": [
+     "Tess cuts up the dress; Jane retaliates",
+     "George sees the dishonesty and cancels"
+    ],
+    "cap_extra": [
+     "▸ her sister's lane snaps off",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      120.0,
+      [
+       "dresses"
+      ]
+     ],
+     [
+      300.0,
+      [
+       "casey"
+      ]
+     ],
+     [
+      460.0,
+      [
+       "jane"
+      ]
+     ],
+     [
+      700.0,
+      [
+       "george"
+      ]
+     ],
+     [
+      620.0,
+      [
+       "kevin"
+      ]
+     ],
+     [
+      830.0,
+      [
+       "tess"
+      ]
+     ]
+    ],
+    "loc": "≈ 80–95 min",
+    "stubs": [
+     [
+      "tess",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE EMPTY VICTORY",
+    "cap": [
+     "George praises her reliability",
+     "she quits, and the crush has gone quiet"
+    ],
+    "cap_extra": [
+     "▸ the dark night, kept short",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      120.0,
+      [
+       "dresses"
+      ]
+     ],
+     [
+      300.0,
+      [
+       "casey"
+      ]
+     ],
+     [
+      460.0,
+      [
+       "jane"
+      ]
+     ],
+     [
+      760.0,
+      [
+       "george"
+      ]
+     ],
+     [
+      620.0,
+      [
+       "kevin"
+      ]
+     ]
+    ],
+    "loc": "≈ 95–102 min",
+    "stubs": [
+     [
+      "george",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "ANOTHER WEDDING",
+    "cap": [
+     "She finds him at somebody else's wedding",
+     "and says it first, in front of strangers"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — and it is hers, not his",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      120.0,
+      [
+       "dresses"
+      ]
+     ],
+     [
+      300.0,
+      [
+       "casey"
+      ]
+     ],
+     [
+      480.0,
+      [
+       "jane",
+       "kevin"
+      ]
+     ]
+    ],
+    "loc": "≈ 102–109 min",
+    "stubs": []
+   },
+   {
+    "beat": "ONE YEAR LATER",
+    "cap": [
+     "The beach; all twenty-seven brides",
+     "wearing what Jane wore at their weddings"
+    ],
+    "cap_extra": [
+     "▸ the 28th dress",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      430.0,
+      [
+       "dresses",
+       "jane",
+       "kevin"
+      ]
+     ],
+     [
+      300.0,
+      [
+       "casey"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "casey": 15.4,
+   "dresses": 14.3,
+   "george": 17.5,
+   "jane": 24.0,
+   "kevin": 21.8,
+   "tess": 17.5
+  },
+  "legend_font": {
+   "casey": 15.4,
+   "dresses": 14.3,
+   "george": 17.5,
+   "jane": 24.0,
+   "kevin": 21.8,
+   "tess": 17.5
+  },
+  "legend_note": "“the dresses” is the title object, not a person. Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "dresses",
+   "casey",
+   "jane",
+   "kevin",
+   "george",
+   "tess"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "27 Dresses — the house, vertically",
+    "title"
+   ],
+   [
+    "Six lanes, eleven beats, 111 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — a year passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "The house: 27 of 30, a nominal 100%. You don't ding the house the party's at.",
+    "note"
+   ],
+   [
+    "Ebert's three: left unpicked. Whether the house is a true 27 is still under review.",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

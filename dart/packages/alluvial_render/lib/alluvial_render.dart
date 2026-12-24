@@ -25,6 +25,7 @@ export 'src/engine/ribbon.dart';
 export 'src/engine/vertical_renderer.dart';
 export 'src/page/rubric_prose.dart';
 export 'src/page/story_page.dart';
+export 'src/py_json.dart';
 export 'src/py_num.dart';
 export 'src/spec/chart_spec.dart';
 export 'src/twoclock/two_clock_renderer.dart';

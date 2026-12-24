@@ -1,0 +1,70 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="560" height="187" viewBox="0 0 560 187" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="dots-mini" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d8d2c8"/></pattern></defs>
+<rect width="560" height="187" fill="#faf7f2"/>
+<rect x="0" y="-64.0" width="560" height="315.0" fill="url(#dots-mini)" opacity="0.55"/>
+<line x1="70" y1="26.0" x2="545.0" y2="26.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="26.0" x2="556.0" y2="26.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="41.0" x2="545.0" y2="41.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="41.0" x2="556.0" y2="41.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="56.0" x2="545.0" y2="56.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="56.0" x2="556.0" y2="56.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="71.0" x2="545.0" y2="71.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="71.0" x2="556.0" y2="71.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="86.0" x2="545.0" y2="86.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="86.0" x2="556.0" y2="86.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="101.0" x2="545.0" y2="101.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="101.0" x2="556.0" y2="101.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="116.0" x2="545.0" y2="116.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="116.0" x2="556.0" y2="116.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="131.0" x2="545.0" y2="131.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="131.0" x2="556.0" y2="131.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="146.0" x2="545.0" y2="146.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="146.0" x2="556.0" y2="146.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="161.0" x2="545.0" y2="161.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="161.0" x2="556.0" y2="161.0" stroke="#ded7cb" stroke-width="1"/>
+<path d="M 302.8 56.0 C 302.8 80.4 306.7 89.6 306.7 114.0 L 308.7 114.0 C 308.7 89.6 312.7 80.4 312.7 56.0 Z" fill="#6e9078" fill-opacity="0.8"/>
+<path d="M 315.4 56.0 C 315.4 80.4 318.8 89.6 318.8 114.0 L 320.8 114.0 C 320.8 89.6 324.2 80.4 324.2 56.0 Z" fill="#b09a4e" fill-opacity="0.8"/>
+<path d="M 346.6 101.0 C 346.6 125.4 348.9 134.6 348.9 159.0 L 350.9 159.0 C 350.9 134.6 353.2 125.4 353.2 101.0 Z" fill="#6f8f96" fill-opacity="0.8"/>
+<path d="M 344.4 116.0 C 344.4 140.4 348.9 149.6 348.9 174.0 L 350.9 174.0 C 350.9 149.6 355.4 140.4 355.4 116.0 Z" fill="#9c6552" fill-opacity="0.8"/>
+<path d="M 375.4 146.0 C 375.4 170.4 378.5 179.6 378.5 204.0 L 380.5 204.0 C 380.5 179.6 383.6 170.4 383.6 146.0 Z" fill="#8d7fa8" fill-opacity="0.8"/>
+<path d="M 95.7 26.0 C 95.7 32.3 293.7 34.7 293.7 41.0 L 312.4 41.0 C 312.4 34.7 114.4 32.3 114.4 26.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 293.7 41.0 C 293.7 47.3 95.7 49.7 95.7 56.0 L 114.4 56.0 C 114.4 49.7 312.4 47.3 312.4 41.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 95.7 56.0 C 95.7 62.3 293.7 64.7 293.7 71.0 L 312.4 71.0 C 312.4 64.7 114.4 62.3 114.4 56.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 293.7 71.0 C 293.7 77.3 293.7 79.7 293.7 86.0 L 312.4 86.0 C 312.4 79.7 312.4 77.3 312.4 71.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 293.7 86.0 C 293.7 92.3 95.7 94.7 95.7 101.0 L 114.4 101.0 C 114.4 94.7 312.4 92.3 312.4 86.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 95.7 101.0 C 95.7 107.3 95.7 109.7 95.7 116.0 L 114.4 116.0 C 114.4 109.7 114.4 107.3 114.4 101.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 95.7 116.0 C 95.7 122.3 106.1 124.7 106.1 131.0 L 124.8 131.0 C 124.8 124.7 114.4 122.3 114.4 116.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 106.1 131.0 C 106.1 137.3 106.1 139.7 106.1 146.0 L 124.8 146.0 C 124.8 139.7 124.8 137.3 124.8 131.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 106.1 146.0 C 106.1 152.3 293.7 154.7 293.7 161.0 L 312.4 161.0 C 312.4 154.7 124.8 152.3 124.8 146.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 117.1 26.0 C 117.1 32.3 315.1 34.7 315.1 41.0 L 333.3 41.0 C 333.3 34.7 135.3 32.3 135.3 26.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 315.1 41.0 C 315.1 47.3 117.1 49.7 117.1 56.0 L 135.3 56.0 C 135.3 49.7 333.3 47.3 333.3 41.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 117.1 56.0 C 117.1 62.3 315.1 64.7 315.1 71.0 L 333.3 71.0 C 333.3 64.7 135.3 62.3 135.3 56.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 315.1 71.0 C 315.1 77.3 315.1 79.7 315.1 86.0 L 333.3 86.0 C 333.3 79.7 333.3 77.3 333.3 71.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 315.1 86.0 C 315.1 92.3 117.1 94.7 117.1 101.0 L 135.3 101.0 C 135.3 94.7 333.3 92.3 333.3 86.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 117.1 101.0 C 117.1 107.3 117.1 109.7 117.1 116.0 L 135.3 116.0 C 135.3 109.7 135.3 107.3 135.3 101.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 117.1 116.0 C 117.1 122.3 304.4 124.7 304.4 131.0 L 322.6 131.0 C 322.6 124.7 135.3 122.3 135.3 116.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 304.4 131.0 C 304.4 137.3 238.4 139.7 238.4 146.0 L 256.6 146.0 C 256.6 139.7 322.6 137.3 322.6 131.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 238.4 146.0 C 238.4 152.3 315.1 154.7 315.1 161.0 L 333.3 161.0 C 333.3 154.7 256.6 152.3 256.6 146.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<g class="beat-rows">
+<rect class="rowmark" id="mini-01" data-beat="01" x="0" y="18" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-02" data-beat="02" x="0" y="34" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-03" data-beat="03" x="0" y="48" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-04" data-beat="04" x="0" y="64" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-05" data-beat="05" x="0" y="78" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-06" data-beat="06" x="0" y="94" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-07" data-beat="07" x="0" y="108" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-08" data-beat="08" x="0" y="124" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-09" data-beat="09" x="0" y="138" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="mini-10" data-beat="10" x="0" y="154" width="560" height="15.0" fill="transparent" pointer-events="none"/>
+<a class="beat-link" href="#beat-01"><rect class="hit" x="0" y="18" width="560" height="15.0" fill="transparent"/><title>THE TOILET AT THE EXHIBITION</title></a>
+<a class="beat-link" href="#beat-02"><rect class="hit" x="0" y="34" width="560" height="15.0" fill="transparent"/><title>RYE LANE MARKET</title></a>
+<a class="beat-link" href="#beat-03"><rect class="hit" x="0" y="48" width="560" height="15.0" fill="transparent"/><title>THE RESTAURANT</title></a>
+<a class="beat-link" href="#beat-04"><rect class="hit" x="0" y="64" width="560" height="15.0" fill="transparent"/><title>LUNCH AT THE TORTILLA SHOP</title></a>
+<a class="beat-link" href="#beat-05"><rect class="hit" x="0" y="78" width="560" height="15.0" fill="transparent"/><title>THE HUNT FOR THE KEY</title></a>
+<a class="beat-link" href="#beat-06"><rect class="hit" x="0" y="94" width="560" height="15.0" fill="transparent"/><title>MONA'S KARAOKE BAR</title></a>
+<a class="beat-link" href="#beat-07"><rect class="hit" x="0" y="108" width="560" height="15.0" fill="transparent"/><title>THE BREAK-IN</title></a>
+<a class="beat-link" href="#beat-08"><rect class="hit" x="0" y="124" width="560" height="15.0" fill="transparent"/><title>MONTHS APART</title></a>
+<a class="beat-link" href="#beat-09"><rect class="hit" x="0" y="138" width="560" height="15.0" fill="transparent"/><title>NATHAN'S SECOND EXHIBITION</title></a>
+<a class="beat-link" href="#beat-10"><rect class="hit" x="0" y="154" width="560" height="15.0" fill="transparent"/><title>THE EMBRACE AT THE RIVER</title></a>
+</g>
+</svg>

@@ -1,0 +1,494 @@
+{
+ "H": 2269,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "anna": [
+    "Anna",
+    16,
+    "#6e9078"
+   ],
+   "gerry": [
+    "Gerry",
+    26,
+    "#9c6552"
+   ],
+   "helen": [
+    "Helen",
+    32,
+    "#1b57c4"
+   ],
+   "james": [
+    "James",
+    26,
+    "#d0316a"
+   ],
+   "lydia": [
+    "Lydia",
+    18,
+    "#8d7fa8"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE DOORS",
+    "cap": [
+     "she is fired from one job and loses",
+     "a second; the tube doors close"
+    ],
+    "cap_extra": [
+     "▸ the premise arrives in one beat",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "helen"
+      ]
+     ],
+     [
+      254.0,
+      [
+       "gerry"
+      ]
+     ],
+     [
+      398.0,
+      [
+       "lydia"
+      ]
+     ],
+     [
+      542.0,
+      [
+       "james"
+      ]
+     ],
+     [
+      686.0,
+      [
+       "anna"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–8 min",
+    "stubs": []
+   },
+   {
+    "beat": "SHE CATCHES IT",
+    "cap": [
+     "in one line she gets home early,",
+     "in the other she is later than she knows"
+    ],
+    "cap_extra": [
+     "▸ the film splits and never says so",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "helen",
+       "james"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "gerry",
+       "lydia"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "anna"
+      ]
+     ]
+    ],
+    "loc": "≈ 8–20 min",
+    "stubs": []
+   },
+   {
+    "beat": "SHE MISSES IT",
+    "cap": [
+     "the other Helen takes the next train,",
+     "is hurt, and goes to hospital"
+    ],
+    "cap_extra": [
+     "▸ the same beat, the other life",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "helen"
+      ]
+     ],
+     [
+      254.0,
+      [
+       "gerry"
+      ]
+     ],
+     [
+      398.0,
+      [
+       "lydia"
+      ]
+     ],
+     [
+      542.0,
+      [
+       "james"
+      ]
+     ],
+     [
+      686.0,
+      [
+       "anna"
+      ]
+     ]
+    ],
+    "loc": "≈ 8–20 min",
+    "stubs": []
+   },
+   {
+    "beat": "TWO FLATS, ONE LIE",
+    "cap": [
+     "Gerry is cheating in both lines;",
+     "only one Helen finds out tonight"
+    ],
+    "cap_extra": [
+     "▸ the discovery is the story",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "helen",
+       "james"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "gerry",
+       "lydia"
+      ]
+     ]
+    ],
+    "loc": "≈ 20–35 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE FRIEND'S CAFE",
+    "cap": [
+     "Anna keeps her honest in one line;",
+     "in the other she has nobody to tell"
+    ],
+    "cap_extra": [
+     "▸ the best friend, doing the work",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "helen",
+       "anna"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "james"
+      ]
+     ],
+     [
+      562.3,
+      [
+       "gerry",
+       "lydia"
+      ]
+     ]
+    ],
+    "loc": "≈ 35–48 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE NEW ONE",
+    "cap": [
+     "James in this line, Gerry's pity in the",
+     "other, which is not the line pictured here"
+    ],
+    "cap_extra": [
+     "▸ the same woman, two men",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "helen",
+       "james"
+      ]
+     ],
+     [
+      412.6,
+      [
+       "gerry"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "lydia"
+      ]
+     ]
+    ],
+    "loc": "≈ 48–62 min",
+    "stubs": []
+   },
+   {
+    "beat": "PREGNANT",
+    "cap": [
+     "this Helen is pregnant and planning;",
+     "the other is alone, off to the right"
+    ],
+    "cap_extra": [
+     "▸ two futures from one morning",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "helen",
+       "gerry"
+      ]
+     ],
+     [
+      412.6,
+      [
+       "james"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "lydia"
+      ]
+     ]
+    ],
+    "loc": "≈ 62–72 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE STAIRS",
+    "cap": [
+     "the hospital, the fall, the thing",
+     "neither version of her saw coming"
+    ],
+    "cap_extra": [
+     "▸ the dark night, twice",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "helen"
+      ]
+     ],
+     [
+      271.8,
+      [
+       "james"
+      ]
+     ],
+     [
+      433.6,
+      [
+       "gerry",
+       "lydia"
+      ]
+     ],
+     [
+      668.2,
+      [
+       "anna"
+      ]
+     ]
+    ],
+    "loc": "≈ 72–82 min",
+    "stubs": []
+   },
+   {
+    "beat": "ONE HELEN",
+    "cap": [
+     "the lines end in the same corridor,",
+     "and only one of her walks out of it"
+    ],
+    "cap_extra": [
+     "▸ the film's cruelest cut",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "helen",
+       "james"
+      ]
+     ],
+     [
+      344.6,
+      [
+       "anna"
+      ]
+     ],
+     [
+      506.4,
+      [
+       "gerry"
+      ]
+     ],
+     [
+      668.2,
+      [
+       "lydia"
+      ]
+     ]
+    ],
+    "loc": "≈ 82–92 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE LIFT",
+    "cap": [
+     "she meets James on the way up,",
+     "in the life she gets to keep"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — the meeting, earned",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "helen",
+       "james"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "anna"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "anna": 17.0,
+   "gerry": 21.6,
+   "helen": 24.0,
+   "james": 21.6,
+   "lydia": 18.0
+  },
+  "legend_font": {
+   "anna": 17.0,
+   "gerry": 21.6,
+   "helen": 24.0,
+   "james": 21.6,
+   "lydia": 18.0
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "helen",
+   "gerry",
+   "james",
+   "lydia",
+   "anna"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "Sliding Doors (1998) — the braid",
+    "title"
+   ],
+   [
+    "10 beats, 5 lanes, 99 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 25/30 on the rubric — the premise is the structure: the tube doors ARE the meet-cute",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1855.0
+  ]
+ }
+}

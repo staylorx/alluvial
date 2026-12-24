@@ -20,25 +20,30 @@ R's `ggalluvial` draws the same form to answer the same kind of question. Read i
 top to bottom and you are reading the story in the order it is told; a dashed
 strand is off page.
 
-## Two halves
+## What is here
 
-- **`dart/` — the port.** A Dart pub workspace: the store, a validator, an
-  agent-facing CLI, and **both renderers** (the braid chart and the two-clock
-  chart). Start at the board: [`backlog/`](backlog/).
-- **`scripts/` + `stories/` + `out/` + `web/` — the original.** The Python pipeline
-  that produced every approved chart, the story store itself, the committed SVGs,
-  and the Eleventy publisher that turns a story into a page. Start at
-  [`backlog/`](backlog/).
+- **`stories/`** — the story store: one YAML file per story. Start with
+  [`STORY-SCHEMA.md`](STORY-SCHEMA.md).
+- **`dart/` — the Dart workspace.** It owns the whole pipeline: the store, a
+  validator, an agent-facing CLI, **both renderers** (the braid chart and the
+  two-clock chart), the page builder, the site publisher and the renderer
+  goldens. Start at [`dart/README.md`](dart/README.md).
+- **`out/` and `web/`** — committed artifacts: the approved SVGs, the note
+  renders, the standalone demo page and its screenshots.
+- [`backlog/`](backlog/) — the one board: what is proven, what is deliberately
+  absent, and the open questions.
 
-The Dart renderers reproduce the Python engine **byte for byte** — all 133
-reference artifacts: 32 works in each treatment the engine offers (default,
-colour-blind, the opt-in Okabe–Ito colour-blind, mini) plus all five two-clock
-charts, with the drawn layout
-matching field for field. The layout is hand-tuned across a hundred artifacts,
-so "equivalent output" was never going to be good enough. The
-`alluvial_render` test suite is that gate, and it counts the corpus, so it
-can neither go stale nor pass vacuously. `melos run gate` (from `dart/`) runs
-runs that suite and every other, behind a clean analyze.
+The repo is Dart-only. The original Python pipeline that produced every approved
+chart is retired (ALL-81): its output was frozen first, so the Dart renderers
+still reproduce it **byte for byte** — all 133 reference artifacts: 32 braids in
+each treatment the engine offers (default, colour-blind, the opt-in Okabe–Ito
+colour-blind, mini) plus all five two-clock charts, with the drawn layout
+matching field for field, pinned against their spec JSON and CPython's own
+number formatting. That corpus is committed as goldens (with a manifest that
+counts and hashes every file) under
+`dart/packages/alluvial_render/test/goldens/`, so the gate can neither go stale
+nor pass vacuously and needs no interpreter. `dart run melos run gate` (from
+`dart/`) runs that suite and every other, behind a clean analyze.
 
 ## Quick start
 
@@ -63,14 +68,20 @@ arguments were unusable. Nothing is written without `--out`/`--out-dir`, `new`,
 or `format --apply` — and `format` without `--apply` is a question, not a write.
 
 ```bash
-# --- the Python side (the baseline the port is measured against)
-# `python`, not `python3`: on the Windows dev host `python3` is a pyenv-win shim
-# with no version selected ("No global/local python version has been set"), so it
-# fails as written. Use `python3` on POSIX, where `python` may not exist.
-python scripts/stories_yaml.py validate         # the authored schema gate
-python scripts/story_chart.py notting-hill     # one film's chart, as the page embeds it
-python dart/tool/render_reference.py          # the byte-identity reference corpus
+# --- the page builder and the site publisher
+cd dart/packages/alluvial_cli
+dart run bin/alluvial.dart page when-harry-met-sally --store ../../../stories --out /tmp/whms.html
+dart run bin/alluvial.dart note when-harry-met-sally --store ../../../stories --out /tmp/whms.md
+dart run tool/build_site.dart /path/to/site-clone   # charts + stories.json for staylorx.com
+
+# --- the renderer goldens (a deliberate refresh, never a test side effect)
+cd dart/packages/alluvial_render
+dart run tool/render_goldens.dart                   # rewrites test/goldens + manifest
+dart run tool/parity_report.dart ../../../stories test/goldens
 ```
+
+Everything is Dart: there is no Python in this repo, and the gate needs no
+interpreter on `PATH`.
 
 ## The store
 

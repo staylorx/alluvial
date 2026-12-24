@@ -1,0 +1,526 @@
+{
+ "H": 2456,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "charlotte": [
+    "Charlotte",
+    16,
+    "#b09a4e"
+   ],
+   "dad": [
+    "Dad",
+    24,
+    "#6e9078"
+   ],
+   "harry": [
+    "Harry",
+    15,
+    "#8d7fa8"
+   ],
+   "jay": [
+    "Jay",
+    14,
+    "#6f8f96"
+   ],
+   "kitkat": [
+    "Kit Kat",
+    18,
+    "#9c6552"
+   ],
+   "mary": [
+    "Mary",
+    30,
+    "#d0316a"
+   ],
+   "tim": [
+    "Tim",
+    32,
+    "#1b57c4"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE 21st BIRTHDAY",
+    "cap": [
+     "his father takes him aside and tells him",
+     "the family secret: the men can go back"
+    ],
+    "cap_extra": [
+     "▸ the gift, explained plainly",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "dad",
+       "tim",
+       "kitkat",
+       "jay"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–10 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE CORNWALL SUMMER",
+    "cap": [
+     "he rewinds the whole holiday to get",
+     "Charlotte right, and still does not"
+    ],
+    "cap_extra": [
+     "▸ the summer he cannot fix",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "tim",
+       "charlotte"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "dad",
+       "kitkat"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "jay"
+      ]
+     ]
+    ],
+    "loc": "≈ 10–25 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE BLIND DINNER",
+    "cap": [
+     "they meet in a restaurant with no lights",
+     "and talk like they already know each other"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — an entrance, not a marriage",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "mary"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "tim",
+       "mary"
+      ]
+     ],
+     [
+      412.6,
+      [
+       "kitkat"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "jay"
+      ]
+     ]
+    ],
+    "loc": "≈ 25–35 min",
+    "stubs": []
+   },
+   {
+    "beat": "HARRY'S PLAY",
+    "cap": [
+     "he goes back to rescue a friend's",
+     "opening night, and erases Mary doing it"
+    ],
+    "cap_extra": [
+     "▸ BFF — Harry, doing the actual work",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "tim",
+       "harry"
+      ]
+     ],
+     [
+      412.6,
+      [
+       "mary"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "kitkat"
+      ]
+     ]
+    ],
+    "loc": "≈ 35–48 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE EXHIBITION",
+    "cap": [
+     "he stages chance encounters until",
+     "she lets him start again"
+    ],
+    "cap_extra": [
+     "▸ chemistry, second gear",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "tim",
+       "mary"
+      ]
+     ],
+     [
+      412.6,
+      [
+       "harry"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "jay"
+      ]
+     ]
+    ],
+    "loc": "≈ 48–58 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE WET WEDDING",
+    "cap": [
+     "the marquee, the storm, the soaked",
+     "walk home; nobody minds"
+    ],
+    "cap_extra": [
+     "▸ the scene the film is remembered for",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "tim",
+       "mary"
+      ]
+     ],
+     [
+      350.0,
+      [
+       "dad",
+       "kitkat"
+      ]
+     ],
+     [
+      590.0,
+      [
+       "jay",
+       "harry"
+      ]
+     ]
+    ],
+    "loc": "≈ 58–68 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE CRASH",
+    "cap": [
+     "Kit Kat's car, and the day he rewinds",
+     "until it does not happen"
+    ],
+    "cap_extra": [
+     "▸ the dark night, kept short",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "tim",
+       "kitkat",
+       "jay"
+      ]
+     ],
+     [
+      460.8,
+      [
+       "mary"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "dad"
+      ]
+     ]
+    ],
+    "loc": "≈ 68–78 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE FIRST CHILD",
+    "cap": [
+     "a daughter, and then Mary wants",
+     "another; Dad's illness arrives"
+    ],
+    "cap_extra": [
+     "▸ the clock starts",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "tim",
+       "mary"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "dad"
+      ]
+     ],
+     [
+      562.3,
+      [
+       "kitkat",
+       "jay"
+      ]
+     ]
+    ],
+    "loc": "≈ 78–88 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE LAST TRIP",
+    "cap": [
+     "he keeps going back to the beach",
+     "because going back is all that is left"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — and it is a death",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "tim",
+       "dad"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "mary",
+       "kitkat"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "jay"
+      ]
+     ]
+    ],
+    "loc": "≈ 88–98 min",
+    "stubs": [
+     [
+      "dad",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE THIRD CHILD",
+    "cap": [
+     "a third child means never seeing Dad",
+     "again, and he chooses the living"
+    ],
+    "cap_extra": [
+     "▸ the choice, made out loud",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "tim",
+       "mary"
+      ]
+     ],
+     [
+      412.6,
+      [
+       "kitkat"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "jay"
+      ]
+     ]
+    ],
+    "loc": "≈ 98–108 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE ORDINARY DAY",
+    "cap": [
+     "he stops rewinding and lives each day",
+     "twice: once nervous, once glad"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — the gift, finally spent well",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "tim",
+       "mary"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "kitkat",
+       "jay"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "harry"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "charlotte": 17.0,
+   "dad": 20.8,
+   "harry": 16.4,
+   "jay": 15.9,
+   "kitkat": 18.0,
+   "mary": 23.2,
+   "tim": 24.0
+  },
+  "legend_font": {
+   "charlotte": 17.0,
+   "dad": 20.8,
+   "harry": 16.4,
+   "jay": 15.9,
+   "kitkat": 18.0,
+   "mary": 23.2,
+   "tim": 24.0
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "tim",
+   "mary",
+   "dad",
+   "kitkat",
+   "charlotte",
+   "harry",
+   "jay"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "About Time (2013) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 7 lanes, 123 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 27/30 on the rubric — a wistful 27; the rubric cannot hear the jokes",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

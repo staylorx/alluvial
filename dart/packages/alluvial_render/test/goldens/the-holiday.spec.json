@@ -1,0 +1,476 @@
+{
+ "H": 2456,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "amanda": [
+    "Amanda",
+    33,
+    "#1b57c4"
+   ],
+   "arthur": [
+    "Arthur",
+    20,
+    "#b09a4e"
+   ],
+   "graham": [
+    "Graham",
+    32,
+    "#6e9078"
+   ],
+   "iris": [
+    "Iris",
+    33,
+    "#d0316a"
+   ],
+   "jasper": [
+    "Jasper",
+    15,
+    "#8d7fa8"
+   ],
+   "miles": [
+    "Miles",
+    30,
+    "#9c6552"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "TWO BREAKUPS, TWO CITIES",
+    "cap": [
+     "amanda leaves her boyfriend after he admits",
+     "he cheated; iris learns jasper is engaged"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — the premise arrives twice",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "amanda",
+     "iris",
+     "jasper"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "amanda"
+      ]
+     ],
+     [
+      403.9,
+      [
+       "iris",
+       "jasper"
+      ]
+     ]
+    ],
+    "loc": "≈ 5–12 min",
+    "stubs": [
+     [
+      "jasper",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE HOUSE SWAP",
+    "cap": [
+     "the two women trade homes for the holidays",
+     "sight unseen on a home-exchange website"
+    ],
+    "cap_extra": [
+     "▸ THE TRADE — grief, outsourced to strangers",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "amanda"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "iris"
+      ]
+     ]
+    ],
+    "loc": "≈ 12–22 min",
+    "stubs": []
+   },
+   {
+    "beat": "AMANDA MEETS GRAHAM",
+    "cap": [
+     "graham, the owner's brother, turns up drunk",
+     "at the cottage door late at night"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — an entrance, not a marriage",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "graham"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "amanda",
+       "graham"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "iris"
+      ]
+     ]
+    ],
+    "loc": "≈ 22–33 min",
+    "stubs": []
+   },
+   {
+    "beat": "IRIS MEETS MILES",
+    "cap": [
+     "iris meets miles, the composer who works",
+     "with amanda on her movie trailers"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — the pairing nobody arranged",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "miles"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "amanda",
+       "graham"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "iris",
+       "miles"
+      ]
+     ]
+    ],
+    "loc": "≈ 30–42 min",
+    "stubs": []
+   },
+   {
+    "beat": "ARTHUR ABBOTT",
+    "cap": [
+     "iris befriends arthur abbott, a screenwriter",
+     "from hollywood's golden age next door"
+    ],
+    "cap_extra": [
+     "▸ BFF — the friendship the film prizes most",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "arthur"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "arthur",
+       "iris"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "amanda",
+       "graham"
+      ]
+     ]
+    ],
+    "loc": "≈ 42–55 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE DAYS TOGETHER",
+    "cap": [
+     "amanda and graham spend their days together",
+     "while miles shows iris around los angeles"
+    ],
+    "cap_extra": [
+     "▸ CHEMISTRY — two holidays, both deepening",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "amanda",
+       "graham"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "iris",
+       "miles"
+      ]
+     ]
+    ],
+    "loc": "≈ 55–70 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE WRONG PEOPLE",
+    "cap": [
+     "miles is dating maggie, an aspiring actress;",
+     "iris is still pining for jasper"
+    ],
+    "cap_extra": [
+     "▸ OBSTACLE — the wrong people in the road",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "amanda",
+       "graham"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "iris",
+       "miles"
+      ]
+     ]
+    ],
+    "loc": "≈ 70–80 min",
+    "stubs": []
+   },
+   {
+    "beat": "GRAHAM'S DAUGHTERS",
+    "cap": [
+     "amanda finds out graham has two daughters",
+     "and the fling stops being a fling"
+    ],
+    "cap_extra": [
+     "▸ TURN — the fling stops being casual",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "amanda",
+       "graham"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "iris",
+       "arthur"
+      ]
+     ]
+    ],
+    "loc": "≈ 80–92 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE GUILD GALA",
+    "cap": [
+     "iris helps arthur rehearse his guild speech;",
+     "he tells her she is the leading lady"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — kindness, paid forward",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "iris",
+       "arthur"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "amanda",
+       "graham"
+      ]
+     ]
+    ],
+    "loc": "≈ 92–108 min",
+    "stubs": [
+     [
+      "arthur",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE NEW YEAR'S PLAN",
+    "cap": [
+     "miles offers to fly to england on new year's",
+     "eve to be with iris; she says yes"
+    ],
+    "cap_extra": [
+     "▸ PAYOFF — a plan, not a coincidence",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "iris",
+       "miles"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "amanda",
+       "graham"
+      ]
+     ]
+    ],
+    "loc": "≈ 110–125 min",
+    "stubs": []
+   },
+   {
+    "beat": "NEW YEAR'S EVE",
+    "cap": [
+     "amanda and graham and iris and miles mark",
+     "the new year together at graham's house"
+    ],
+    "cap_extra": [
+     "▸ END — two houses, both of them opened",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "amanda",
+       "graham"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "iris",
+       "miles"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "amanda": 24.0,
+   "arthur": 18.7,
+   "graham": 23.6,
+   "iris": 24.0,
+   "jasper": 16.2,
+   "miles": 22.9
+  },
+  "legend_font": {
+   "amanda": 24.0,
+   "arthur": 18.7,
+   "graham": 23.6,
+   "iris": 24.0,
+   "jasper": 16.2,
+   "miles": 22.9
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "amanda",
+   "iris",
+   "graham",
+   "miles",
+   "arthur",
+   "jasper"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "The Holiday (2006) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 6 lanes, 136 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 21/30 on the rubric — two romances, half the screen time each",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

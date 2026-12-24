@@ -1,0 +1,218 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="1010" height="2669" viewBox="0 0 1010 2669" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="dots-ito" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d8d2c8"/></pattern>
+<pattern id="cb-ito-charlie" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#E69F00" fill-opacity="0.95"/>
+</pattern>
+<pattern id="cb-ito-harper" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#56B4E9" fill-opacity="0.867"/>
+<path d="M0,9 L9,0" fill="none" stroke="#3f7c9e" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-kirsten" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#009E73" fill-opacity="0.783"/>
+<path d="M0,0 L9,9" fill="none" stroke="#076e52" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-rick" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#F0E442" fill-opacity="0.7"/>
+<path d="M4.5,4.5 m-1.7,0 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0" fill="none" stroke="#a39b32" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-suze" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#0072B2" fill-opacity="0.617"/>
+<path d="M4.5,1 V8 M1,4.5 H8" fill="none" stroke="#07517b" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-becca" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#D55E00" fill-opacity="0.533"/>
+<path d="M1,1 L8,8 M8,1 L1,8" fill="none" stroke="#914407" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-creepy-tim" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#CC79A7" fill-opacity="0.45"/>
+<path d="M4.5,1 V8" fill="none" stroke="#8c5674" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+</defs>
+<rect width="1010" height="2669" fill="#faf7f2"/>
+<rect x="0" y="210.0" width="1010" height="2065.0" fill="url(#dots-ito)" opacity="0.55"/>
+<line x1="70" y1="300.0" x2="545.0" y2="300.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="300.0" x2="556.0" y2="300.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="465.0" x2="545.0" y2="465.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="465.0" x2="556.0" y2="465.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="630.0" x2="545.0" y2="630.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="630.0" x2="556.0" y2="630.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="795.0" x2="545.0" y2="795.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="795.0" x2="556.0" y2="795.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="960.0" x2="545.0" y2="960.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="960.0" x2="556.0" y2="960.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1125.0" x2="545.0" y2="1125.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1125.0" x2="556.0" y2="1125.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1290.0" x2="545.0" y2="1290.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1290.0" x2="556.0" y2="1290.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1455.0" x2="545.0" y2="1455.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1455.0" x2="556.0" y2="1455.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1620.0" x2="545.0" y2="1620.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1620.0" x2="556.0" y2="1620.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1785.0" x2="545.0" y2="1785.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1785.0" x2="556.0" y2="1785.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1950.0" x2="545.0" y2="1950.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1950.0" x2="556.0" y2="1950.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="2185.0" x2="545.0" y2="2185.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="2185.0" x2="556.0" y2="2185.0" stroke="#ded7cb" stroke-width="1"/>
+<text x="570.0" y="288.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">TWO ASSISTANTS</text>
+<text x="570.0" y="316.0" font-size="16" fill="#9a9086">≈ 0–12 min</text>
+<text x="570.0" y="346.0" font-size="16.5" font-style="italic" fill="#7d7568">two assistants in one tower collide over</text>
+<text x="570.0" y="369.0" font-size="16.5" font-style="italic" fill="#7d7568">a dinner order neither of them can pay for</text>
+<text x="570.0" y="400.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ MEET-CUTE — a lobby, a dinner order, no cash</text>
+<text x="570.0" y="422.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="422.0" font-size="24.0" font-weight="700" fill="#1b57c4">Charlie</text>
+<text x="764" y="422.0" font-size="24.0" font-weight="700" fill="#d0316a">Harper</text>
+<text x="865" y="422.0" font-size="20.8" font-weight="700" fill="#6e9078">Kirsten</text>
+<text x="648" y="443.75" font-size="20.8" font-weight="700" fill="#9c6552">Rick</text>
+<text x="570.0" y="453.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE PITCH</text>
+<text x="570.0" y="481.0" font-size="16" fill="#9a9086">≈ 12–22 min</text>
+<text x="570.0" y="511.0" font-size="16.5" font-style="italic" fill="#7d7568">she proposes setting their bosses up so</text>
+<text x="570.0" y="534.0" font-size="16.5" font-style="italic" fill="#7d7568">the two of them might get their lives back</text>
+<text x="570.0" y="565.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE SCHEME — a plan to buy back their own</text>
+<text x="570.0" y="587.0" font-size="15.5" font-weight="700" fill="#8a6a1f">time</text>
+<text x="570.0" y="609.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="609.0" font-size="16.4" font-weight="700" fill="#b09a4e">Suze</text>
+<text x="570.0" y="618.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE ELEVATOR</text>
+<text x="570.0" y="646.0" font-size="16" fill="#9a9086">≈ 22–32 min</text>
+<text x="570.0" y="676.0" font-size="16.5" font-style="italic" fill="#7d7568">they stall the elevator to force a meeting;</text>
+<text x="570.0" y="699.0" font-size="16.5" font-style="italic" fill="#7d7568">a panicking delivery man ruins the plan</text>
+<text x="570.0" y="730.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE SCHEME FAILS — the meet-cute goes wrong</text>
+<text x="570.0" y="752.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="752.0" font-size="14.7" font-weight="700" fill="#6f8f96">Creepy Tim</text>
+<text x="570.0" y="783.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE KISS-CAM</text>
+<text x="570.0" y="811.0" font-size="16" fill="#9a9086">≈ 32–42 min</text>
+<text x="570.0" y="841.0" font-size="16.5" font-style="italic" fill="#7d7568">a bribed kiss-cam finally gets the bosses</text>
+<text x="570.0" y="864.0" font-size="16.5" font-style="italic" fill="#7d7568">kissing, and the assistants breathe again</text>
+<text x="570.0" y="895.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE SCHEME WORKS — the bosses are dating</text>
+<text x="570.0" y="948.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE MAINTENANCE</text>
+<text x="570.0" y="976.0" font-size="16" fill="#9a9086">≈ 42–52 min</text>
+<text x="570.0" y="1006.0" font-size="16.5" font-style="italic" fill="#7d7568">the bosses wobble, so the assistants write</text>
+<text x="570.0" y="1029.0" font-size="16.5" font-style="italic" fill="#7d7568">notes, gifts, and a rented weekend away</text>
+<text x="570.0" y="1060.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE MAINTENANCE — the romance becomes a</text>
+<text x="570.0" y="1082.0" font-size="15.5" font-weight="700" fill="#8a6a1f">project</text>
+<text x="570.0" y="1113.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE ENGAGEMENT PARTY</text>
+<text x="570.0" y="1141.0" font-size="16" fill="#9a9086">≈ 52–60 min</text>
+<text x="570.0" y="1171.0" font-size="16.5" font-style="italic" fill="#7d7568">Suze blows him off, so Charlie goes with</text>
+<text x="570.0" y="1194.0" font-size="16.5" font-style="italic" fill="#7d7568">Harper to her best friend's engagement party</text>
+<text x="570.0" y="1225.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE PAIRING — the assistants arrive as a</text>
+<text x="570.0" y="1247.0" font-size="15.5" font-weight="700" fill="#8a6a1f">couple</text>
+<text x="570.0" y="1269.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="1269.0" font-size="16.4" font-weight="700" fill="#8d7fa8">Becca</text>
+<text x="570.0" y="1278.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE ENGAGEMENT</text>
+<text x="570.0" y="1306.0" font-size="16" fill="#9a9086">≈ 60–68 min</text>
+<text x="570.0" y="1336.0" font-size="16.5" font-style="italic" fill="#7d7568">the bosses come home engaged; Rick wanted</text>
+<text x="570.0" y="1359.0" font-size="16.5" font-style="italic" fill="#7d7568">a ring only to aggravate his ex-wife Kiki</text>
+<text x="570.0" y="1390.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE ROT — the ring is a weapon, not a promise</text>
+<text x="570.0" y="1443.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE RUPTURE</text>
+<text x="570.0" y="1471.0" font-size="16" fill="#9a9086">≈ 68–75 min</text>
+<text x="570.0" y="1501.0" font-size="16.5" font-style="italic" fill="#7d7568">she overhears Rick on the phone with Kiki</text>
+<text x="570.0" y="1524.0" font-size="16.5" font-style="italic" fill="#7d7568">and finds out that Charlie knew all along</text>
+<text x="570.0" y="1555.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE RUPTURE — the scheme outgrows the</text>
+<text x="570.0" y="1577.0" font-size="15.5" font-weight="700" fill="#8a6a1f">friendship</text>
+<text x="570.0" y="1608.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE TRUTH</text>
+<text x="570.0" y="1636.0" font-size="16" fill="#9a9086">≈ 75–84 min</text>
+<text x="570.0" y="1666.0" font-size="16.5" font-style="italic" fill="#7d7568">she tells Kirsten the whole plan and is</text>
+<text x="570.0" y="1689.0" font-size="16.5" font-style="italic" fill="#7d7568">fired for it; the wedding is still on</text>
+<text x="570.0" y="1720.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE CONFESSION — the truth costs her the job</text>
+<text x="570.0" y="1773.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE CUT</text>
+<text x="570.0" y="1801.0" font-size="16" fill="#9a9086">≈ 84–90 min</text>
+<text x="570.0" y="1831.0" font-size="16.5" font-style="italic" fill="#7d7568">he breaks up with Suze and quits the job</text>
+<text x="570.0" y="1854.0" font-size="16.5" font-style="italic" fill="#7d7568">he never wanted, then races to the airport</text>
+<text x="570.0" y="1885.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE CUT — the job and the girlfriend go</text>
+<text x="570.0" y="1938.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE AIRPORT</text>
+<text x="570.0" y="1966.0" font-size="16" fill="#9a9086">≈ 90–96 min</text>
+<text x="570.0" y="1996.0" font-size="16.5" font-style="italic" fill="#7d7568">he tells Kirsten that Rick will never know</text>
+<text x="570.0" y="2019.0" font-size="16.5" font-style="italic" fill="#7d7568">her; at the gate she leaves him behind</text>
+<text x="570.0" y="2050.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE UNRAVELING — the scheme dies at the gate</text>
+<text x="570.0" y="2173.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE SETUP</text>
+<text x="570.0" y="2201.0" font-size="16" fill="#9a9086">the coda</text>
+<text x="570.0" y="2231.0" font-size="16.5" font-style="italic" fill="#7d7568">Kirsten plays matchmaker in the office and</text>
+<text x="570.0" y="2254.0" font-size="16.5" font-style="italic" fill="#7d7568">they confess it, despite every reason not to</text>
+<text x="570.0" y="2285.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE SETUP — the boss engineers the real thing</text>
+<path d="M 132.5 630.0 C 132.5 654.4 134.8 663.6 134.8 688.0 L 136.8 688.0 C 136.8 663.6 139.1 654.4 139.1 630.0 Z" fill="url(#cb-ito-creepy-tim)" fill-opacity="1"/>
+<path d="M 329.7 1125.0 C 329.7 1149.4 332.9 1158.6 332.9 1183.0 L 334.9 1183.0 C 334.9 1158.6 338.0 1149.4 338.0 1125.0 Z" fill="url(#cb-ito-becca)" fill-opacity="1"/>
+<path d="M 319.6 1785.0 C 319.6 1809.4 322.7 1818.6 322.7 1843.0 L 324.7 1843.0 C 324.7 1818.6 327.8 1809.4 327.8 1785.0 Z" fill="url(#cb-ito-suze)" fill-opacity="1"/>
+<path d="M 325.1 1950.0 C 325.1 1974.4 330.7 1983.6 330.7 2008.0 L 332.7 2008.0 C 332.7 1983.6 338.3 1974.4 338.3 1950.0 Z" fill="url(#cb-ito-rick)" fill-opacity="1"/>
+<path d="M 98.7 300.0 C 98.7 369.3 96.5 395.7 96.5 465.0 L 114.1 465.0 C 114.1 395.7 116.3 369.3 116.3 300.0 Z" fill="url(#cb-ito-charlie)" fill-opacity="1"/>
+<path d="M 96.5 465.0 C 96.5 534.3 91.8 560.7 91.8 630.0 L 109.4 630.0 C 109.4 560.7 114.1 534.3 114.1 465.0 Z" fill="url(#cb-ito-charlie)" fill-opacity="1"/>
+<path d="M 91.8 630.0 C 91.8 699.3 96.5 725.7 96.5 795.0 L 114.1 795.0 C 114.1 725.7 109.4 699.3 109.4 630.0 Z" fill="url(#cb-ito-charlie)" fill-opacity="1"/>
+<path d="M 96.5 795.0 C 96.5 864.3 96.5 890.7 96.5 960.0 L 114.1 960.0 C 114.1 890.7 114.1 864.3 114.1 795.0 Z" fill="url(#cb-ito-charlie)" fill-opacity="1"/>
+<path d="M 96.5 960.0 C 96.5 1029.3 289.0 1055.7 289.0 1125.0 L 306.6 1125.0 C 306.6 1055.7 114.1 1029.3 114.1 960.0 Z" fill="url(#cb-ito-charlie)" fill-opacity="1"/>
+<path d="M 289.0 1125.0 C 289.0 1194.3 294.5 1220.7 294.5 1290.0 L 312.1 1290.0 C 312.1 1220.7 306.6 1194.3 306.6 1125.0 Z" fill="url(#cb-ito-charlie)" fill-opacity="1"/>
+<path d="M 294.5 1290.0 C 294.5 1359.3 96.5 1385.7 96.5 1455.0 L 114.1 1455.0 C 114.1 1385.7 312.1 1359.3 312.1 1290.0 Z" fill="url(#cb-ito-charlie)" fill-opacity="1"/>
+<path d="M 299.2 1785.0 C 299.2 1854.3 288.8 1880.7 288.8 1950.0 L 306.4 1950.0 C 306.4 1880.7 316.8 1854.3 316.8 1785.0 Z" fill="url(#cb-ito-charlie)" fill-opacity="1"/>
+<path d="M 288.8 1950.0 C 288.8 2048.7 286.6 2086.3 286.6 2185.0 L 304.2 2185.0 C 304.2 2086.3 306.4 2048.7 306.4 1950.0 Z" fill="url(#cb-ito-charlie)" fill-opacity="1"/>
+<path d="M 296.7 300.0 C 296.7 369.3 116.9 395.7 116.9 465.0 L 134.5 465.0 C 134.5 395.7 314.3 369.3 314.3 300.0 Z" fill="url(#cb-ito-harper)" fill-opacity="1"/>
+<path d="M 116.9 465.0 C 116.9 534.3 112.2 560.7 112.2 630.0 L 129.8 630.0 C 129.8 560.7 134.5 534.3 134.5 465.0 Z" fill="url(#cb-ito-harper)" fill-opacity="1"/>
+<path d="M 112.2 630.0 C 112.2 699.3 116.9 725.7 116.9 795.0 L 134.5 795.0 C 134.5 725.7 129.8 699.3 129.8 630.0 Z" fill="url(#cb-ito-harper)" fill-opacity="1"/>
+<path d="M 116.9 795.0 C 116.9 864.3 116.9 890.7 116.9 960.0 L 134.5 960.0 C 134.5 890.7 134.5 864.3 134.5 795.0 Z" fill="url(#cb-ito-harper)" fill-opacity="1"/>
+<path d="M 116.9 960.0 C 116.9 1029.3 309.4 1055.7 309.4 1125.0 L 327.0 1125.0 C 327.0 1055.7 134.5 1029.3 134.5 960.0 Z" fill="url(#cb-ito-harper)" fill-opacity="1"/>
+<path d="M 309.4 1125.0 C 309.4 1194.3 314.9 1220.7 314.9 1290.0 L 332.5 1290.0 C 332.5 1220.7 327.0 1194.3 327.0 1125.0 Z" fill="url(#cb-ito-harper)" fill-opacity="1"/>
+<path d="M 314.9 1290.0 C 314.9 1359.3 116.9 1385.7 116.9 1455.0 L 134.5 1455.0 C 134.5 1385.7 332.5 1359.3 332.5 1290.0 Z" fill="url(#cb-ito-harper)" fill-opacity="1"/>
+<path d="M 116.9 1455.0 C 116.9 1524.3 296.7 1550.7 296.7 1620.0 L 314.3 1620.0 C 314.3 1550.7 134.5 1524.3 134.5 1455.0 Z" fill="url(#cb-ito-harper)" fill-opacity="1"/>
+<path d="M 325.5 630.0 C 325.5 699.3 298.9 725.7 298.9 795.0 L 312.1 795.0 C 312.1 725.7 338.7 699.3 338.7 630.0 Z" fill="url(#cb-ito-kirsten)" fill-opacity="1"/>
+<path d="M 298.9 795.0 C 298.9 864.3 298.9 890.7 298.9 960.0 L 312.1 960.0 C 312.1 890.7 312.1 864.3 312.1 795.0 Z" fill="url(#cb-ito-kirsten)" fill-opacity="1"/>
+<path d="M 100.9 1290.0 C 100.9 1359.3 314.9 1385.7 314.9 1455.0 L 328.1 1455.0 C 328.1 1385.7 114.1 1359.3 114.1 1290.0 Z" fill="url(#cb-ito-kirsten)" fill-opacity="1"/>
+<path d="M 314.9 1455.0 C 314.9 1524.3 317.1 1550.7 317.1 1620.0 L 330.3 1620.0 C 330.3 1550.7 328.1 1524.3 328.1 1455.0 Z" fill="url(#cb-ito-kirsten)" fill-opacity="1"/>
+<path d="M 309.1 1950.0 C 309.1 2048.7 327.3 2086.3 327.3 2185.0 L 340.5 2185.0 C 340.5 2086.3 322.3 2048.7 322.3 1950.0 Z" fill="url(#cb-ito-kirsten)" fill-opacity="1"/>
+<path d="M 341.5 630.0 C 341.5 699.3 314.9 725.7 314.9 795.0 L 328.1 795.0 C 328.1 725.7 354.7 699.3 354.7 630.0 Z" fill="url(#cb-ito-rick)" fill-opacity="1"/>
+<path d="M 314.9 795.0 C 314.9 864.3 314.9 890.7 314.9 960.0 L 328.1 960.0 C 328.1 890.7 328.1 864.3 328.1 795.0 Z" fill="url(#cb-ito-rick)" fill-opacity="1"/>
+<path d="M 116.9 1290.0 C 116.9 1359.3 298.9 1385.7 298.9 1455.0 L 312.1 1455.0 C 312.1 1385.7 130.1 1359.3 130.1 1290.0 Z" fill="url(#cb-ito-rick)" fill-opacity="1"/>
+<text x="107.5" y="63" font-size="24.0" font-weight="700" text-anchor="middle" fill="#1b57c4">Charlie</text>
+<text x="305.5" y="63" font-size="24.0" font-weight="700" text-anchor="middle" fill="#d0316a">Harper</text>
+<text x="323.7" y="101" font-size="20.8" font-weight="700" text-anchor="middle" fill="#6e9078">Kirsten</text>
+<text x="125.7" y="101" font-size="20.8" font-weight="700" text-anchor="middle" fill="#9c6552">Rick</text>
+<line x1="107.5" y1="70" x2="107.5" y2="286.0" stroke="#1b57c4" stroke-width="1" opacity="0.28"/>
+<line x1="305.5" y1="70" x2="305.5" y2="286.0" stroke="#d0316a" stroke-width="1" opacity="0.28"/>
+<line x1="323.7" y1="108" x2="323.7" y2="286.0" stroke="#6e9078" stroke-width="1" opacity="0.28"/>
+<line x1="125.7" y1="108" x2="125.7" y2="286.0" stroke="#9c6552" stroke-width="1" opacity="0.28"/>
+<text x="60" y="2379.0" font-size="13" font-weight="700" letter-spacing="1.1" fill="#9a9086">LANES — label size follows strand width, symbol = identity, hue = Okabe–Ito</text>
+<rect x="60" y="2404" width="18" height="19" rx="2" fill="url(#cb-ito-charlie)" fill-opacity="1"/>
+<text x="84" y="2414" font-size="24.0" font-weight="600" fill="#2b2622">Charlie</text>
+<rect x="200" y="2404" width="18" height="19" rx="2" fill="url(#cb-ito-harper)" fill-opacity="1"/>
+<text x="224" y="2414" font-size="24.0" font-weight="600" fill="#2b2622">Harper</text>
+<rect x="327" y="2403" width="13" height="17" rx="2" fill="url(#cb-ito-kirsten)" fill-opacity="1"/>
+<text x="346" y="2411" font-size="20.8" font-weight="600" fill="#2b2622">Kirsten</text>
+<rect x="449" y="2403" width="13" height="17" rx="2" fill="url(#cb-ito-rick)" fill-opacity="1"/>
+<text x="468" y="2411" font-size="20.8" font-weight="600" fill="#2b2622">Rick</text>
+<rect x="537" y="2401" width="11" height="13" rx="2" fill="url(#cb-ito-suze)" fill-opacity="1"/>
+<text x="551" y="2408" font-size="16.4" font-weight="600" fill="#2b2622">Suze</text>
+<rect x="610" y="2401" width="11" height="13" rx="2" fill="url(#cb-ito-becca)" fill-opacity="1"/>
+<text x="624" y="2408" font-size="16.4" font-weight="600" fill="#2b2622">Becca</text>
+<rect x="692" y="2400" width="11" height="12" rx="2" fill="url(#cb-ito-creepy-tim)" fill-opacity="1"/>
+<text x="705" y="2406" font-size="14.7" font-weight="600" fill="#2b2622">Creepy Tim</text>
+<text x="60" y="2445" font-size="14" font-style="italic" fill="#8b8377">Hatched lane = off-page.</text>
+<g class="beat-rows">
+<rect class="rowmark" id="itochart-01" data-beat="01" x="0" y="222" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-02" data-beat="02" x="0" y="387" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-03" data-beat="03" x="0" y="552" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-04" data-beat="04" x="0" y="717" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-05" data-beat="05" x="0" y="882" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-06" data-beat="06" x="0" y="1047" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-07" data-beat="07" x="0" y="1212" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-08" data-beat="08" x="0" y="1377" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-09" data-beat="09" x="0" y="1542" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-10" data-beat="10" x="0" y="1707" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-11" data-beat="11" x="0" y="1872" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-12" data-beat="12" x="0" y="2107" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<a class="beat-link" href="#beat-01"><rect class="hit" x="0" y="222" width="1010" height="156" fill="transparent"/><title>TWO ASSISTANTS</title></a>
+<a class="beat-link" href="#beat-02"><rect class="hit" x="0" y="387" width="1010" height="156" fill="transparent"/><title>THE PITCH</title></a>
+<a class="beat-link" href="#beat-03"><rect class="hit" x="0" y="552" width="1010" height="156" fill="transparent"/><title>THE ELEVATOR</title></a>
+<a class="beat-link" href="#beat-04"><rect class="hit" x="0" y="717" width="1010" height="156" fill="transparent"/><title>THE KISS-CAM</title></a>
+<a class="beat-link" href="#beat-05"><rect class="hit" x="0" y="882" width="1010" height="156" fill="transparent"/><title>THE MAINTENANCE</title></a>
+<a class="beat-link" href="#beat-06"><rect class="hit" x="0" y="1047" width="1010" height="156" fill="transparent"/><title>THE ENGAGEMENT PARTY</title></a>
+<a class="beat-link" href="#beat-07"><rect class="hit" x="0" y="1212" width="1010" height="156" fill="transparent"/><title>THE ENGAGEMENT</title></a>
+<a class="beat-link" href="#beat-08"><rect class="hit" x="0" y="1377" width="1010" height="156" fill="transparent"/><title>THE RUPTURE</title></a>
+<a class="beat-link" href="#beat-09"><rect class="hit" x="0" y="1542" width="1010" height="156" fill="transparent"/><title>THE TRUTH</title></a>
+<a class="beat-link" href="#beat-10"><rect class="hit" x="0" y="1707" width="1010" height="156" fill="transparent"/><title>THE CUT</title></a>
+<a class="beat-link" href="#beat-11"><rect class="hit" x="0" y="1872" width="1010" height="156" fill="transparent"/><title>THE AIRPORT</title></a>
+<a class="beat-link" href="#beat-12"><rect class="hit" x="0" y="2107" width="1010" height="156" fill="transparent"/><title>THE SETUP</title></a>
+</g>
+<line x1="60" y1="2475.4" x2="950" y2="2475.4" stroke="#ded7cb"/>
+<text x="60" y="2509.4" font-family="Georgia, serif" font-size="31" fill="#22201d">Set It Up (2018) — the braid</text>
+<text x="60" y="2535.4" font-size="15.5" fill="#6f675c">12 beats, 7 lanes, 105 minutes. Time runs down the page.</text>
+<text x="60" y="2561.4" font-size="14.5" font-style="italic" fill="#9a9086">Row spacing widens before the coda — time passes there.</text>
+<text x="60" y="2587.4" font-size="14.5" font-style="italic" fill="#9a9086">Each beat names the rubric category its shape belongs to.</text>
+<text x="60" y="2613.4" font-size="14.5" font-style="italic" fill="#9a9086">Scored 22/30 on the rubric — the lead chemistry is the engine; the bosses' romance is the plot</text>
+<text x="60" y="2639.4" font-size="14.5" font-style="italic" fill="#9a9086">Ito colour-blind mode: each strand carries its own symbol and an Okabe–Ito hue; the darker the ribbon, the heavier the character.</text>
+</svg>

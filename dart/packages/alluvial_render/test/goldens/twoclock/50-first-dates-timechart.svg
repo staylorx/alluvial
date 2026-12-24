@@ -1,0 +1,168 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="1010" height="2904" viewBox="0 0 1010 2904" font-family="Helvetica, Arial, sans-serif">
+<rect width="1010" height="2904" fill="#faf7f2"/>
+<text x="56" y="92" font-size="31" font-weight="700" fill="#22201d">50 First Dates — two clocks</text>
+<text x="56" y="126" font-size="15.5" fill="#4a453f">Two clocks: what the film shows you, and what actually happens.</text>
+<text x="56" y="158" font-size="14.5" fill="#7d7568">The loop is the film's whole idea: Lucy wakes each morning with no memory, so the same first date happens again and again. Real time stops moving; the running order keeps going.</text>
+<text x="56" y="182" font-size="14.5" fill="#7d7568">How the repeats are numbered: the three repeat mornings get 7, 8 and 9 on the real spine, in the order the film shows them (labelled Morning 1, 2, 3). The format forbids two scenes sharing a position, so one held morning takes three consecutive slots — read that band as a single point in real time.</text>
+<text x="56" y="206" font-size="14.5" fill="#7d7568">The two backward cuts are the film's own: the family's staged morning (shown mid-flow) has actually been running since just after the crash a year before, and the crash tape that explains Lucy is the oldest thing in the film, screened near the end.</text>
+<text x="56" y="230" font-size="14.5" fill="#7d7568">Real time only resumes at the journal, the boat and the coda — the three places where the two clocks start running together again.</text>
+<text x="56" y="254" font-size="14.5" fill="#7d7568">Chronology is a judgement call only for the ritual: it sits at its origin, a year before the present, because the reveal is that this same morning has been restaged every day since.</text>
+<text x="56.0" y="208" font-size="13" font-weight="700" letter-spacing="1.2" fill="#9a9086">AS SCREENED</text>
+<text x="954.0" y="208" font-size="13" font-weight="700" letter-spacing="1.2" fill="#9a9086" text-anchor="end">AS IT HAPPENED</text>
+<path d="M 426 281.0 C 497 281.0 513 633.0 584 633.0" fill="none" stroke="#888" stroke-width="6.0" stroke-opacity="0.55" stroke-linecap="round"/>
+<path d="M 426 457.0 C 497 457.0 513 809.0 584 809.0" fill="none" stroke="#888" stroke-width="6.0" stroke-opacity="0.55" stroke-linecap="round"/>
+<path d="M 426 633.0 C 497 633.0 513 985.0 584 985.0" fill="none" stroke="#888" stroke-width="6.0" stroke-opacity="0.55" stroke-linecap="round"/>
+<path d="M 426 809.0 C 497 809.0 513 1161.0 584 1161.0" fill="none" stroke="#888" stroke-width="6.0" stroke-opacity="0.55" stroke-linecap="round"/>
+<path d="M 426 985.0 C 497 985.0 513 1337.0 584 1337.0" fill="none" stroke="#888" stroke-width="6.0" stroke-opacity="0.55" stroke-linecap="round"/>
+<path d="M 426 1161.0 C 497 1161.0 513 457.0 584 457.0" fill="none" stroke="#888" stroke-width="6.0" stroke-opacity="0.55" stroke-linecap="round"/>
+<path d="M 426 1337.0 C 497 1337.0 513 1513.0 584 1513.0" fill="none" stroke="#888" stroke-width="6.0" stroke-opacity="0.55" stroke-linecap="round"/>
+<path d="M 426 1513.0 C 497 1513.0 513 1689.0 584 1689.0" fill="none" stroke="#888" stroke-width="6.0" stroke-opacity="0.55" stroke-linecap="round"/>
+<path d="M 426 1689.0 C 497 1689.0 513 281.0 584 281.0" fill="none" stroke="#888" stroke-width="6.0" stroke-opacity="0.55" stroke-linecap="round"/>
+<path d="M 426 1865.0 C 497 1865.0 513 1865.0 584 1865.0" fill="none" stroke="#888" stroke-width="6.0" stroke-opacity="0.55" stroke-linecap="round"/>
+<path d="M 426 2041.0 C 497 2041.0 513 2041.0 584 2041.0" fill="none" stroke="#888" stroke-width="6.0" stroke-opacity="0.55" stroke-linecap="round"/>
+<path d="M 426 2217.0 C 497 2217.0 513 2217.0 584 2217.0" fill="none" stroke="#888" stroke-width="6.0" stroke-opacity="0.55" stroke-linecap="round"/>
+<path d="M 426 2393.0 C 497 2393.0 513 2393.0 584 2393.0" fill="none" stroke="#888" stroke-width="6.0" stroke-opacity="0.55" stroke-linecap="round"/>
+<path d="M 426 2569.0 C 497 2569.0 513 2569.0 584 2569.0" fill="none" stroke="#888" stroke-width="6.0" stroke-opacity="0.55" stroke-linecap="round"/>
+<rect x="56" y="250.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="56" y="250.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="74" y="276.0" font-size="17" font-weight="700" fill="#22201d">Henry's rule: tourists only</text>
+<text x="74" y="298.0" font-size="13.5" fill="#7d7568">ACT ONE</text>
+<text x="410" y="287.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">1</text>
+<rect x="56" y="426.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="56" y="426.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="74" y="452.0" font-size="17" font-weight="700" fill="#22201d">Boat dies; waffles at Hukilau</text>
+<text x="74" y="474.0" font-size="13.5" fill="#7d7568">ACT ONE</text>
+<text x="410" y="463.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">2</text>
+<rect x="56" y="602.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="56" y="602.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="74" y="628.0" font-size="17" font-weight="700" fill="#22201d">Breakfast; 'meet me tomorrow'</text>
+<text x="74" y="650.0" font-size="13.5" fill="#7d7568">ACT ONE</text>
+<text x="410" y="639.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">3</text>
+<rect x="56" y="778.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="56" y="778.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="74" y="804.0" font-size="17" font-weight="700" fill="#22201d">She doesn't know him; Sue tells</text>
+<text x="74" y="826.0" font-size="13.5" fill="#7d7568">ACT ONE</text>
+<text x="410" y="815.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">4</text>
+<rect x="56" y="954.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="56" y="954.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="74" y="980.0" font-size="17" font-weight="700" fill="#22201d">Morning 1: the staged crash</text>
+<text x="74" y="1002.0" font-size="13.5" fill="#7d7568">THE SAME MORNING</text>
+<text x="410" y="991.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">5</text>
+<rect x="56" y="1130.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="56" y="1130.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="74" y="1156.0" font-size="17" font-weight="700" fill="#22201d">Every morning: paper and pineapple</text>
+<text x="74" y="1178.0" font-size="13.5" fill="#7d7568">THE YEAR BEFORE</text>
+<text x="410" y="1167.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">6</text>
+<rect x="56" y="1306.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="56" y="1306.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="74" y="1332.0" font-size="17" font-weight="700" fill="#22201d">Morning 2: the paintings of Henry</text>
+<text x="74" y="1354.0" font-size="13.5" fill="#7d7568">THE SAME MORNING</text>
+<text x="410" y="1343.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">7</text>
+<rect x="56" y="1482.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="56" y="1482.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="74" y="1508.0" font-size="17" font-weight="700" fill="#22201d">Morning 3: a new Henry again</text>
+<text x="74" y="1530.0" font-size="13.5" fill="#7d7568">THE SAME MORNING</text>
+<text x="410" y="1519.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">8</text>
+<rect x="56" y="1658.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="56" y="1658.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="74" y="1684.0" font-size="17" font-weight="700" fill="#22201d">The tape: the crash, a year ago</text>
+<text x="74" y="1706.0" font-size="13.5" fill="#7d7568">THE YEAR BEFORE</text>
+<text x="410" y="1695.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">9</text>
+<rect x="56" y="1834.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="56" y="1834.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="74" y="1860.0" font-size="17" font-weight="700" fill="#22201d">She lets him go</text>
+<text x="74" y="1882.0" font-size="13.5" fill="#7d7568">ACT THREE</text>
+<text x="410" y="1871.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">10</text>
+<rect x="56" y="2010.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="56" y="2010.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="74" y="2036.0" font-size="17" font-weight="700" fill="#22201d">Lucy's tape: the journal</text>
+<text x="74" y="2058.0" font-size="13.5" fill="#7d7568">ACT THREE</text>
+<text x="410" y="2047.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">11</text>
+<rect x="56" y="2186.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="56" y="2186.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="74" y="2212.0" font-size="17" font-weight="700" fill="#22201d">Henry alone; the Arctic trip</text>
+<text x="74" y="2234.0" font-size="13.5" fill="#7d7568">ACT THREE</text>
+<text x="410" y="2223.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">12</text>
+<rect x="56" y="2362.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="56" y="2362.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="74" y="2388.0" font-size="17" font-weight="700" fill="#22201d">Lucy at the dock</text>
+<text x="74" y="2410.0" font-size="13.5" fill="#7d7568">ACT THREE</text>
+<text x="410" y="2399.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">13</text>
+<rect x="56" y="2538.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="56" y="2538.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="74" y="2564.0" font-size="17" font-weight="700" fill="#22201d">A year later: the boat, Alaska</text>
+<text x="74" y="2586.0" font-size="13.5" fill="#7d7568">CODA</text>
+<text x="410" y="2575.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">14</text>
+<rect x="584" y="250.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="584" y="250.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="602" y="276.0" font-size="17" font-weight="700" fill="#22201d">The tape: the crash, a year ago</text>
+<text x="602" y="298.0" font-size="13.5" fill="#7d7568">THE YEAR BEFORE</text>
+<text x="938" y="287.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">1</text>
+<rect x="584" y="426.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="584" y="426.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="602" y="452.0" font-size="17" font-weight="700" fill="#22201d">Every morning: paper and pineapple</text>
+<text x="602" y="474.0" font-size="13.5" fill="#7d7568">THE YEAR BEFORE</text>
+<text x="938" y="463.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">2</text>
+<rect x="584" y="602.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="584" y="602.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="602" y="628.0" font-size="17" font-weight="700" fill="#22201d">Henry's rule: tourists only</text>
+<text x="602" y="650.0" font-size="13.5" fill="#7d7568">ACT ONE</text>
+<text x="938" y="639.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">3</text>
+<rect x="584" y="778.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="584" y="778.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="602" y="804.0" font-size="17" font-weight="700" fill="#22201d">Boat dies; waffles at Hukilau</text>
+<text x="602" y="826.0" font-size="13.5" fill="#7d7568">ACT ONE</text>
+<text x="938" y="815.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">4</text>
+<rect x="584" y="954.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="584" y="954.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="602" y="980.0" font-size="17" font-weight="700" fill="#22201d">Breakfast; 'meet me tomorrow'</text>
+<text x="602" y="1002.0" font-size="13.5" fill="#7d7568">ACT ONE</text>
+<text x="938" y="991.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">5</text>
+<rect x="584" y="1130.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="584" y="1130.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="602" y="1156.0" font-size="17" font-weight="700" fill="#22201d">She doesn't know him; Sue tells</text>
+<text x="602" y="1178.0" font-size="13.5" fill="#7d7568">ACT ONE</text>
+<text x="938" y="1167.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">6</text>
+<rect x="584" y="1306.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="584" y="1306.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="602" y="1332.0" font-size="17" font-weight="700" fill="#22201d">Morning 1: the staged crash</text>
+<text x="602" y="1354.0" font-size="13.5" fill="#7d7568">THE SAME MORNING</text>
+<text x="938" y="1343.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">7</text>
+<rect x="584" y="1482.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="584" y="1482.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="602" y="1508.0" font-size="17" font-weight="700" fill="#22201d">Morning 2: the paintings of Henry</text>
+<text x="602" y="1530.0" font-size="13.5" fill="#7d7568">THE SAME MORNING</text>
+<text x="938" y="1519.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">8</text>
+<rect x="584" y="1658.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="584" y="1658.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="602" y="1684.0" font-size="17" font-weight="700" fill="#22201d">Morning 3: a new Henry again</text>
+<text x="602" y="1706.0" font-size="13.5" fill="#7d7568">THE SAME MORNING</text>
+<text x="938" y="1695.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">9</text>
+<rect x="584" y="1834.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="584" y="1834.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="602" y="1860.0" font-size="17" font-weight="700" fill="#22201d">She lets him go</text>
+<text x="602" y="1882.0" font-size="13.5" fill="#7d7568">ACT THREE</text>
+<text x="938" y="1871.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">10</text>
+<rect x="584" y="2010.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="584" y="2010.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="602" y="2036.0" font-size="17" font-weight="700" fill="#22201d">Lucy's tape: the journal</text>
+<text x="602" y="2058.0" font-size="13.5" fill="#7d7568">ACT THREE</text>
+<text x="938" y="2047.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">11</text>
+<rect x="584" y="2186.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="584" y="2186.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="602" y="2212.0" font-size="17" font-weight="700" fill="#22201d">Henry alone; the Arctic trip</text>
+<text x="602" y="2234.0" font-size="13.5" fill="#7d7568">ACT THREE</text>
+<text x="938" y="2223.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">12</text>
+<rect x="584" y="2362.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="584" y="2362.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="602" y="2388.0" font-size="17" font-weight="700" fill="#22201d">Lucy at the dock</text>
+<text x="602" y="2410.0" font-size="13.5" fill="#7d7568">ACT THREE</text>
+<text x="938" y="2399.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">13</text>
+<rect x="584" y="2538.0" width="370" height="62" rx="8" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="584" y="2538.0" width="7" height="62" rx="3" fill="#888"/>
+<text x="602" y="2564.0" font-size="17" font-weight="700" fill="#22201d">A year later: the boat, Alaska</text>
+<text x="602" y="2586.0" font-size="13.5" fill="#7d7568">CODA</text>
+<text x="938" y="2575.0" font-size="16" font-weight="700" fill="#888" text-anchor="end">14</text>
+<text x="56" y="2754" font-size="13" font-weight="700" letter-spacing="1.1" fill="#9a9086">THREADS</text>
+<text x="56" y="2812" font-size="14" font-style="italic" fill="#8b8377">Node numbering: left spine = screening position, right spine = real order. Where the repeat mornings run straight and parallel, real time is standing still.</text>
+</svg>

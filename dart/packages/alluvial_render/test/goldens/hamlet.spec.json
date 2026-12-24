@@ -1,0 +1,588 @@
+{
+ "H": 2822,
+ "lane_overlaps": [],
+ "legend_rows": 2,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "claudius": [
+    "Claudius",
+    30,
+    "#d0316a"
+   ],
+   "gertrude": [
+    "Gertrude",
+    26,
+    "#6e9078"
+   ],
+   "ghost": [
+    "the ghost",
+    14,
+    "#b08a94"
+   ],
+   "hamlet": [
+    "Hamlet",
+    34,
+    "#1b57c4"
+   ],
+   "horatio": [
+    "Horatio",
+    18,
+    "#6f8f96"
+   ],
+   "laertes": [
+    "Laertes",
+    20,
+    "#8d7fa8"
+   ],
+   "ophelia": [
+    "Ophelia",
+    24,
+    "#9c6552"
+   ],
+   "polonius": [
+    "Polonius",
+    22,
+    "#b09a4e"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE WATCH",
+    "cap": [
+     "A dead king walks the battlements at night;",
+     "the watch brings Horatio out to see it"
+    ],
+    "cap_extra": [
+     "▸ THE HOOK — the dead king is walking",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "horatio",
+     "ghost"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "horatio"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "ghost"
+      ]
+     ]
+    ],
+    "loc": "ACT I, SC. 1",
+    "stubs": []
+   },
+   {
+    "beat": "THE COURT",
+    "cap": [
+     "Claudius takes the throne and the widow;",
+     "Hamlet keeps his black and his silence"
+    ],
+    "enter": [
+     "claudius",
+     "gertrude",
+     "polonius",
+     "laertes",
+     "hamlet"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "claudius",
+       "gertrude"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "polonius",
+       "laertes"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "hamlet"
+      ]
+     ]
+    ],
+    "loc": "ACT I, SC. 2",
+    "stubs": []
+   },
+   {
+    "beat": "THE HOUSE",
+    "cap": [
+     "Laertes warns his sister off Hamlet;",
+     "their father orders her to end it"
+    ],
+    "cap_extra": [
+     "▸ THE HOUSE — the family closes the door",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "ophelia"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "laertes",
+       "ophelia"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "polonius"
+      ]
+     ]
+    ],
+    "loc": "ACT I, SC. 3",
+    "stubs": []
+   },
+   {
+    "beat": "THE GHOST SPEAKS",
+    "cap": [
+     "His father's ghost says he was murdered by",
+     "the brother who took the crown and the wife"
+    ],
+    "cap_extra": [
+     "▸ THE CHARGE — a son is handed a murder",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "hamlet",
+       "ghost"
+      ]
+     ]
+    ],
+    "loc": "ACT I, SC. 4–5",
+    "stubs": []
+   },
+   {
+    "beat": "THE MADNESS",
+    "cap": [
+     "Ophelia reports a visit, his clothes undone;",
+     "the court decides the cause is love"
+    ],
+    "cap_extra": [
+     "▸ THE ALARM — the court reads him as lovesick",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "polonius",
+       "ophelia"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "claudius",
+       "gertrude"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "hamlet"
+      ]
+     ]
+    ],
+    "loc": "ACT II, SC. 1–2",
+    "stubs": []
+   },
+   {
+    "beat": "THE NUNNERY",
+    "cap": [
+     "With the king and her father listening,",
+     "Hamlet tells Ophelia to go to a nunnery"
+    ],
+    "cap_extra": [
+     "▸ THE TURN — he sends her away and means it",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "hamlet",
+       "ophelia"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "claudius",
+       "polonius"
+      ]
+     ]
+    ],
+    "loc": "ACT III, SC. 1",
+    "stubs": []
+   },
+   {
+    "beat": "THE TRAP",
+    "cap": [
+     "Actors stage a murder like his father's;",
+     "the king gets up and calls for light"
+    ],
+    "cap_extra": [
+     "▸ THE TRAP — the guilty one shows himself",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "hamlet",
+       "horatio"
+      ]
+     ],
+     [
+      350.0,
+      [
+       "claudius",
+       "gertrude"
+      ]
+     ],
+     [
+      590.0,
+      [
+       "polonius",
+       "ophelia"
+      ]
+     ]
+    ],
+    "loc": "ACT II, SC. 2 – III, SC. 2",
+    "stubs": []
+   },
+   {
+    "beat": "THE PRAYER",
+    "cap": [
+     "Hamlet finds the king alone and kneeling,",
+     "and does not do it — the one chance he gets"
+    ],
+    "cap_extra": [
+     "▸ THE SPARING — a sword put away, once",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "hamlet"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "claudius"
+      ]
+     ]
+    ],
+    "loc": "ACT III, SC. 3",
+    "stubs": []
+   },
+   {
+    "beat": "THE CLOSET",
+    "cap": [
+     "His sword goes through the curtain and finds",
+     "the wrong man — Ophelia's father"
+    ],
+    "cap_extra": [
+     "▸ THE KILLING — the wrong man behind the arras",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "hamlet",
+       "ghost"
+      ]
+     ],
+     [
+      412.6,
+      [
+       "gertrude"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "polonius"
+      ]
+     ]
+    ],
+    "loc": "ACT III, SC. 4",
+    "stubs": [
+     [
+      "polonius",
+      "out",
+      null
+     ],
+     [
+      "ghost",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "LAERTES RETURNS",
+    "cap": [
+     "Ophelia sings and hands out flowers;",
+     "her brother breaks in with a mob"
+    ],
+    "cap_extra": [
+     "▸ THE ANGER — a brother comes home for blood",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "claudius",
+       "laertes"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "gertrude",
+       "ophelia"
+      ]
+     ]
+    ],
+    "loc": "ACT IV, SC. 5",
+    "stubs": [
+     [
+      "ophelia",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE WILLOW",
+    "cap": [
+     "Gertrude reports the willow and the water;",
+     "the king and Laertes agree on a sharp foil"
+    ],
+    "cap_extra": [
+     "▸ THE ENDGAME — a duel, a cup, and no way back",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "claudius",
+       "laertes"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "gertrude"
+      ]
+     ]
+    ],
+    "loc": "ACT IV, SC. 7",
+    "stubs": []
+   },
+   {
+    "beat": "THE MATCH",
+    "cap": [
+     "Hamlet fences Laertes while the court watches;",
+     "the foil and the cup are both poisoned"
+    ],
+    "cap_extra": [
+     "▸ THE MATCH — a fight he does not know is fixed",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "hamlet",
+       "laertes"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "claudius",
+       "gertrude"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "horatio"
+      ]
+     ]
+    ],
+    "loc": "ACT V, SC. 2",
+    "stubs": []
+   },
+   {
+    "beat": "THE FLOOR",
+    "cap": [
+     "The queen drinks the cup, the king is stabbed,",
+     "and Hamlet dies in Horatio's arms"
+    ],
+    "cap_extra": [
+     "▸ THE FLOOR — four die; Fortinbras inherits",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "hamlet",
+       "horatio"
+      ]
+     ],
+     [
+      344.6,
+      [
+       "claudius"
+      ]
+     ],
+     [
+      506.4,
+      [
+       "laertes"
+      ]
+     ],
+     [
+      668.2,
+      [
+       "gertrude"
+      ]
+     ]
+    ],
+    "loc": "ACT V, SC. 2 — the end",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "claudius": 22.5,
+   "gertrude": 21.0,
+   "ghost": 15.4,
+   "hamlet": 24.0,
+   "horatio": 17.5,
+   "laertes": 18.4,
+   "ophelia": 20.2,
+   "polonius": 19.3
+  },
+  "legend_font": {
+   "claudius": 22.5,
+   "gertrude": 21.0,
+   "ghost": 15.4,
+   "hamlet": 24.0,
+   "horatio": 17.5,
+   "laertes": 18.4,
+   "ophelia": 20.2,
+   "polonius": 19.3
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "hamlet",
+   "claudius",
+   "gertrude",
+   "ophelia",
+   "polonius",
+   "laertes",
+   "horatio",
+   "ghost"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "Hamlet (1600) — the braid",
+    "title"
+   ],
+   [
+    "13 beats, 8 lanes. A play — the anchors are acts and scenes, not minutes.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "A play in five acts: each beat is anchored to an act and a scene, not to a minute mark.",
+    "note"
+   ],
+   [
+    "Row spacing widens before the coda — the last beat is four deaths.",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   1950.0,
+   2115.0,
+   2350.0
+  ]
+ }
+}

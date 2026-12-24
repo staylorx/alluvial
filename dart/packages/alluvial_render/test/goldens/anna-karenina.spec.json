@@ -1,0 +1,592 @@
+{
+ "H": 2440,
+ "lane_overlaps": [],
+ "legend_rows": 2,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "anna": [
+    "Anna",
+    34,
+    "#1b57c4"
+   ],
+   "betsy": [
+    "Betsy",
+    18,
+    "#1b57c4"
+   ],
+   "dolly": [
+    "Dolly",
+    22,
+    "#6f8f96"
+   ],
+   "froufrou": [
+    "Frou-Frou",
+    14,
+    "#8d7fa8"
+   ],
+   "karenin": [
+    "Karenin",
+    28,
+    "#9c6552"
+   ],
+   "kitty": [
+    "Kitty",
+    26,
+    "#b09a4e"
+   ],
+   "laska": [
+    "Laska",
+    12,
+    "#6f8f96"
+   ],
+   "levin": [
+    "Levin",
+    30,
+    "#6e9078"
+   ],
+   "lydia": [
+    "Lydia",
+    16,
+    "#9c6552"
+   ],
+   "nikolai": [
+    "Nikolai",
+    16,
+    "#6e9078"
+   ],
+   "sergei": [
+    "Koznyshev",
+    18,
+    "#d0316a"
+   ],
+   "seryozha": [
+    "Seryozha",
+    18,
+    "#b08a94"
+   ],
+   "stiva": [
+    "Stiva",
+    24,
+    "#8d7fa8"
+   ],
+   "varenka": [
+    "Varenka",
+    14,
+    "#b09a4e"
+   ],
+   "vronsky": [
+    "Vronsky",
+    32,
+    "#d0316a"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE OBLONSKY HOUSE",
+    "cap": [
+     "Stiva's affair has wrecked the house;",
+     "Dolly will neither forgive nor leave"
+    ],
+    "cap_extra": [
+     "▸ THE WRECK — a family already broken",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "stiva",
+     "dolly"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "stiva"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "dolly"
+      ]
+     ]
+    ],
+    "loc": "PART I",
+    "stubs": []
+   },
+   {
+    "beat": "MOSCOW, THE COURTING",
+    "cap": [
+     "Levin comes to town to propose to Kitty;",
+     "she is waiting for someone else"
+    ],
+    "cap_extra": [
+     "▸ THE COURTING — an answer withheld",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "levin",
+     "kitty"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "levin"
+      ]
+     ],
+     [
+      290.0,
+      [
+       "kitty"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "stiva"
+      ]
+     ],
+     [
+      650.0,
+      [
+       "dolly"
+      ]
+     ]
+    ],
+    "loc": "PART I",
+    "stubs": []
+   },
+   {
+    "beat": "THE BALL",
+    "cap": [
+     "At the ball Vronsky drops Kitty for Anna;",
+     "Kitty watches her hopes end in one night"
+    ],
+    "cap_extra": [
+     "▸ THE TURN — a choice made in a glance",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "anna",
+     "vronsky"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "anna"
+      ]
+     ],
+     [
+      350.0,
+      [
+       "vronsky"
+      ]
+     ],
+     [
+      590.0,
+      [
+       "kitty"
+      ]
+     ]
+    ],
+    "loc": "PART I",
+    "stubs": []
+   },
+   {
+    "beat": "THE STATION",
+    "cap": [
+     "A railway guard dies under the wheels",
+     "as Anna comes home to her husband and son"
+    ],
+    "cap_extra": [
+     "▸ THE OMEN — a death at her arrival",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "karenin",
+     "seryozha"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "anna"
+      ]
+     ],
+     [
+      318.7,
+      [
+       "karenin",
+       "seryozha"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "vronsky"
+      ]
+     ]
+    ],
+    "loc": "PART I",
+    "stubs": []
+   },
+   {
+    "beat": "THE RACE",
+    "cap": [
+     "Vronsky's mare falls in the steeplechase;",
+     "Anna cannot hide that the two of them are one"
+    ],
+    "cap_extra": [
+     "▸ THE FALL — a secret shown in public",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "froufrou"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "vronsky"
+      ]
+     ],
+     [
+      290.0,
+      [
+       "froufrou"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "anna"
+      ]
+     ],
+     [
+      650.0,
+      [
+       "karenin"
+      ]
+     ]
+    ],
+    "loc": "PART II",
+    "stubs": [
+     [
+      "froufrou",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE WATERS",
+    "cap": [
+     "Ill and humbled, Kitty takes the waters",
+     "and Varenka shows her a life of service"
+    ],
+    "cap_extra": [
+     "▸ THE COMFORT — a friend at the spa",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "varenka"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "kitty"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "varenka"
+      ]
+     ]
+    ],
+    "loc": "PART II",
+    "stubs": []
+   },
+   {
+    "beat": "THE MOWING",
+    "cap": [
+     "Levin cuts the meadow beside his peasants",
+     "with Laska running ahead of the scythes"
+    ],
+    "cap_extra": [
+     "▸ THE WORK — a life chosen on the land",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "laska"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "levin"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "laska"
+      ]
+     ]
+    ],
+    "loc": "PART III",
+    "stubs": []
+   },
+   {
+    "beat": "THE BROTHERS",
+    "cap": [
+     "Koznyshev reasons and Nikolai is dying;",
+     "Levin is pulled between two brothers"
+    ],
+    "cap_extra": [
+     "▸ THE BROTHERS — two lives, one name",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "sergei",
+     "nikolai"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "levin"
+      ]
+     ],
+     [
+      350.0,
+      [
+       "sergei"
+      ]
+     ],
+     [
+      590.0,
+      [
+       "nikolai"
+      ]
+     ]
+    ],
+    "loc": "PART III",
+    "stubs": [
+     [
+      "nikolai",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE SALON",
+    "cap": [
+     "In Betsy's set Anna and Vronsky meet;",
+     "the world watches and says nothing"
+    ],
+    "cap_extra": [
+     "▸ THE SET — a room that permits it",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "betsy"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "anna"
+      ]
+     ],
+     [
+      350.0,
+      [
+       "vronsky"
+      ]
+     ],
+     [
+      590.0,
+      [
+       "betsy"
+      ]
+     ]
+    ],
+    "loc": "PART II",
+    "stubs": []
+   },
+   {
+    "beat": "THE CONFESSION",
+    "cap": [
+     "Anna tells her husband she loves another;",
+     "Karenin asks only that nothing be seen"
+    ],
+    "cap_extra": [
+     "▸ THE WALL — appearances kept at all cost",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "lydia"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "anna"
+      ]
+     ],
+     [
+      350.0,
+      [
+       "karenin"
+      ]
+     ],
+     [
+      590.0,
+      [
+       "lydia"
+      ]
+     ]
+    ],
+    "loc": "PART II",
+    "stubs": []
+   },
+   {
+    "beat": "THE LAST TRAIN",
+    "cap": [
+     "Abandoned, Anna returns to the rails",
+     "and steps under the train she met him on"
+    ],
+    "cap_extra": [
+     "▸ THE END — the platform, the wheels",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "anna"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "vronsky"
+      ]
+     ]
+    ],
+    "loc": "PART VII, the end",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "anna": 24.0,
+   "betsy": 17.5,
+   "dolly": 19.3,
+   "froufrou": 15.4,
+   "karenin": 21.8,
+   "kitty": 21.0,
+   "laska": 14.3,
+   "levin": 22.5,
+   "lydia": 16.5,
+   "nikolai": 16.5,
+   "sergei": 17.5,
+   "seryozha": 17.5,
+   "stiva": 20.2,
+   "varenka": 15.4,
+   "vronsky": 23.3
+  },
+  "legend_font": {
+   "anna": 24.0,
+   "betsy": 17.5,
+   "dolly": 19.3,
+   "froufrou": 15.4,
+   "karenin": 21.8,
+   "kitty": 21.0,
+   "laska": 14.3,
+   "levin": 22.5,
+   "lydia": 16.5,
+   "nikolai": 16.5,
+   "sergei": 17.5,
+   "seryozha": 17.5,
+   "stiva": 20.2,
+   "varenka": 15.4,
+   "vronsky": 23.3
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "anna",
+   "vronsky",
+   "levin",
+   "karenin",
+   "kitty",
+   "stiva",
+   "dolly",
+   "seryozha",
+   "betsy",
+   "sergei",
+   "nikolai",
+   "lydia",
+   "varenka",
+   "froufrou",
+   "laska"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "Anna Karenina (1878) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 15 lanes. A novel — the anchors are its parts, not minutes.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

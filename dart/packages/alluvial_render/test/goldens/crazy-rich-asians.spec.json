@@ -1,0 +1,492 @@
+{
+ "H": 2456,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "astrid": [
+    "Astrid",
+    20,
+    "#9c6552"
+   ],
+   "eleanor": [
+    "Eleanor",
+    24,
+    "#6e9078"
+   ],
+   "nick": [
+    "Nick",
+    30,
+    "#d0316a"
+   ],
+   "others": [
+    "others",
+    14,
+    "#6f8f96"
+   ],
+   "peiklin": [
+    "Peik Lin",
+    18,
+    "#b09a4e"
+   ],
+   "rachel": [
+    "Rachel",
+    32,
+    "#1b57c4"
+   ],
+   "suyi": [
+    "Su Yi",
+    16,
+    "#8d7fa8"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "FIRST CLASS TO SINGAPORE",
+    "cap": [
+     "nick admits on the plane that his family is",
+     "wealthy; rachel trusts him and boards"
+    ],
+    "cap_extra": [
+     "▸ SETUP — the secret he has been keeping",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "rachel",
+     "nick"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "rachel",
+       "nick"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–10 min",
+    "stubs": []
+   },
+   {
+    "beat": "PEIK LIN'S HOUSE",
+    "cap": [
+     "peik lin explains how rich the youngs are",
+     "and drives rachel to the family estate"
+    ],
+    "cap_extra": [
+     "▸ EXPOSITION — the scale of the family fortune",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "peiklin",
+     "others"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "rachel",
+       "peiklin"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 10–22 min",
+    "stubs": []
+   },
+   {
+    "beat": "DINNER AT THE YOUNG ESTATE",
+    "cap": [
+     "eleanor disapproves and the cousins quiz her;",
+     "astrid learns michael is unfaithful"
+    ],
+    "cap_extra": [
+     "▸ THE VERDICT — she is not what he needs",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "eleanor",
+     "astrid",
+     "suyi"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "rachel",
+       "nick"
+      ]
+     ],
+     [
+      350.0,
+      [
+       "eleanor",
+       "suyi"
+      ]
+     ],
+     [
+      590.0,
+      [
+       "astrid",
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 22–35 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE PARTIES",
+    "cap": [
+     "a dead fish and a hateful note at the",
+     "bachelorette; nick tells colin he'll propose"
+    ],
+    "cap_extra": [
+     [
+      "▸ PARALLEL — the women close ranks, the men",
+      "doubt"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "rachel",
+       "astrid",
+       "others"
+      ]
+     ],
+     [
+      581.7,
+      [
+       "nick"
+      ]
+     ]
+    ],
+    "loc": "≈ 35–58 min",
+    "stubs": []
+   },
+   {
+    "beat": "DUMPLINGS AND THE RING",
+    "cap": [
+     "eleanor says rachel will never be good",
+     "enough; her own ring was made, not given"
+    ],
+    "cap_extra": [
+     "▸ WARNING — what marrying in would cost her",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "rachel",
+       "nick"
+      ]
+     ],
+     [
+      344.6,
+      [
+       "eleanor"
+      ]
+     ],
+     [
+      506.4,
+      [
+       "suyi"
+      ]
+     ],
+     [
+      668.2,
+      [
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 58–72 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE WEDDING",
+    "cap": [
+     "a makeover, then rachel confronts amanda and",
+     "charms the guests; astrid faces michael"
+    ],
+    "cap_extra": [
+     "▸ SPECTACLE — rachel holds the room at last",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "rachel",
+       "nick"
+      ]
+     ],
+     [
+      305.1,
+      [
+       "peiklin"
+      ]
+     ],
+     [
+      439.7,
+      [
+       "eleanor",
+       "suyi"
+      ]
+     ],
+     [
+      634.9,
+      [
+       "astrid",
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 72–95 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE RECEPTION",
+    "cap": [
+     "a private eye found rachel's father alive",
+     "and her birth a lie; the family strikes"
+    ],
+    "cap_extra": [
+     "▸ EXPOSURE — the family strikes at her past",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "rachel",
+       "nick"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "eleanor",
+       "suyi"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 95–110 min",
+    "stubs": []
+   },
+   {
+    "beat": "KERRY ARRIVES",
+    "cap": [
+     "nick flies rachel's mother in and tells the",
+     "truth; rachel refuses his proposal"
+    ],
+    "cap_extra": [
+     [
+      "▸ GESTURE — he gives up his family, and she",
+      "says no"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "rachel",
+       "nick",
+       "peiklin",
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 110–122 min",
+    "stubs": []
+   },
+   {
+    "beat": "ASTRID LEAVES MICHAEL",
+    "cap": [
+     "astrid moves out with cassian and names",
+     "his insecurity as the cause"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — the other marriage ends",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "astrid",
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 118–128 min",
+    "stubs": []
+   },
+   {
+    "beat": "MAHJONG WITH ELEANOR",
+    "cap": [
+     "rachel hands eleanor the winning mahjong",
+     "tile, proving she could have kept it"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — game theory used as an act of love",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "rachel",
+       "eleanor"
+      ]
+     ]
+    ],
+    "loc": "≈ 125–138 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE ENGAGEMENT",
+    "cap": [
+     "nick proposes with his mother's ring; eleanor",
+     "nods from across the room"
+    ],
+    "cap_extra": [
+     "▸ RESOLUTION — approval, on her own terms",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "rachel",
+       "nick"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "eleanor",
+       "others"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "astrid": 19.0,
+   "eleanor": 20.8,
+   "nick": 23.2,
+   "others": 15.9,
+   "peiklin": 18.0,
+   "rachel": 24.0,
+   "suyi": 17.0
+  },
+  "legend_font": {
+   "astrid": 19.0,
+   "eleanor": 20.8,
+   "nick": 23.2,
+   "others": 15.9,
+   "peiklin": 18.0,
+   "rachel": 24.0,
+   "suyi": 17.0
+  },
+  "legend_note": "Hatched lane = off-page. “the mahjong tile” is a thing, not a person.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "rachel",
+   "nick",
+   "eleanor",
+   "astrid",
+   "peiklin",
+   "suyi",
+   "others"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "Crazy Rich Asians (2018) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 7 lanes, 147 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 25/30 on the rubric — chemistry, the bff lane and the mahjong gesture carry it",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

@@ -1,0 +1,215 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="1010" height="2482" viewBox="0 0 1010 2482" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="dots-ito" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d8d2c8"/></pattern>
+<pattern id="cb-ito-joe" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#E69F00" fill-opacity="0.95"/>
+</pattern>
+<pattern id="cb-ito-kathleen" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#56B4E9" fill-opacity="0.879"/>
+<path d="M0,9 L9,0" fill="none" stroke="#3f7c9e" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-frank" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#009E73" fill-opacity="0.807"/>
+<path d="M0,0 L9,9" fill="none" stroke="#076e52" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-patricia" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#F0E442" fill-opacity="0.736"/>
+<path d="M4.5,4.5 m-1.7,0 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0" fill="none" stroke="#a39b32" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-kevin" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#0072B2" fill-opacity="0.664"/>
+<path d="M4.5,1 V8 M1,4.5 H8" fill="none" stroke="#07517b" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-birdie" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#D55E00" fill-opacity="0.593"/>
+<path d="M1,1 L8,8 M8,1 L1,8" fill="none" stroke="#914407" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-george" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#CC79A7" fill-opacity="0.521"/>
+<path d="M4.5,1 V8" fill="none" stroke="#8c5674" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-christina" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#000000" fill-opacity="0.45"/>
+<path d="M1,4.5 H8" fill="none" stroke="#070707" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+</defs>
+<rect width="1010" height="2482" fill="#faf7f2"/>
+<rect x="0" y="210.0" width="1010" height="1900.0" fill="url(#dots-ito)" opacity="0.55"/>
+<line x1="70" y1="300.0" x2="545.0" y2="300.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="300.0" x2="556.0" y2="300.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="465.0" x2="545.0" y2="465.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="465.0" x2="556.0" y2="465.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="630.0" x2="545.0" y2="630.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="630.0" x2="556.0" y2="630.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="795.0" x2="545.0" y2="795.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="795.0" x2="556.0" y2="795.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="960.0" x2="545.0" y2="960.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="960.0" x2="556.0" y2="960.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1125.0" x2="545.0" y2="1125.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1125.0" x2="556.0" y2="1125.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1290.0" x2="545.0" y2="1290.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1290.0" x2="556.0" y2="1290.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1455.0" x2="545.0" y2="1455.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1455.0" x2="556.0" y2="1455.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1620.0" x2="545.0" y2="1620.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1620.0" x2="556.0" y2="1620.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1785.0" x2="545.0" y2="1785.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1785.0" x2="556.0" y2="1785.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="2020.0" x2="545.0" y2="2020.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="2020.0" x2="556.0" y2="2020.0" stroke="#ded7cb" stroke-width="1"/>
+<text x="570.0" y="288.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">TWO SCREEN NAMES</text>
+<text x="570.0" y="316.0" font-size="16" fill="#9a9086">≈ 0–12 min</text>
+<text x="570.0" y="346.0" font-size="16.5" font-style="italic" fill="#7d7568">two strangers write every day, anonymous</text>
+<text x="570.0" y="369.0" font-size="16.5" font-style="italic" fill="#7d7568">Shopgirl and NY152, and neither knows</text>
+<text x="570.0" y="400.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ MEET-CUTE — by modem, before they ever meet</text>
+<text x="570.0" y="422.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="422.0" font-size="24.0" font-weight="700" fill="#1b57c4">Joe</text>
+<text x="705" y="422.0" font-size="24.0" font-weight="700" fill="#d0316a">Kathleen</text>
+<text x="836" y="422.0" font-size="18.0" font-weight="700" fill="#b09a4e">Kevin</text>
+<text x="903" y="422.0" font-size="17.5" font-weight="700" fill="#8d7fa8">Birdie</text>
+<text x="570.0" y="453.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE SUPERSTORE OPENS</text>
+<text x="570.0" y="481.0" font-size="16" fill="#9a9086">≈ 12–25 min</text>
+<text x="570.0" y="511.0" font-size="16.5" font-style="italic" fill="#7d7568">Fox Books opens two blocks from her shop;</text>
+<text x="570.0" y="534.0" font-size="16.5" font-style="italic" fill="#7d7568">her staff fear the chain will bury them</text>
+<text x="570.0" y="565.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE THREAT — a chain moves in two blocks away</text>
+<text x="570.0" y="587.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="587.0" font-size="19.9" font-weight="700" fill="#9c6552">Patricia</text>
+<text x="759" y="587.0" font-size="19.9" font-weight="700" fill="#6e9078">Frank</text>
+<text x="832" y="587.0" font-size="17.0" font-weight="700" fill="#6f8f96">George</text>
+<text x="908" y="587.0" font-size="15.3" font-weight="700" fill="#b08a94">Christina</text>
+<text x="570.0" y="618.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">STORYTIME</text>
+<text x="570.0" y="646.0" font-size="16" fill="#9a9086">≈ 25–35 min</text>
+<text x="570.0" y="676.0" font-size="16.5" font-style="italic" fill="#7d7568">he brings his young aunt and brother to her</text>
+<text x="570.0" y="699.0" font-size="16.5" font-style="italic" fill="#7d7568">storytime; she scorns the store he owns</text>
+<text x="570.0" y="730.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ MEET-CUTE — the first hello, surname withheld</text>
+<text x="570.0" y="783.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE PUBLISHING PARTY</text>
+<text x="570.0" y="811.0" font-size="16" fill="#9a9086">≈ 35–45 min</text>
+<text x="570.0" y="841.0" font-size="16.5" font-style="italic" fill="#7d7568">she learns his name and his family's chain;</text>
+<text x="570.0" y="864.0" font-size="16.5" font-style="italic" fill="#7d7568">they trade insults and walk away enemies</text>
+<text x="570.0" y="895.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ RIVALS — the two emailers are sworn enemies</text>
+<text x="570.0" y="948.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE COLUMN AND THE PICKETS</text>
+<text x="570.0" y="976.0" font-size="16" fill="#9a9086">≈ 45–58 min</text>
+<text x="570.0" y="1006.0" font-size="16.5" font-style="italic" fill="#7d7568">Frank writes in her defense; TV and papers</text>
+<text x="570.0" y="1029.0" font-size="16.5" font-style="italic" fill="#7d7568">take up the fight and picket Fox Books</text>
+<text x="570.0" y="1060.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE CAMPAIGN — the press takes her side</text>
+<text x="570.0" y="1113.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE CAFÉ</text>
+<text x="570.0" y="1141.0" font-size="16" fill="#9a9086">≈ 58–68 min</text>
+<text x="570.0" y="1171.0" font-size="16.5" font-style="italic" fill="#7d7568">they agree to meet; he sees she is his rival</text>
+<text x="570.0" y="1194.0" font-size="16.5" font-style="italic" fill="#7d7568">and sits down without giving himself away</text>
+<text x="570.0" y="1225.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE NO-SHOW — he knows, she never will</text>
+<text x="570.0" y="1278.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE APOLOGY</text>
+<text x="570.0" y="1306.0" font-size="16" fill="#9a9086">≈ 68–75 min</text>
+<text x="570.0" y="1336.0" font-size="16.5" font-style="italic" fill="#7d7568">she writes that she finally stood up to him;</text>
+<text x="570.0" y="1359.0" font-size="16.5" font-style="italic" fill="#7d7568">he answers that whoever she hurt deserved it</text>
+<text x="570.0" y="1390.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BY EMAIL — comfort from the man she insulted</text>
+<text x="570.0" y="1443.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE SHOP CLOSES</text>
+<text x="570.0" y="1471.0" font-size="16" fill="#9a9086">≈ 75–88 min</text>
+<text x="570.0" y="1501.0" font-size="16.5" font-style="italic" fill="#7d7568">the chain outlasts her; she closes the store</text>
+<text x="570.0" y="1524.0" font-size="16.5" font-style="italic" fill="#7d7568">and decides to write children's books instead</text>
+<text x="570.0" y="1555.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE LOSS — the shop she inherited is gone</text>
+<text x="570.0" y="1608.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE TWO BREAKUPS</text>
+<text x="570.0" y="1636.0" font-size="16" fill="#9a9086">≈ 88–96 min</text>
+<text x="570.0" y="1666.0" font-size="16.5" font-style="italic" fill="#7d7568">she and Frank part, agreeing they were right</text>
+<text x="570.0" y="1689.0" font-size="16.5" font-style="italic" fill="#7d7568">on paper; Joe ends it with Patricia too</text>
+<text x="570.0" y="1720.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BREAKUPS — both tethers cut in one stretch</text>
+<text x="570.0" y="1773.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE SLOW BUILD</text>
+<text x="570.0" y="1801.0" font-size="16" fill="#9a9086">≈ 96–108 min</text>
+<text x="570.0" y="1831.0" font-size="16.5" font-style="italic" fill="#7d7568">he courts her in person, keeps the emails</text>
+<text x="570.0" y="1854.0" font-size="16.5" font-style="italic" fill="#7d7568">going, and never says who NY152 is</text>
+<text x="570.0" y="1885.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE SLOW BUILD — two romances, one man</text>
+<text x="570.0" y="2008.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">RIVERSIDE PARK</text>
+<text x="570.0" y="2036.0" font-size="16" fill="#9a9086">the coda</text>
+<text x="570.0" y="2066.0" font-size="16.5" font-style="italic" fill="#7d7568">he confesses; she goes to meet NY152 and</text>
+<text x="570.0" y="2089.0" font-size="16.5" font-style="italic" fill="#7d7568">hears Brinkley bark and knows it is Joe</text>
+<text x="570.0" y="2120.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE REVEAL — the pen pal and the rival are</text>
+<text x="570.0" y="2142.0" font-size="15.5" font-weight="700" fill="#8a6a1f">one</text>
+<path d="M 110.3 1455.0 C 110.3 1479.4 113.9 1488.6 113.9 1513.0 L 115.9 1513.0 C 115.9 1488.6 119.6 1479.4 119.6 1455.0 Z" fill="url(#cb-ito-birdie)" fill-opacity="1"/>
+<path d="M 122.4 1455.0 C 122.4 1479.4 125.8 1488.6 125.8 1513.0 L 127.8 1513.0 C 127.8 1488.6 131.2 1479.4 131.2 1455.0 Z" fill="url(#cb-ito-george)" fill-opacity="1"/>
+<path d="M 133.9 1455.0 C 133.9 1479.4 136.5 1488.6 136.5 1513.0 L 138.5 1513.0 C 138.5 1488.6 141.1 1479.4 141.1 1455.0 Z" fill="url(#cb-ito-christina)" fill-opacity="1"/>
+<path d="M 365.6 1455.0 C 365.6 1479.4 369.6 1488.6 369.6 1513.0 L 371.6 1513.0 C 371.6 1488.6 375.5 1479.4 375.5 1455.0 Z" fill="url(#cb-ito-kevin)" fill-opacity="1"/>
+<path d="M 119.6 1620.0 C 119.6 1644.4 124.7 1653.6 124.7 1678.0 L 126.7 1678.0 C 126.7 1653.6 131.7 1644.4 131.7 1620.0 Z" fill="url(#cb-ito-frank)" fill-opacity="1"/>
+<path d="M 317.6 1620.0 C 317.6 1644.4 322.7 1653.6 322.7 1678.0 L 324.7 1678.0 C 324.7 1653.6 329.7 1644.4 329.7 1620.0 Z" fill="url(#cb-ito-patricia)" fill-opacity="1"/>
+<path d="M 100.4 300.0 C 100.4 369.3 92.9 395.7 92.9 465.0 L 110.5 465.0 C 110.5 395.7 118.0 369.3 118.0 300.0 Z" fill="url(#cb-ito-joe)" fill-opacity="1"/>
+<path d="M 92.9 465.0 C 92.9 534.3 384.5 560.7 384.5 630.0 L 402.1 630.0 C 402.1 560.7 110.5 534.3 110.5 465.0 Z" fill="url(#cb-ito-joe)" fill-opacity="1"/>
+<path d="M 384.5 630.0 C 384.5 699.3 260.9 725.7 260.9 795.0 L 278.5 795.0 C 278.5 725.7 402.1 699.3 402.1 630.0 Z" fill="url(#cb-ito-joe)" fill-opacity="1"/>
+<path d="M 260.9 795.0 C 260.9 864.3 328.8 890.7 328.8 960.0 L 346.4 960.0 C 346.4 890.7 278.5 864.3 278.5 795.0 Z" fill="url(#cb-ito-joe)" fill-opacity="1"/>
+<path d="M 328.8 960.0 C 328.8 1029.3 100.4 1055.7 100.4 1125.0 L 118.0 1125.0 C 118.0 1055.7 346.4 1029.3 346.4 960.0 Z" fill="url(#cb-ito-joe)" fill-opacity="1"/>
+<path d="M 100.4 1125.0 C 100.4 1194.3 106.7 1220.7 106.7 1290.0 L 124.3 1290.0 C 124.3 1220.7 118.0 1194.3 118.0 1125.0 Z" fill="url(#cb-ito-joe)" fill-opacity="1"/>
+<path d="M 106.7 1290.0 C 106.7 1359.3 345.3 1385.7 345.3 1455.0 L 362.9 1455.0 C 362.9 1385.7 124.3 1359.3 124.3 1290.0 Z" fill="url(#cb-ito-joe)" fill-opacity="1"/>
+<path d="M 345.3 1455.0 C 345.3 1524.3 297.3 1550.7 297.3 1620.0 L 314.9 1620.0 C 314.9 1550.7 362.9 1524.3 362.9 1455.0 Z" fill="url(#cb-ito-joe)" fill-opacity="1"/>
+<path d="M 297.3 1620.0 C 297.3 1689.3 294.5 1715.7 294.5 1785.0 L 312.1 1785.0 C 312.1 1715.7 314.9 1689.3 314.9 1620.0 Z" fill="url(#cb-ito-joe)" fill-opacity="1"/>
+<path d="M 294.5 1785.0 C 294.5 1883.7 294.5 1921.3 294.5 2020.0 L 312.1 2020.0 C 312.1 1921.3 312.1 1883.7 312.1 1785.0 Z" fill="url(#cb-ito-joe)" fill-opacity="1"/>
+<path d="M 298.6 300.0 C 298.6 369.3 242.6 395.7 242.6 465.0 L 260.2 465.0 C 260.2 395.7 316.2 369.3 316.2 300.0 Z" fill="url(#cb-ito-kathleen)" fill-opacity="1"/>
+<path d="M 242.6 465.0 C 242.6 534.3 89.9 560.7 89.9 630.0 L 107.5 630.0 C 107.5 560.7 260.2 534.3 260.2 465.0 Z" fill="url(#cb-ito-kathleen)" fill-opacity="1"/>
+<path d="M 89.9 630.0 C 89.9 699.3 106.7 725.7 106.7 795.0 L 124.3 795.0 C 124.3 725.7 107.5 699.3 107.5 630.0 Z" fill="url(#cb-ito-kathleen)" fill-opacity="1"/>
+<path d="M 106.7 795.0 C 106.7 864.3 82.5 890.7 82.5 960.0 L 100.1 960.0 C 100.1 890.7 124.3 864.3 124.3 795.0 Z" fill="url(#cb-ito-kathleen)" fill-opacity="1"/>
+<path d="M 82.5 960.0 C 82.5 1029.3 341.1 1055.7 341.1 1125.0 L 358.7 1125.0 C 358.7 1055.7 100.1 1029.3 100.1 960.0 Z" fill="url(#cb-ito-kathleen)" fill-opacity="1"/>
+<path d="M 341.1 1125.0 C 341.1 1194.3 304.7 1220.7 304.7 1290.0 L 322.3 1290.0 C 322.3 1220.7 358.7 1194.3 358.7 1125.0 Z" fill="url(#cb-ito-kathleen)" fill-opacity="1"/>
+<path d="M 304.7 1290.0 C 304.7 1359.3 89.9 1385.7 89.9 1455.0 L 107.5 1455.0 C 107.5 1385.7 322.3 1359.3 322.3 1290.0 Z" fill="url(#cb-ito-kathleen)" fill-opacity="1"/>
+<path d="M 89.9 1455.0 C 89.9 1524.3 99.3 1550.7 99.3 1620.0 L 116.9 1620.0 C 116.9 1550.7 107.5 1524.3 107.5 1455.0 Z" fill="url(#cb-ito-kathleen)" fill-opacity="1"/>
+<path d="M 99.3 1620.0 C 99.3 1689.3 314.9 1715.7 314.9 1785.0 L 332.5 1785.0 C 332.5 1715.7 116.9 1689.3 116.9 1620.0 Z" fill="url(#cb-ito-kathleen)" fill-opacity="1"/>
+<path d="M 314.9 1785.0 C 314.9 1883.7 314.9 1921.3 314.9 2020.0 L 332.5 2020.0 C 332.5 1921.3 332.5 1883.7 332.5 1785.0 Z" fill="url(#cb-ito-kathleen)" fill-opacity="1"/>
+<path d="M 281.3 795.0 C 281.3 864.3 361.8 890.7 361.8 960.0 L 373.9 960.0 C 373.9 890.7 293.4 864.3 293.4 795.0 Z" fill="url(#cb-ito-patricia)" fill-opacity="1"/>
+<path d="M 120.7 300.0 C 120.7 369.3 113.3 395.7 113.3 465.0 L 123.2 465.0 C 123.2 395.7 130.6 369.3 130.6 300.0 Z" fill="url(#cb-ito-kevin)" fill-opacity="1"/>
+<path d="M 349.2 960.0 C 349.2 1029.3 120.7 1055.7 120.7 1125.0 L 130.6 1125.0 C 130.6 1055.7 359.1 1029.3 359.1 960.0 Z" fill="url(#cb-ito-kevin)" fill-opacity="1"/>
+<path d="M 319.0 300.0 C 319.0 369.3 277.8 395.7 277.8 465.0 L 287.2 465.0 C 287.2 395.7 328.4 369.3 328.4 300.0 Z" fill="url(#cb-ito-birdie)" fill-opacity="1"/>
+<path d="M 277.8 465.0 C 277.8 534.3 110.3 560.7 110.3 630.0 L 119.6 630.0 C 119.6 560.7 287.2 534.3 287.2 465.0 Z" fill="url(#cb-ito-birdie)" fill-opacity="1"/>
+<path d="M 289.9 465.0 C 289.9 534.3 122.4 560.7 122.4 630.0 L 131.2 630.0 C 131.2 560.7 298.7 534.3 298.7 465.0 Z" fill="url(#cb-ito-george)" fill-opacity="1"/>
+<path d="M 301.5 465.0 C 301.5 534.3 133.9 560.7 133.9 630.0 L 141.1 630.0 C 141.1 560.7 308.6 534.3 308.6 465.0 Z" fill="url(#cb-ito-christina)" fill-opacity="1"/>
+<text x="109.2" y="63" font-size="24.0" font-weight="700" text-anchor="middle" fill="#1b57c4">Joe</text>
+<text x="307.4" y="63" font-size="24.0" font-weight="700" text-anchor="middle" fill="#d0316a">Kathleen</text>
+<text x="125.7" y="98" font-size="18.0" font-weight="700" text-anchor="middle" fill="#b09a4e">Kevin</text>
+<text x="323.7" y="98" font-size="17.5" font-weight="700" text-anchor="middle" fill="#8d7fa8">Birdie</text>
+<line x1="109.2" y1="70" x2="109.2" y2="286.0" stroke="#1b57c4" stroke-width="1" opacity="0.28"/>
+<line x1="307.4" y1="70" x2="307.4" y2="286.0" stroke="#d0316a" stroke-width="1" opacity="0.28"/>
+<line x1="125.7" y1="105" x2="125.7" y2="286.0" stroke="#b09a4e" stroke-width="1" opacity="0.28"/>
+<line x1="323.7" y1="105" x2="323.7" y2="286.0" stroke="#8d7fa8" stroke-width="1" opacity="0.28"/>
+<text x="60" y="2192.0" font-size="13" font-weight="700" letter-spacing="1.1" fill="#9a9086">LANES — label size follows strand width, symbol = identity, hue = Okabe–Ito</text>
+<rect x="60" y="2217" width="18" height="19" rx="2" fill="url(#cb-ito-joe)" fill-opacity="1"/>
+<text x="84" y="2227" font-size="24.0" font-weight="600" fill="#2b2622">Joe</text>
+<rect x="146" y="2217" width="18" height="19" rx="2" fill="url(#cb-ito-kathleen)" fill-opacity="1"/>
+<text x="170" y="2227" font-size="24.0" font-weight="600" fill="#2b2622">Kathleen</text>
+<rect x="300" y="2216" width="12" height="16" rx="2" fill="url(#cb-ito-frank)" fill-opacity="1"/>
+<text x="318" y="2224" font-size="19.9" font-weight="600" fill="#2b2622">Frank</text>
+<rect x="396" y="2216" width="12" height="16" rx="2" fill="url(#cb-ito-patricia)" fill-opacity="1"/>
+<text x="414" y="2224" font-size="19.9" font-weight="600" fill="#2b2622">Patricia</text>
+<rect x="525" y="2215" width="11" height="15" rx="2" fill="url(#cb-ito-kevin)" fill-opacity="1"/>
+<text x="541" y="2222" font-size="18.0" font-weight="600" fill="#2b2622">Kevin</text>
+<rect x="613" y="2215" width="11" height="14" rx="2" fill="url(#cb-ito-birdie)" fill-opacity="1"/>
+<text x="628" y="2222" font-size="17.5" font-weight="600" fill="#2b2622">Birdie</text>
+<rect x="709" y="2214" width="11" height="14" rx="2" fill="url(#cb-ito-george)" fill-opacity="1"/>
+<text x="724" y="2221" font-size="17.0" font-weight="600" fill="#2b2622">George</text>
+<rect x="803" y="2214" width="11" height="12" rx="2" fill="url(#cb-ito-christina)" fill-opacity="1"/>
+<text x="816" y="2220" font-size="15.3" font-weight="600" fill="#2b2622">Christina</text>
+<text x="60" y="2258" font-size="14" font-style="italic" fill="#8b8377">Hatched lane = off-page.</text>
+<g class="beat-rows">
+<rect class="rowmark" id="itochart-01" data-beat="01" x="0" y="222" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-02" data-beat="02" x="0" y="387" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-03" data-beat="03" x="0" y="552" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-04" data-beat="04" x="0" y="717" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-05" data-beat="05" x="0" y="882" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-06" data-beat="06" x="0" y="1047" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-07" data-beat="07" x="0" y="1212" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-08" data-beat="08" x="0" y="1377" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-09" data-beat="09" x="0" y="1542" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-10" data-beat="10" x="0" y="1707" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-11" data-beat="11" x="0" y="1942" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<a class="beat-link" href="#beat-01"><rect class="hit" x="0" y="222" width="1010" height="156" fill="transparent"/><title>TWO SCREEN NAMES</title></a>
+<a class="beat-link" href="#beat-02"><rect class="hit" x="0" y="387" width="1010" height="156" fill="transparent"/><title>THE SUPERSTORE OPENS</title></a>
+<a class="beat-link" href="#beat-03"><rect class="hit" x="0" y="552" width="1010" height="156" fill="transparent"/><title>STORYTIME</title></a>
+<a class="beat-link" href="#beat-04"><rect class="hit" x="0" y="717" width="1010" height="156" fill="transparent"/><title>THE PUBLISHING PARTY</title></a>
+<a class="beat-link" href="#beat-05"><rect class="hit" x="0" y="882" width="1010" height="156" fill="transparent"/><title>THE COLUMN AND THE PICKETS</title></a>
+<a class="beat-link" href="#beat-06"><rect class="hit" x="0" y="1047" width="1010" height="156" fill="transparent"/><title>THE CAFÉ</title></a>
+<a class="beat-link" href="#beat-07"><rect class="hit" x="0" y="1212" width="1010" height="156" fill="transparent"/><title>THE APOLOGY</title></a>
+<a class="beat-link" href="#beat-08"><rect class="hit" x="0" y="1377" width="1010" height="156" fill="transparent"/><title>THE SHOP CLOSES</title></a>
+<a class="beat-link" href="#beat-09"><rect class="hit" x="0" y="1542" width="1010" height="156" fill="transparent"/><title>THE TWO BREAKUPS</title></a>
+<a class="beat-link" href="#beat-10"><rect class="hit" x="0" y="1707" width="1010" height="156" fill="transparent"/><title>THE SLOW BUILD</title></a>
+<a class="beat-link" href="#beat-11"><rect class="hit" x="0" y="1942" width="1010" height="156" fill="transparent"/><title>RIVERSIDE PARK</title></a>
+</g>
+<line x1="60" y1="2288.4" x2="950" y2="2288.4" stroke="#ded7cb"/>
+<text x="60" y="2322.4" font-family="Georgia, serif" font-size="31" fill="#22201d">You've Got Mail (1998) — the braid</text>
+<text x="60" y="2348.4" font-size="15.5" fill="#6f675c">11 beats, 8 lanes, 119 minutes. Time runs down the page.</text>
+<text x="60" y="2374.4" font-size="14.5" font-style="italic" fill="#9a9086">Row spacing widens before the coda — time passes there.</text>
+<text x="60" y="2400.4" font-size="14.5" font-style="italic" fill="#9a9086">Each beat names the rubric category its shape belongs to.</text>
+<text x="60" y="2426.4" font-size="14.5" font-style="italic" fill="#9a9086">Scored 24/30 on the rubric — the chemistry lives in the inbox, not the room</text>
+<text x="60" y="2452.4" font-size="14.5" font-style="italic" fill="#9a9086">Ito colour-blind mode: each strand carries its own symbol and an Okabe–Ito hue; the darker the ribbon, the heavier the character.</text>
+</svg>

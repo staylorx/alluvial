@@ -1,0 +1,474 @@
+{
+ "H": 2478,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "aster": [
+    "Aster",
+    26,
+    "#6e9078"
+   ],
+   "edwin": [
+    "Edwin Chu",
+    14,
+    "#b09a4e"
+   ],
+   "ellie": [
+    "Ellie",
+    32,
+    "#1b57c4"
+   ],
+   "others": [
+    "others",
+    13,
+    "#8d7fa8"
+   ],
+   "paul": [
+    "Paul",
+    30,
+    "#d0316a"
+   ],
+   "trig": [
+    "Trig",
+    16,
+    "#9c6552"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "GHOSTWRITING IN SQUAHAMISH",
+    "cap": [
+     "ellie writes other students' essays and",
+     "watches aster from a distance"
+    ],
+    "cap_extra": [
+     "▸ SETUP — invisible in her own town",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "ellie",
+     "edwin",
+     "aster",
+     "trig",
+     "others"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "ellie",
+       "edwin"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "aster",
+       "trig"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–12 min",
+    "stubs": []
+   },
+   {
+    "beat": "PAUL'S COMMISSION",
+    "cap": [
+     "paul asks her to ghostwrite a love letter",
+     "to aster; she agrees for the money"
+    ],
+    "cap_extra": [
+     [
+      "▸ ARRANGEMENT — a business deal that finds a",
+      "voice"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [
+     "paul"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "ellie",
+       "paul"
+      ]
+     ]
+    ],
+    "loc": "≈ 12–22 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE LETTERS",
+    "cap": [
+     "posing as paul, ellie finds a mind that",
+     "answers her own; a teacher pushes grinnell"
+    ],
+    "cap_extra": [
+     "▸ CORRESPONDENCE — the real romance is written",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "ellie",
+       "aster"
+      ]
+     ],
+     [
+      412.6,
+      [
+       "paul"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 22–35 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE FIRST DATE",
+    "cap": [
+     "paul is tongue-tied and the first date fails;",
+     "ellie watches from outside the restaurant"
+    ],
+    "cap_extra": [
+     "▸ FAILURE — the persona outshines the boy",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "paul",
+       "aster"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "ellie"
+      ]
+     ]
+    ],
+    "loc": "≈ 35–45 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE BULLIES",
+    "cap": [
+     "paul defends ellie from the bullies and",
+     "she starts teaching him art and literature"
+    ],
+    "cap_extra": [
+     "▸ THE TURN — he proves worth the effort",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "ellie",
+       "paul"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 45–55 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE TALENT SHOW",
+    "cap": [
+     "paul stops the sabotage and ellie gets a",
+     "standing ovation; he finds her campaign"
+    ],
+    "cap_extra": [
+     "▸ RECIPROCITY — each one makes the other braver",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "ellie",
+       "paul"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 55–70 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE HOT SPRING",
+    "cap": [
+     "aster takes ellie to a hot spring and tells",
+     "her that trig intends to marry her"
+    ],
+    "cap_extra": [
+     "▸ CONFESSION — two people telling the truth",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "ellie",
+       "aster"
+      ]
+     ]
+    ],
+    "loc": "≈ 70–82 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE KISS AT THE DOOR",
+    "cap": [
+     "seeing ellie's words in paul, aster kisses",
+     "him; ellie mails the grinnell application"
+    ],
+    "cap_extra": [
+     "▸ MISREADING — the story slips out of her hands",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "aster",
+       "paul"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "ellie",
+       "edwin"
+      ]
+     ]
+    ],
+    "loc": "≈ 82–90 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE FOOTBALL GAME",
+    "cap": [
+     "paul scores and tries to kiss ellie; she",
+     "refuses and he calls her a sinner"
+    ],
+    "cap_extra": [
+     "▸ RUPTURE — the wrong person finds out",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "ellie",
+       "paul"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "aster",
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 90–96 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE CHURCH PROPOSAL",
+    "cap": [
+     "ellie and then paul interrupt trig's proposal;",
+     "aster hears her own letter read aloud"
+    ],
+    "cap_extra": [
+     "▸ REVEAL — the author of the letters stands up",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "ellie",
+       "paul"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "aster",
+       "trig"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "others"
+      ]
+     ]
+    ],
+    "loc": "≈ 96–102 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE GOODBYES",
+    "cap": [
+     "aster refuses trig for art school and kisses",
+     "ellie; paul runs beside the departing train"
+    ],
+    "cap_extra": [
+     "▸ RESOLUTION — she leaves, and she is seen off",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "ellie",
+       "aster"
+      ]
+     ],
+     [
+      412.6,
+      [
+       "paul"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "edwin"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "aster": 21.6,
+   "edwin": 15.9,
+   "ellie": 24.0,
+   "others": 15.3,
+   "paul": 23.2,
+   "trig": 17.0
+  },
+  "legend_font": {
+   "aster": 21.6,
+   "edwin": 15.9,
+   "ellie": 24.0,
+   "others": 15.3,
+   "paul": 23.2,
+   "trig": 17.0
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "ellie",
+   "paul",
+   "aster",
+   "trig",
+   "edwin",
+   "others"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "The Half of It (2020) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 6 lanes, 104 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 25/30 on the rubric — chemistry in the letters, a bff turn and two gestures",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

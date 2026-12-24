@@ -1,0 +1,522 @@
+{
+ "H": 2479,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "abe": [
+    "Abe",
+    14,
+    "#6f8f96"
+   ],
+   "howard": [
+    "Howard",
+    14,
+    "#8d7fa8"
+   ],
+   "misty": [
+    "Misty",
+    16,
+    "#9c6552"
+   ],
+   "nyles": [
+    "Nyles",
+    32,
+    "#1b57c4"
+   ],
+   "roy": [
+    "Roy",
+    20,
+    "#6e9078"
+   ],
+   "sarah": [
+    "Sarah",
+    32,
+    "#d0316a"
+   ],
+   "tala": [
+    "Tala",
+    15,
+    "#b09a4e"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE WEDDING DAY",
+    "cap": [
+     "Nyles wakes beside Misty on Tala's wedding day",
+     "He gives the reception a rambling, hollow toast"
+    ],
+    "cap_extra": [
+     "▸ MEET — the day that will not end begins",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "nyles",
+     "sarah",
+     "misty",
+     "tala",
+     "abe",
+     "howard"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "nyles",
+       "misty"
+      ]
+     ],
+     [
+      323.1,
+      [
+       "sarah"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "tala",
+       "abe"
+      ]
+     ],
+     [
+      683.1,
+      [
+       "howard"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–10 min",
+    "stubs": []
+   },
+   {
+    "beat": "FIRST TALK",
+    "cap": [
+     "Nyles pulls Sarah away from a drunk guest",
+     "They talk all night, then walk out to the",
+     "desert"
+    ],
+    "cap_extra": [
+     [
+      "▸ CHEMISTRY — the one good night before the",
+      "loop"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "nyles",
+       "sarah"
+      ]
+     ],
+     [
+      323.1,
+      [
+       "misty"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "tala",
+       "abe"
+      ]
+     ],
+     [
+      683.1,
+      [
+       "howard"
+      ]
+     ]
+    ],
+    "loc": "≈ 10–20 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE CAVE",
+    "cap": [
+     "Nyles walks into a glowing desert cave",
+     "Sarah follows him in and wakes on the same",
+     "morning"
+    ],
+    "cap_extra": [
+     "▸ THE LOOP — the day starts over",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "nyles",
+       "sarah"
+      ]
+     ]
+    ],
+    "loc": "≈ 20–28 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE TWO OF THEM",
+    "cap": [
+     "Nyles teaches Sarah how the repeating day works",
+     "They drink and misbehave through the same hours"
+    ],
+    "cap_extra": [
+     "▸ PAIRING — the same two lanes, over and over",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "nyles",
+       "sarah"
+      ]
+     ]
+    ],
+    "loc": "≈ 28–40 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE ARROWS",
+    "cap": [
+     "Roy has been in the loop longer than Nyles",
+     "He hunts Nyles with a bow and shoots him dead"
+    ],
+    "cap_extra": [
+     [
+      "▸ THE RULE — the loop has been running for",
+      "years"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [
+     "roy"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "nyles",
+       "sarah"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "roy"
+      ]
+     ]
+    ],
+    "loc": "≈ 40–48 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE CONFESSION",
+    "cap": [
+     "Sarah confesses she slept with the groom, Abe",
+     "Nyles shrugs: nothing done here can count"
+    ],
+    "cap_extra": [
+     [
+      "▸ CONFESSION — the day's worst thing, said",
+      "aloud"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "nyles",
+       "sarah"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "tala",
+       "abe"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "howard"
+      ]
+     ]
+    ],
+    "loc": "≈ 48–56 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE SPLIT",
+    "cap": [
+     "Sarah wants to break the loop; Nyles wants to",
+     "stay",
+     "He has stopped wanting his old life back"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — they want different forevers",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "nyles"
+      ]
+     ],
+     [
+      350.0,
+      [
+       "sarah"
+      ]
+     ],
+     [
+      590.0,
+      [
+       "misty"
+      ]
+     ]
+    ],
+    "loc": "≈ 56–64 min",
+    "stubs": []
+   },
+   {
+    "beat": "NOTHING STICKS",
+    "cap": [
+     "Sarah tries everything to end the day early",
+     "Even dying returns her to the same morning"
+    ],
+    "cap_extra": [
+     "▸ THE RULE — force cannot break the day",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "nyles",
+       "sarah"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "roy"
+      ]
+     ]
+    ],
+    "loc": "≈ 64–70 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE BOMB",
+    "cap": [
+     "Sarah finds a bomb and they plan a joint exit",
+     "They will go out together, hands held"
+    ],
+    "cap_extra": [
+     "▸ THE PLAN — the only exit they can share",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "nyles",
+       "sarah"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "misty"
+      ]
+     ],
+     [
+      562.3,
+      [
+       "tala",
+       "abe"
+      ]
+     ]
+    ],
+    "loc": "≈ 70–78 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE DANCE FLOOR",
+    "cap": [
+     "Nyles says what he means at the reception",
+     "They hold hands and the bomb goes off"
+    ],
+    "cap_extra": [
+     "▸ CLIMAX — the two lanes detonate together",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "nyles",
+       "sarah"
+      ]
+     ],
+     [
+      286.9,
+      [
+       "roy"
+      ]
+     ],
+     [
+      409.0,
+      [
+       "tala",
+       "abe"
+      ]
+     ],
+     [
+      585.9,
+      [
+       "howard"
+      ]
+     ],
+     [
+      708.0,
+      [
+       "misty"
+      ]
+     ]
+    ],
+    "loc": "≈ 78–85 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE NEXT MORNING",
+    "cap": [
+     "They wake in the desert and the wedding is over",
+     "The day has finally moved on, and so have they"
+    ],
+    "cap_extra": [
+     "▸ CODA — the loop breaks, the day ends",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "nyles",
+       "sarah"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "abe": 15.9,
+   "howard": 15.9,
+   "misty": 17.0,
+   "nyles": 24.0,
+   "roy": 19.0,
+   "sarah": 24.0,
+   "tala": 16.4
+  },
+  "legend_font": {
+   "abe": 15.9,
+   "howard": 15.9,
+   "misty": 17.0,
+   "nyles": 24.0,
+   "roy": 19.0,
+   "sarah": 24.0,
+   "tala": 16.4
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "nyles",
+   "sarah",
+   "roy",
+   "misty",
+   "tala",
+   "howard",
+   "abe"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "Palm Springs (2020) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 7 lanes, 90 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 28/30 on the rubric — top band: the meet, the pairing and the split all fire in one day",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

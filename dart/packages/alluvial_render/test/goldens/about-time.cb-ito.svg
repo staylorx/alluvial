@@ -1,0 +1,208 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="1010" height="2482" viewBox="0 0 1010 2482" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="dots-ito" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d8d2c8"/></pattern>
+<pattern id="cb-ito-tim" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#E69F00" fill-opacity="0.95"/>
+</pattern>
+<pattern id="cb-ito-mary" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#56B4E9" fill-opacity="0.867"/>
+<path d="M0,9 L9,0" fill="none" stroke="#3f7c9e" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-dad" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#009E73" fill-opacity="0.783"/>
+<path d="M0,0 L9,9" fill="none" stroke="#076e52" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-kitkat" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#F0E442" fill-opacity="0.7"/>
+<path d="M4.5,4.5 m-1.7,0 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0" fill="none" stroke="#a39b32" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-charlotte" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#0072B2" fill-opacity="0.617"/>
+<path d="M4.5,1 V8 M1,4.5 H8" fill="none" stroke="#07517b" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-harry" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#D55E00" fill-opacity="0.533"/>
+<path d="M1,1 L8,8 M8,1 L1,8" fill="none" stroke="#914407" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-jay" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#CC79A7" fill-opacity="0.45"/>
+<path d="M4.5,1 V8" fill="none" stroke="#8c5674" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+</defs>
+<rect width="1010" height="2482" fill="#faf7f2"/>
+<rect x="0" y="210.0" width="1010" height="1900.0" fill="url(#dots-ito)" opacity="0.55"/>
+<line x1="70" y1="300.0" x2="545.0" y2="300.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="300.0" x2="556.0" y2="300.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="465.0" x2="545.0" y2="465.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="465.0" x2="556.0" y2="465.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="630.0" x2="545.0" y2="630.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="630.0" x2="556.0" y2="630.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="795.0" x2="545.0" y2="795.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="795.0" x2="556.0" y2="795.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="960.0" x2="545.0" y2="960.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="960.0" x2="556.0" y2="960.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1125.0" x2="545.0" y2="1125.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1125.0" x2="556.0" y2="1125.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1290.0" x2="545.0" y2="1290.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1290.0" x2="556.0" y2="1290.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1455.0" x2="545.0" y2="1455.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1455.0" x2="556.0" y2="1455.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1620.0" x2="545.0" y2="1620.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1620.0" x2="556.0" y2="1620.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1785.0" x2="545.0" y2="1785.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1785.0" x2="556.0" y2="1785.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="2020.0" x2="545.0" y2="2020.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="2020.0" x2="556.0" y2="2020.0" stroke="#ded7cb" stroke-width="1"/>
+<text x="570.0" y="288.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE 21st BIRTHDAY</text>
+<text x="570.0" y="316.0" font-size="16" fill="#9a9086">≈ 0–10 min</text>
+<text x="570.0" y="346.0" font-size="16.5" font-style="italic" fill="#7d7568">his father takes him aside and tells him</text>
+<text x="570.0" y="369.0" font-size="16.5" font-style="italic" fill="#7d7568">the family secret: the men can go back</text>
+<text x="570.0" y="400.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ the gift, explained plainly</text>
+<text x="570.0" y="453.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE CORNWALL SUMMER</text>
+<text x="570.0" y="481.0" font-size="16" fill="#9a9086">≈ 10–25 min</text>
+<text x="570.0" y="511.0" font-size="16.5" font-style="italic" fill="#7d7568">he rewinds the whole holiday to get</text>
+<text x="570.0" y="534.0" font-size="16.5" font-style="italic" fill="#7d7568">Charlotte right, and still does not</text>
+<text x="570.0" y="565.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ the summer he cannot fix</text>
+<text x="570.0" y="618.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE BLIND DINNER</text>
+<text x="570.0" y="646.0" font-size="16" fill="#9a9086">≈ 25–35 min</text>
+<text x="570.0" y="676.0" font-size="16.5" font-style="italic" fill="#7d7568">they meet in a restaurant with no lights</text>
+<text x="570.0" y="699.0" font-size="16.5" font-style="italic" fill="#7d7568">and talk like they already know each other</text>
+<text x="570.0" y="730.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ MEET-CUTE — an entrance, not a marriage</text>
+<text x="570.0" y="752.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="752.0" font-size="23.2" font-weight="700" fill="#d0316a">Mary</text>
+<text x="570.0" y="783.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">HARRY'S PLAY</text>
+<text x="570.0" y="811.0" font-size="16" fill="#9a9086">≈ 35–48 min</text>
+<text x="570.0" y="841.0" font-size="16.5" font-style="italic" fill="#7d7568">he goes back to rescue a friend's</text>
+<text x="570.0" y="864.0" font-size="16.5" font-style="italic" fill="#7d7568">opening night, and erases Mary doing it</text>
+<text x="570.0" y="895.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BFF — Harry, doing the actual work</text>
+<text x="570.0" y="948.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE EXHIBITION</text>
+<text x="570.0" y="976.0" font-size="16" fill="#9a9086">≈ 48–58 min</text>
+<text x="570.0" y="1006.0" font-size="16.5" font-style="italic" fill="#7d7568">he stages chance encounters until</text>
+<text x="570.0" y="1029.0" font-size="16.5" font-style="italic" fill="#7d7568">she lets him start again</text>
+<text x="570.0" y="1060.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ chemistry, second gear</text>
+<text x="570.0" y="1113.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE WET WEDDING</text>
+<text x="570.0" y="1141.0" font-size="16" fill="#9a9086">≈ 58–68 min</text>
+<text x="570.0" y="1171.0" font-size="16.5" font-style="italic" fill="#7d7568">the marquee, the storm, the soaked</text>
+<text x="570.0" y="1194.0" font-size="16.5" font-style="italic" fill="#7d7568">walk home; nobody minds</text>
+<text x="570.0" y="1225.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ the scene the film is remembered for</text>
+<text x="570.0" y="1278.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE CRASH</text>
+<text x="570.0" y="1306.0" font-size="16" fill="#9a9086">≈ 68–78 min</text>
+<text x="570.0" y="1336.0" font-size="16.5" font-style="italic" fill="#7d7568">Kit Kat's car, and the day he rewinds</text>
+<text x="570.0" y="1359.0" font-size="16.5" font-style="italic" fill="#7d7568">until it does not happen</text>
+<text x="570.0" y="1390.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ the dark night, kept short</text>
+<text x="570.0" y="1443.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE FIRST CHILD</text>
+<text x="570.0" y="1471.0" font-size="16" fill="#9a9086">≈ 78–88 min</text>
+<text x="570.0" y="1501.0" font-size="16.5" font-style="italic" fill="#7d7568">a daughter, and then Mary wants</text>
+<text x="570.0" y="1524.0" font-size="16.5" font-style="italic" fill="#7d7568">another; Dad's illness arrives</text>
+<text x="570.0" y="1555.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ the clock starts</text>
+<text x="570.0" y="1608.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE LAST TRIP</text>
+<text x="570.0" y="1636.0" font-size="16" fill="#9a9086">≈ 88–98 min</text>
+<text x="570.0" y="1666.0" font-size="16.5" font-style="italic" fill="#7d7568">he keeps going back to the beach</text>
+<text x="570.0" y="1689.0" font-size="16.5" font-style="italic" fill="#7d7568">because going back is all that is left</text>
+<text x="570.0" y="1720.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BREAKUP — and it is a death</text>
+<text x="570.0" y="1773.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE THIRD CHILD</text>
+<text x="570.0" y="1801.0" font-size="16" fill="#9a9086">≈ 98–108 min</text>
+<text x="570.0" y="1831.0" font-size="16.5" font-style="italic" fill="#7d7568">a third child means never seeing Dad</text>
+<text x="570.0" y="1854.0" font-size="16.5" font-style="italic" fill="#7d7568">again, and he chooses the living</text>
+<text x="570.0" y="1885.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ the choice, made out loud</text>
+<text x="570.0" y="2008.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE ORDINARY DAY</text>
+<text x="570.0" y="2036.0" font-size="16" fill="#9a9086">the coda</text>
+<text x="570.0" y="2066.0" font-size="16.5" font-style="italic" fill="#7d7568">he stops rewinding and lives each day</text>
+<text x="570.0" y="2089.0" font-size="16.5" font-style="italic" fill="#7d7568">twice: once nervous, once glad</text>
+<text x="570.0" y="2120.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ GESTURE — the gift, finally spent well</text>
+<path d="M 119.1 1620.0 C 119.1 1644.4 124.7 1653.6 124.7 1678.0 L 126.7 1678.0 C 126.7 1653.6 132.3 1644.4 132.3 1620.0 Z" fill="url(#cb-ito-dad)" fill-opacity="1"/>
+<path d="M 301.1 300.0 C 301.1 369.3 100.9 395.7 100.9 465.0 L 118.5 465.0 C 118.5 395.7 318.7 369.3 318.7 300.0 Z" fill="url(#cb-ito-tim)" fill-opacity="1"/>
+<path d="M 100.9 465.0 C 100.9 534.3 97.1 560.7 97.1 630.0 L 114.7 630.0 C 114.7 560.7 118.5 534.3 118.5 465.0 Z" fill="url(#cb-ito-tim)" fill-opacity="1"/>
+<path d="M 97.1 630.0 C 97.1 699.3 101.2 725.7 101.2 795.0 L 118.8 795.0 C 118.8 725.7 114.7 699.3 114.7 630.0 Z" fill="url(#cb-ito-tim)" fill-opacity="1"/>
+<path d="M 101.2 795.0 C 101.2 864.3 97.1 890.7 97.1 960.0 L 114.7 960.0 C 114.7 890.7 118.8 864.3 118.8 795.0 Z" fill="url(#cb-ito-tim)" fill-opacity="1"/>
+<path d="M 97.1 960.0 C 97.1 1029.3 97.1 1055.7 97.1 1125.0 L 114.7 1125.0 C 114.7 1055.7 114.7 1029.3 114.7 960.0 Z" fill="url(#cb-ito-tim)" fill-opacity="1"/>
+<path d="M 97.1 1125.0 C 97.1 1194.3 95.1 1220.7 95.1 1290.0 L 112.7 1290.0 C 112.7 1220.7 114.7 1194.3 114.7 1125.0 Z" fill="url(#cb-ito-tim)" fill-opacity="1"/>
+<path d="M 95.1 1290.0 C 95.1 1359.3 97.1 1385.7 97.1 1455.0 L 114.7 1455.0 C 114.7 1385.7 112.7 1359.3 112.7 1290.0 Z" fill="url(#cb-ito-tim)" fill-opacity="1"/>
+<path d="M 97.1 1455.0 C 97.1 1524.3 98.7 1550.7 98.7 1620.0 L 116.3 1620.0 C 116.3 1550.7 114.7 1524.3 114.7 1455.0 Z" fill="url(#cb-ito-tim)" fill-opacity="1"/>
+<path d="M 98.7 1620.0 C 98.7 1689.3 97.1 1715.7 97.1 1785.0 L 114.7 1785.0 C 114.7 1715.7 116.3 1689.3 116.3 1620.0 Z" fill="url(#cb-ito-tim)" fill-opacity="1"/>
+<path d="M 97.1 1785.0 C 97.1 1883.7 97.1 1921.3 97.1 2020.0 L 114.7 2020.0 C 114.7 1921.3 114.7 1883.7 114.7 1785.0 Z" fill="url(#cb-ito-tim)" fill-opacity="1"/>
+<path d="M 117.4 630.0 C 117.4 699.3 273.7 725.7 273.7 795.0 L 290.2 795.0 C 290.2 725.7 133.9 699.3 133.9 630.0 Z" fill="url(#cb-ito-mary)" fill-opacity="1"/>
+<path d="M 273.7 795.0 C 273.7 864.3 117.4 890.7 117.4 960.0 L 133.9 960.0 C 133.9 890.7 290.2 864.3 290.2 795.0 Z" fill="url(#cb-ito-mary)" fill-opacity="1"/>
+<path d="M 117.4 960.0 C 117.4 1029.3 117.4 1055.7 117.4 1125.0 L 133.9 1125.0 C 133.9 1055.7 133.9 1029.3 133.9 960.0 Z" fill="url(#cb-ito-mary)" fill-opacity="1"/>
+<path d="M 117.4 1125.0 C 117.4 1194.3 300.2 1220.7 300.2 1290.0 L 316.7 1290.0 C 316.7 1220.7 133.9 1194.3 133.9 1125.0 Z" fill="url(#cb-ito-mary)" fill-opacity="1"/>
+<path d="M 300.2 1290.0 C 300.2 1359.3 117.4 1385.7 117.4 1455.0 L 133.9 1455.0 C 133.9 1385.7 316.7 1359.3 316.7 1290.0 Z" fill="url(#cb-ito-mary)" fill-opacity="1"/>
+<path d="M 117.4 1455.0 C 117.4 1524.3 248.2 1550.7 248.2 1620.0 L 264.7 1620.0 C 264.7 1550.7 133.9 1524.3 133.9 1455.0 Z" fill="url(#cb-ito-mary)" fill-opacity="1"/>
+<path d="M 248.2 1620.0 C 248.2 1689.3 117.4 1715.7 117.4 1785.0 L 133.9 1785.0 C 133.9 1715.7 264.7 1689.3 264.7 1620.0 Z" fill="url(#cb-ito-mary)" fill-opacity="1"/>
+<path d="M 117.4 1785.0 C 117.4 1883.7 117.4 1921.3 117.4 2020.0 L 133.9 2020.0 C 133.9 1921.3 133.9 1883.7 133.9 1785.0 Z" fill="url(#cb-ito-mary)" fill-opacity="1"/>
+<path d="M 285.2 300.0 C 285.2 369.3 249.8 395.7 249.8 465.0 L 263.0 465.0 C 263.0 395.7 298.4 369.3 298.4 300.0 Z" fill="url(#cb-ito-dad)" fill-opacity="1"/>
+<path d="M 234.6 1125.0 C 234.6 1194.3 403.4 1220.7 403.4 1290.0 L 416.6 1290.0 C 416.6 1220.7 247.8 1194.3 247.8 1125.0 Z" fill="url(#cb-ito-dad)" fill-opacity="1"/>
+<path d="M 403.4 1290.0 C 403.4 1359.3 256.1 1385.7 256.1 1455.0 L 269.3 1455.0 C 269.3 1385.7 416.6 1359.3 416.6 1290.0 Z" fill="url(#cb-ito-dad)" fill-opacity="1"/>
+<path d="M 256.1 1455.0 C 256.1 1524.3 119.1 1550.7 119.1 1620.0 L 132.3 1620.0 C 132.3 1550.7 269.3 1524.3 269.3 1455.0 Z" fill="url(#cb-ito-dad)" fill-opacity="1"/>
+<path d="M 321.5 300.0 C 321.5 369.3 265.8 395.7 265.8 465.0 L 275.7 465.0 C 275.7 395.7 331.4 369.3 331.4 300.0 Z" fill="url(#cb-ito-kitkat)" fill-opacity="1"/>
+<path d="M 265.8 465.0 C 265.8 534.3 277.0 560.7 277.0 630.0 L 286.9 630.0 C 286.9 560.7 275.7 534.3 275.7 465.0 Z" fill="url(#cb-ito-kitkat)" fill-opacity="1"/>
+<path d="M 277.0 630.0 C 277.0 699.3 391.8 725.7 391.8 795.0 L 401.7 795.0 C 401.7 725.7 286.9 699.3 286.9 630.0 Z" fill="url(#cb-ito-kitkat)" fill-opacity="1"/>
+<path d="M 250.5 1125.0 C 250.5 1194.3 115.5 1220.7 115.5 1290.0 L 125.4 1290.0 C 125.4 1220.7 260.4 1194.3 260.4 1125.0 Z" fill="url(#cb-ito-kitkat)" fill-opacity="1"/>
+<path d="M 115.5 1290.0 C 115.5 1359.3 354.1 1385.7 354.1 1455.0 L 364.0 1455.0 C 364.0 1385.7 125.4 1359.3 125.4 1290.0 Z" fill="url(#cb-ito-kitkat)" fill-opacity="1"/>
+<path d="M 354.1 1455.0 C 354.1 1524.3 267.4 1550.7 267.4 1620.0 L 277.3 1620.0 C 277.3 1550.7 364.0 1524.3 364.0 1455.0 Z" fill="url(#cb-ito-kitkat)" fill-opacity="1"/>
+<path d="M 267.4 1620.0 C 267.4 1689.3 277.0 1715.7 277.0 1785.0 L 286.9 1785.0 C 286.9 1715.7 277.3 1689.3 277.3 1620.0 Z" fill="url(#cb-ito-kitkat)" fill-opacity="1"/>
+<path d="M 277.0 1785.0 C 277.0 1883.7 252.6 1921.3 252.6 2020.0 L 262.5 2020.0 C 262.5 1921.3 286.9 1883.7 286.9 1785.0 Z" fill="url(#cb-ito-kitkat)" fill-opacity="1"/>
+<path d="M 121.5 795.0 C 121.5 864.3 277.8 890.7 277.8 960.0 L 286.1 960.0 C 286.1 890.7 129.8 864.3 129.8 795.0 Z" fill="url(#cb-ito-harry)" fill-opacity="1"/>
+<path d="M 277.8 960.0 C 277.8 1029.3 380.6 1055.7 380.6 1125.0 L 388.8 1125.0 C 388.8 1055.7 286.1 1029.3 286.1 960.0 Z" fill="url(#cb-ito-harry)" fill-opacity="1"/>
+<path d="M 334.1 300.0 C 334.1 369.3 406.1 395.7 406.1 465.0 L 413.8 465.0 C 413.8 395.7 341.8 369.3 341.8 300.0 Z" fill="url(#cb-ito-jay)" fill-opacity="1"/>
+<path d="M 406.1 465.0 C 406.1 534.3 392.9 560.7 392.9 630.0 L 400.6 630.0 C 400.6 560.7 413.8 534.3 413.8 465.0 Z" fill="url(#cb-ito-jay)" fill-opacity="1"/>
+<path d="M 392.9 960.0 C 392.9 1029.3 370.1 1055.7 370.1 1125.0 L 377.9 1125.0 C 377.9 1055.7 400.6 1029.3 400.6 960.0 Z" fill="url(#cb-ito-jay)" fill-opacity="1"/>
+<path d="M 370.1 1125.0 C 370.1 1194.3 128.1 1220.7 128.1 1290.0 L 135.8 1290.0 C 135.8 1220.7 377.9 1194.3 377.9 1125.0 Z" fill="url(#cb-ito-jay)" fill-opacity="1"/>
+<path d="M 128.1 1290.0 C 128.1 1359.3 366.7 1385.7 366.7 1455.0 L 374.4 1455.0 C 374.4 1385.7 135.8 1359.3 135.8 1290.0 Z" fill="url(#cb-ito-jay)" fill-opacity="1"/>
+<path d="M 366.7 1455.0 C 366.7 1524.3 406.1 1550.7 406.1 1620.0 L 413.8 1620.0 C 413.8 1550.7 374.4 1524.3 374.4 1455.0 Z" fill="url(#cb-ito-jay)" fill-opacity="1"/>
+<path d="M 406.1 1620.0 C 406.1 1689.3 392.9 1715.7 392.9 1785.0 L 400.6 1785.0 C 400.6 1715.7 413.8 1689.3 413.8 1620.0 Z" fill="url(#cb-ito-jay)" fill-opacity="1"/>
+<path d="M 392.9 1785.0 C 392.9 1883.7 265.2 1921.3 265.2 2020.0 L 272.9 2020.0 C 272.9 1921.3 400.6 1883.7 400.6 1785.0 Z" fill="url(#cb-ito-jay)" fill-opacity="1"/>
+<text x="309.9" y="103" font-size="24.0" font-weight="700" text-anchor="middle" fill="#1b57c4">Tim</text>
+<text x="291.8" y="61" font-size="20.8" font-weight="700" text-anchor="middle" fill="#6e9078">Dad</text>
+<text x="326.4" y="138" font-size="18.0" font-weight="700" text-anchor="middle" fill="#9c6552">Kit Kat</text>
+<text x="338.0" y="57" font-size="15.9" font-weight="700" text-anchor="middle" fill="#6f8f96">Jay</text>
+<line x1="309.9" y1="110" x2="309.9" y2="286.0" stroke="#1b57c4" stroke-width="1" opacity="0.28"/>
+<line x1="291.8" y1="68" x2="291.8" y2="286.0" stroke="#6e9078" stroke-width="1" opacity="0.28"/>
+<line x1="326.4" y1="145" x2="326.4" y2="286.0" stroke="#9c6552" stroke-width="1" opacity="0.28"/>
+<line x1="338.0" y1="64" x2="338.0" y2="286.0" stroke="#6f8f96" stroke-width="1" opacity="0.28"/>
+<text x="60" y="2192.0" font-size="13" font-weight="700" letter-spacing="1.1" fill="#9a9086">LANES — label size follows strand width, symbol = identity, hue = Okabe–Ito</text>
+<rect x="60" y="2217" width="18" height="19" rx="2" fill="url(#cb-ito-tim)" fill-opacity="1"/>
+<text x="84" y="2227" font-size="24.0" font-weight="600" fill="#2b2622">Tim</text>
+<rect x="146" y="2217" width="16" height="19" rx="2" fill="url(#cb-ito-mary)" fill-opacity="1"/>
+<text x="168" y="2226" font-size="23.2" font-weight="600" fill="#2b2622">Mary</text>
+<rect x="242" y="2216" width="13" height="17" rx="2" fill="url(#cb-ito-dad)" fill-opacity="1"/>
+<text x="261" y="2224" font-size="20.8" font-weight="600" fill="#2b2622">Dad</text>
+<rect x="318" y="2215" width="11" height="15" rx="2" fill="url(#cb-ito-kitkat)" fill-opacity="1"/>
+<text x="334" y="2222" font-size="18.0" font-weight="600" fill="#2b2622">Kit Kat</text>
+<rect x="427" y="2214" width="11" height="14" rx="2" fill="url(#cb-ito-charlotte)" fill-opacity="1"/>
+<text x="442" y="2221" font-size="17.0" font-weight="600" fill="#2b2622">Charlotte</text>
+<rect x="549" y="2214" width="11" height="13" rx="2" fill="url(#cb-ito-harry)" fill-opacity="1"/>
+<text x="563" y="2221" font-size="16.4" font-weight="600" fill="#2b2622">Harry</text>
+<rect x="631" y="2214" width="11" height="13" rx="2" fill="url(#cb-ito-jay)" fill-opacity="1"/>
+<text x="645" y="2220" font-size="15.9" font-weight="600" fill="#2b2622">Jay</text>
+<text x="60" y="2258" font-size="14" font-style="italic" fill="#8b8377">Hatched lane = off-page.</text>
+<g class="beat-rows">
+<rect class="rowmark" id="itochart-01" data-beat="01" x="0" y="222" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-02" data-beat="02" x="0" y="387" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-03" data-beat="03" x="0" y="552" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-04" data-beat="04" x="0" y="717" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-05" data-beat="05" x="0" y="882" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-06" data-beat="06" x="0" y="1047" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-07" data-beat="07" x="0" y="1212" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-08" data-beat="08" x="0" y="1377" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-09" data-beat="09" x="0" y="1542" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-10" data-beat="10" x="0" y="1707" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-11" data-beat="11" x="0" y="1942" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<a class="beat-link" href="#beat-01"><rect class="hit" x="0" y="222" width="1010" height="156" fill="transparent"/><title>THE 21st BIRTHDAY</title></a>
+<a class="beat-link" href="#beat-02"><rect class="hit" x="0" y="387" width="1010" height="156" fill="transparent"/><title>THE CORNWALL SUMMER</title></a>
+<a class="beat-link" href="#beat-03"><rect class="hit" x="0" y="552" width="1010" height="156" fill="transparent"/><title>THE BLIND DINNER</title></a>
+<a class="beat-link" href="#beat-04"><rect class="hit" x="0" y="717" width="1010" height="156" fill="transparent"/><title>HARRY'S PLAY</title></a>
+<a class="beat-link" href="#beat-05"><rect class="hit" x="0" y="882" width="1010" height="156" fill="transparent"/><title>THE EXHIBITION</title></a>
+<a class="beat-link" href="#beat-06"><rect class="hit" x="0" y="1047" width="1010" height="156" fill="transparent"/><title>THE WET WEDDING</title></a>
+<a class="beat-link" href="#beat-07"><rect class="hit" x="0" y="1212" width="1010" height="156" fill="transparent"/><title>THE CRASH</title></a>
+<a class="beat-link" href="#beat-08"><rect class="hit" x="0" y="1377" width="1010" height="156" fill="transparent"/><title>THE FIRST CHILD</title></a>
+<a class="beat-link" href="#beat-09"><rect class="hit" x="0" y="1542" width="1010" height="156" fill="transparent"/><title>THE LAST TRIP</title></a>
+<a class="beat-link" href="#beat-10"><rect class="hit" x="0" y="1707" width="1010" height="156" fill="transparent"/><title>THE THIRD CHILD</title></a>
+<a class="beat-link" href="#beat-11"><rect class="hit" x="0" y="1942" width="1010" height="156" fill="transparent"/><title>THE ORDINARY DAY</title></a>
+</g>
+<line x1="60" y1="2288.4" x2="950" y2="2288.4" stroke="#ded7cb"/>
+<text x="60" y="2322.4" font-family="Georgia, serif" font-size="31" fill="#22201d">About Time (2013) — the braid</text>
+<text x="60" y="2348.4" font-size="15.5" fill="#6f675c">11 beats, 7 lanes, 123 minutes. Time runs down the page.</text>
+<text x="60" y="2374.4" font-size="14.5" font-style="italic" fill="#9a9086">Row spacing widens before the coda — time passes there.</text>
+<text x="60" y="2400.4" font-size="14.5" font-style="italic" fill="#9a9086">Each beat names the rubric category its shape belongs to.</text>
+<text x="60" y="2426.4" font-size="14.5" font-style="italic" fill="#9a9086">Scored 27/30 on the rubric — a wistful 27; the rubric cannot hear the jokes</text>
+<text x="60" y="2452.4" font-size="14.5" font-style="italic" fill="#9a9086">Ito colour-blind mode: each strand carries its own symbol and an Okabe–Ito hue; the darker the ribbon, the heavier the character.</text>
+</svg>

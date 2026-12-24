@@ -1,0 +1,485 @@
+{
+ "H": 2644,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "alan": [
+    "Alan",
+    26,
+    "#6e9078"
+   ],
+   "claire": [
+    "Claire",
+    14,
+    "#8d7fa8"
+   ],
+   "julian": [
+    "Julian",
+    20,
+    "#9c6552"
+   ],
+   "sophie": [
+    "Sophie",
+    30,
+    "#d0316a"
+   ],
+   "tyler": [
+    "Tyler",
+    33,
+    "#1b57c4"
+   ],
+   "wendy": [
+    "Wendy",
+    18,
+    "#b09a4e"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE RULES",
+    "cap": [
+     "Tyler shoots ads, chases women, keeps rules",
+     "with Wendy he won't stay the night"
+    ],
+    "cap_extra": [
+     [
+      "▸ THE CODE — friendship is the only thing that",
+      "lasts"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [
+     "tyler",
+     "wendy"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "tyler",
+       "wendy"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–8 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE BOOKSTORE",
+    "cap": [
+     "in a shop, Tyler talks to a woman browsing",
+     "an altercation cuts the conversation short"
+    ],
+    "cap_extra": [
+     "▸ THE MEETING — a stranger and his book",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "sophie"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "tyler",
+       "sophie"
+      ]
+     ]
+    ],
+    "loc": "≈ 8–13 min",
+    "stubs": []
+   },
+   {
+    "beat": "ALAN'S BREAKUP",
+    "cap": [
+     "Alan's three-year run with Claire is over",
+     "Tyler has him move onto his sofa"
+    ],
+    "cap_extra": [
+     "▸ THE FRIEND — heartbreak lands on the couch",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "alan",
+     "claire"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "tyler",
+       "alan"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "claire"
+      ]
+     ]
+    ],
+    "loc": "≈ 13–22 min",
+    "stubs": [
+     [
+      "claire",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE GALLERY",
+    "cap": [
+     "the shoot is at a gallery where Sophie hangs",
+     "art",
+     "Julian breezes in and calls her his girlfriend"
+    ],
+    "cap_extra": [
+     "▸ THE RIVAL — Julian names her his own",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "julian"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "tyler",
+       "sophie"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "julian"
+      ]
+     ]
+    ],
+    "loc": "≈ 22–30 min",
+    "stubs": []
+   },
+   {
+    "beat": "JULIAN'S PARTY",
+    "cap": [
+     "Tyler tells Sophie he wants her; she says",
+     "she and Julian aren't a couple; they kiss"
+    ],
+    "cap_extra": [
+     "▸ THE KISS — she won't wound Julian",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "tyler",
+       "sophie"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "julian",
+       "alan"
+      ]
+     ]
+    ],
+    "loc": "≈ 30–40 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE MODEL",
+    "cap": [
+     "he takes a model home and cannot perform",
+     "he wakes Alan, ranting about Sophie"
+    ],
+    "cap_extra": [
+     "▸ THE FAILURE — the rules stop working",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "tyler"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "alan"
+      ]
+     ]
+    ],
+    "loc": "≈ 40–47 min",
+    "stubs": []
+   },
+   {
+    "beat": "THREE DAYS",
+    "cap": [
+     "Sophie accepts his apology at her studio",
+     "three days together, mind and body"
+    ],
+    "cap_extra": [
+     "▸ THE TURN — he breaks his own code",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "tyler",
+       "sophie"
+      ]
+     ]
+    ],
+    "loc": "≈ 47–57 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE JEALOUSY",
+    "cap": [
+     "Julian vows to win Sophie back, not knowing",
+     "Tyler follows him and hears her on the phone"
+    ],
+    "cap_extra": [
+     "▸ THE PLAN — Julian doesn't know it's Tyler",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "tyler",
+       "julian"
+      ]
+     ]
+    ],
+    "loc": "≈ 57–66 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE RUPTURE",
+    "cap": [
+     "at their date he accuses her of Julian",
+     "she ends it; Alan and Wendy turn away"
+    ],
+    "cap_extra": [
+     "▸ THE FALL — the rule wins again",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "tyler",
+       "sophie"
+      ]
+     ],
+     [
+      412.6,
+      [
+       "alan"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "wendy"
+      ]
+     ]
+    ],
+    "loc": "≈ 66–75 min",
+    "stubs": []
+   },
+   {
+    "beat": "SIX MONTHS LATER",
+    "cap": [
+     "six months on, Tyler visits Alan's new place",
+     "Wendy is there; Julian plays that night"
+    ],
+    "cap_extra": [
+     "▸ THE GAP — nothing has mended",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "tyler",
+       "alan",
+       "wendy"
+      ]
+     ]
+    ],
+    "loc": "≈ 75–86 min",
+    "stubs": [
+     [
+      "wendy",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE LAST KISS",
+    "cap": [
+     "he tells Julian he was the other guy",
+     "Sophie follows; they kiss one last time"
+    ],
+    "cap_extra": [
+     "▸ THE ENDING — he is too much a risk",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "tyler",
+       "sophie"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "julian"
+      ]
+     ]
+    ],
+    "loc": "≈ 86–96 min",
+    "stubs": [
+     [
+      "sophie",
+      "out",
+      null
+     ],
+     [
+      "julian",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE BAR",
+    "cap": [
+     "Tyler and Alan meet up at the bar",
+     "his outlook on relationships has changed"
+    ],
+    "cap_extra": [
+     "▸ THE CODA — sober, not sentimental",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "tyler",
+       "alan"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "alan": 21.3,
+   "claire": 15.6,
+   "julian": 18.7,
+   "sophie": 22.9,
+   "tyler": 24.0,
+   "wendy": 17.7
+  },
+  "legend_font": {
+   "alan": 21.3,
+   "claire": 15.6,
+   "julian": 18.7,
+   "sophie": 22.9,
+   "tyler": 24.0,
+   "wendy": 17.7
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "tyler",
+   "sophie",
+   "alan",
+   "julian",
+   "wendy",
+   "claire"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "6 Month Rule (2011) — the braid",
+    "title"
+   ],
+   [
+    "12 beats, 6 lanes, 100 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 19/30 on the rubric — a small indie comedy about the rules of not committing",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   1950.0,
+   2185.0
+  ]
+ }
+}

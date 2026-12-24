@@ -1,0 +1,508 @@
+{
+ "H": 2456,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "bea": [
+    "Bea",
+    34,
+    "#1b57c4"
+   ],
+   "ben": [
+    "Ben",
+    32,
+    "#d0316a"
+   ],
+   "claudia": [
+    "Claudia",
+    22,
+    "#b09a4e"
+   ],
+   "halle": [
+    "Halle",
+    22,
+    "#9c6552"
+   ],
+   "jonathan": [
+    "Jonathan",
+    16,
+    "#6f8f96"
+   ],
+   "margaret": [
+    "Margaret",
+    16,
+    "#8d7fa8"
+   ],
+   "pete": [
+    "Pete",
+    24,
+    "#6e9078"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE COFFEE SHOP",
+    "cap": [
+     "Bea and Ben meet and spend the day",
+     "together without meaning to"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — a whole day, no plan",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "bea",
+     "ben"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "bea",
+       "ben"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–12 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE MORNING AFTER",
+    "cap": [
+     "she slips out before he wakes, then",
+     "hears him mock her to his friend"
+    ],
+    "cap_extra": [
+     "▸ MISUNDERSTANDING — the exit sets the wound",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "pete"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "bea"
+      ]
+     ],
+     [
+      403.9,
+      [
+       "ben",
+       "pete"
+      ]
+     ]
+    ],
+    "loc": "≈ 12–22 min",
+    "stubs": []
+   },
+   {
+    "beat": "ONE WEDDING, TWO FAMILIES",
+    "cap": [
+     "six months later they are pulled apart",
+     "and then into the same wedding"
+    ],
+    "cap_extra": [
+     "▸ STRUCTURE — the wedding forces them back",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "halle",
+     "claudia"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "bea",
+       "halle"
+      ]
+     ],
+     [
+      421.6,
+      [
+       "ben",
+       "pete",
+       "claudia"
+      ]
+     ]
+    ],
+    "loc": "≈ 22–32 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE TRIP TO SYDNEY",
+    "cap": [
+     "same flight to Sydney, same house, and",
+     "both of their exes turn up"
+    ],
+    "cap_extra": [
+     "▸ PRESSURE — nowhere to hide from each other",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "margaret",
+     "jonathan"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "bea",
+       "ben"
+      ]
+     ],
+     [
+      305.1,
+      [
+       "pete",
+       "claudia",
+       "halle"
+      ]
+     ],
+     [
+      560.8,
+      [
+       "margaret"
+      ]
+     ],
+     [
+      695.4,
+      [
+       "jonathan"
+      ]
+     ]
+    ],
+    "loc": "≈ 32–45 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE CONSPIRACY",
+    "cap": [
+     "the wedding party conspires to push",
+     "Bea and Ben toward each other"
+    ],
+    "cap_extra": [
+     "▸ BFF — the friends run the plot",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "bea"
+      ]
+     ],
+     [
+      294.6,
+      [
+       "ben"
+      ]
+     ],
+     [
+      479.2,
+      [
+       "pete",
+       "claudia",
+       "halle"
+      ]
+     ]
+    ],
+    "loc": "≈ 45–55 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE DEAL",
+    "cap": [
+     "they agree to fake a relationship for",
+     "her parents and for his ex"
+    ],
+    "cap_extra": [
+     "▸ DEAL — a lie with two beneficiaries",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "bea",
+       "ben"
+      ]
+     ]
+    ],
+    "loc": "≈ 55–62 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE BOAT",
+    "cap": [
+     "the Titanic pose ends in the harbour;",
+     "on the buoy she tells him the truth"
+    ],
+    "cap_extra": [
+     "▸ CHEMISTRY — the fake turns real at sea",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "bea",
+       "ben"
+      ]
+     ],
+     [
+      421.6,
+      [
+       "pete",
+       "claudia",
+       "halle"
+      ]
+     ]
+    ],
+    "loc": "≈ 62–72 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE TRUTH AT LAST",
+    "cap": [
+     "they finally explain that first morning,",
+     "then spend the night together"
+    ],
+    "cap_extra": [
+     "▸ EXPLANATION — the wound finally gets named",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "bea",
+       "ben"
+      ]
+     ]
+    ],
+    "loc": "≈ 72–80 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE MISTAKE",
+    "cap": [
+     "she calls the night a mistake; he",
+     "slips out and the lie falls apart"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — both of them running",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "bea"
+      ]
+     ],
+     [
+      294.6,
+      [
+       "ben"
+      ]
+     ],
+     [
+      479.2,
+      [
+       "pete",
+       "claudia",
+       "halle"
+      ]
+     ]
+    ],
+    "loc": "≈ 80–90 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE CLIFF",
+    "cap": [
+     "Bea sees Margaret kiss Ben and leaves;",
+     "he turns her down and dives in after"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — he jumps in the ocean for her",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "bea"
+      ]
+     ],
+     [
+      244.6,
+      [
+       "ben",
+       "margaret"
+      ]
+     ],
+     [
+      439.7,
+      [
+       "pete",
+       "claudia",
+       "halle"
+      ]
+     ],
+     [
+      695.4,
+      [
+       "jonathan"
+      ]
+     ]
+    ],
+    "loc": "≈ 90–98 min",
+    "stubs": [
+     [
+      "margaret",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE OPERA HOUSE",
+    "cap": [
+     "at the Opera House they admit the night",
+     "was the one thing she didn't regret"
+    ],
+    "cap_extra": [
+     "▸ REUNION — the ruse that turned out real",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "bea",
+       "ben"
+      ]
+     ],
+     [
+      350.0,
+      [
+       "pete",
+       "claudia",
+       "halle"
+      ]
+     ],
+     [
+      664.5,
+      [
+       "jonathan"
+      ]
+     ]
+    ],
+    "loc": "≈ 98–103 min",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "bea": 24.0,
+   "ben": 23.3,
+   "claudia": 19.3,
+   "halle": 19.3,
+   "jonathan": 16.5,
+   "margaret": 16.5,
+   "pete": 20.2
+  },
+  "legend_font": {
+   "bea": 24.0,
+   "ben": 23.3,
+   "claudia": 19.3,
+   "halle": 19.3,
+   "jonathan": 16.5,
+   "margaret": 16.5,
+   "pete": 20.2
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "bea",
+   "ben",
+   "pete",
+   "halle",
+   "claudia",
+   "margaret",
+   "jonathan"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "Anyone But You (2023) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 7 lanes, 103 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 20/30 on the rubric — a fake-dating machine, run at full speed",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

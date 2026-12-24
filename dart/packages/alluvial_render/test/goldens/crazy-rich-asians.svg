@@ -1,0 +1,170 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="1010" height="2456" viewBox="0 0 1010 2456" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d8d2c8"/></pattern></defs>
+<rect width="1010" height="2456" fill="#faf7f2"/>
+<rect x="0" y="210.0" width="1010" height="1900.0" fill="url(#dots)" opacity="0.55"/>
+<line x1="70" y1="300.0" x2="545.0" y2="300.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="300.0" x2="556.0" y2="300.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="465.0" x2="545.0" y2="465.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="465.0" x2="556.0" y2="465.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="630.0" x2="545.0" y2="630.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="630.0" x2="556.0" y2="630.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="795.0" x2="545.0" y2="795.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="795.0" x2="556.0" y2="795.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="960.0" x2="545.0" y2="960.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="960.0" x2="556.0" y2="960.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1125.0" x2="545.0" y2="1125.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1125.0" x2="556.0" y2="1125.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1290.0" x2="545.0" y2="1290.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1290.0" x2="556.0" y2="1290.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1455.0" x2="545.0" y2="1455.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1455.0" x2="556.0" y2="1455.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1620.0" x2="545.0" y2="1620.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1620.0" x2="556.0" y2="1620.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1785.0" x2="545.0" y2="1785.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1785.0" x2="556.0" y2="1785.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="2020.0" x2="545.0" y2="2020.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="2020.0" x2="556.0" y2="2020.0" stroke="#ded7cb" stroke-width="1"/>
+<text x="570.0" y="288.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">FIRST CLASS TO SINGAPORE</text>
+<text x="570.0" y="316.0" font-size="16" fill="#9a9086">≈ 0–10 min</text>
+<text x="570.0" y="346.0" font-size="16.5" font-style="italic" fill="#7d7568">nick admits on the plane that his family is</text>
+<text x="570.0" y="369.0" font-size="16.5" font-style="italic" fill="#7d7568">wealthy; rachel trusts him and boards</text>
+<text x="570.0" y="400.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ SETUP — the secret he has been keeping</text>
+<text x="570.0" y="422.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="422.0" font-size="24.0" font-weight="700" fill="#1b57c4">Rachel</text>
+<text x="749" y="422.0" font-size="23.2" font-weight="700" fill="#d0316a">Nick</text>
+<text x="570.0" y="453.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">PEIK LIN'S HOUSE</text>
+<text x="570.0" y="481.0" font-size="16" fill="#9a9086">≈ 10–22 min</text>
+<text x="570.0" y="511.0" font-size="16.5" font-style="italic" fill="#7d7568">peik lin explains how rich the youngs are</text>
+<text x="570.0" y="534.0" font-size="16.5" font-style="italic" fill="#7d7568">and drives rachel to the family estate</text>
+<text x="570.0" y="565.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ EXPOSITION — the scale of the family fortune</text>
+<text x="570.0" y="587.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="587.0" font-size="18.0" font-weight="700" fill="#b09a4e">Peik Lin</text>
+<text x="749" y="587.0" font-size="15.9" font-weight="700" fill="#6f8f96">others</text>
+<text x="570.0" y="618.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">DINNER AT THE YOUNG ESTATE</text>
+<text x="570.0" y="646.0" font-size="16" fill="#9a9086">≈ 22–35 min</text>
+<text x="570.0" y="676.0" font-size="16.5" font-style="italic" fill="#7d7568">eleanor disapproves and the cousins quiz her;</text>
+<text x="570.0" y="699.0" font-size="16.5" font-style="italic" fill="#7d7568">astrid learns michael is unfaithful</text>
+<text x="570.0" y="730.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE VERDICT — she is not what he needs</text>
+<text x="570.0" y="752.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="752.0" font-size="20.8" font-weight="700" fill="#6e9078">Eleanor</text>
+<text x="750" y="752.0" font-size="19.0" font-weight="700" fill="#9c6552">Astrid</text>
+<text x="833" y="752.0" font-size="17.0" font-weight="700" fill="#8d7fa8">Su Yi</text>
+<text x="570.0" y="783.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE PARTIES</text>
+<text x="570.0" y="811.0" font-size="16" fill="#9a9086">≈ 35–58 min</text>
+<text x="570.0" y="841.0" font-size="16.5" font-style="italic" fill="#7d7568">a dead fish and a hateful note at the</text>
+<text x="570.0" y="864.0" font-size="16.5" font-style="italic" fill="#7d7568">bachelorette; nick tells colin he'll propose</text>
+<text x="570.0" y="895.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ PARALLEL — the women close ranks, the men</text>
+<text x="570.0" y="917.0" font-size="15.5" font-weight="700" fill="#8a6a1f">doubt</text>
+<text x="570.0" y="948.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">DUMPLINGS AND THE RING</text>
+<text x="570.0" y="976.0" font-size="16" fill="#9a9086">≈ 58–72 min</text>
+<text x="570.0" y="1006.0" font-size="16.5" font-style="italic" fill="#7d7568">eleanor says rachel will never be good</text>
+<text x="570.0" y="1029.0" font-size="16.5" font-style="italic" fill="#7d7568">enough; her own ring was made, not given</text>
+<text x="570.0" y="1060.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ WARNING — what marrying in would cost her</text>
+<text x="570.0" y="1113.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE WEDDING</text>
+<text x="570.0" y="1141.0" font-size="16" fill="#9a9086">≈ 72–95 min</text>
+<text x="570.0" y="1171.0" font-size="16.5" font-style="italic" fill="#7d7568">a makeover, then rachel confronts amanda and</text>
+<text x="570.0" y="1194.0" font-size="16.5" font-style="italic" fill="#7d7568">charms the guests; astrid faces michael</text>
+<text x="570.0" y="1225.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ SPECTACLE — rachel holds the room at last</text>
+<text x="570.0" y="1278.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE RECEPTION</text>
+<text x="570.0" y="1306.0" font-size="16" fill="#9a9086">≈ 95–110 min</text>
+<text x="570.0" y="1336.0" font-size="16.5" font-style="italic" fill="#7d7568">a private eye found rachel's father alive</text>
+<text x="570.0" y="1359.0" font-size="16.5" font-style="italic" fill="#7d7568">and her birth a lie; the family strikes</text>
+<text x="570.0" y="1390.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ EXPOSURE — the family strikes at her past</text>
+<text x="570.0" y="1443.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">KERRY ARRIVES</text>
+<text x="570.0" y="1471.0" font-size="16" fill="#9a9086">≈ 110–122 min</text>
+<text x="570.0" y="1501.0" font-size="16.5" font-style="italic" fill="#7d7568">nick flies rachel's mother in and tells the</text>
+<text x="570.0" y="1524.0" font-size="16.5" font-style="italic" fill="#7d7568">truth; rachel refuses his proposal</text>
+<text x="570.0" y="1555.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ GESTURE — he gives up his family, and she</text>
+<text x="570.0" y="1577.0" font-size="15.5" font-weight="700" fill="#8a6a1f">says no</text>
+<text x="570.0" y="1608.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">ASTRID LEAVES MICHAEL</text>
+<text x="570.0" y="1636.0" font-size="16" fill="#9a9086">≈ 118–128 min</text>
+<text x="570.0" y="1666.0" font-size="16.5" font-style="italic" fill="#7d7568">astrid moves out with cassian and names</text>
+<text x="570.0" y="1689.0" font-size="16.5" font-style="italic" fill="#7d7568">his insecurity as the cause</text>
+<text x="570.0" y="1720.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BREAKUP — the other marriage ends</text>
+<text x="570.0" y="1773.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">MAHJONG WITH ELEANOR</text>
+<text x="570.0" y="1801.0" font-size="16" fill="#9a9086">≈ 125–138 min</text>
+<text x="570.0" y="1831.0" font-size="16.5" font-style="italic" fill="#7d7568">rachel hands eleanor the winning mahjong</text>
+<text x="570.0" y="1854.0" font-size="16.5" font-style="italic" fill="#7d7568">tile, proving she could have kept it</text>
+<text x="570.0" y="1885.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ GESTURE — game theory used as an act of love</text>
+<text x="570.0" y="2008.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE ENGAGEMENT</text>
+<text x="570.0" y="2036.0" font-size="16" fill="#9a9086">the coda</text>
+<text x="570.0" y="2066.0" font-size="16.5" font-style="italic" fill="#7d7568">nick proposes with his mother's ring; eleanor</text>
+<text x="570.0" y="2089.0" font-size="16.5" font-style="italic" fill="#7d7568">nods from across the room</text>
+<text x="570.0" y="2120.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ RESOLUTION — approval, on her own terms</text>
+<path d="M 295.1 300.0 C 295.1 369.3 100.4 395.7 100.4 465.0 L 118.0 465.0 C 118.0 395.7 312.7 369.3 312.7 300.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 100.4 465.0 C 100.4 534.3 97.1 560.7 97.1 630.0 L 114.7 630.0 C 114.7 560.7 118.0 534.3 118.0 465.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 97.1 630.0 C 97.1 699.3 94.6 725.7 94.6 795.0 L 112.2 795.0 C 112.2 725.7 114.7 699.3 114.7 630.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 94.6 795.0 C 94.6 864.3 97.1 890.7 97.1 960.0 L 114.7 960.0 C 114.7 890.7 112.2 864.3 112.2 795.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 97.1 960.0 C 97.1 1029.3 97.1 1055.7 97.1 1125.0 L 114.7 1125.0 C 114.7 1055.7 114.7 1029.3 114.7 960.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 97.1 1125.0 C 97.1 1194.3 97.1 1220.7 97.1 1290.0 L 114.7 1290.0 C 114.7 1220.7 114.7 1194.3 114.7 1125.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 97.1 1290.0 C 97.1 1359.3 283.5 1385.7 283.5 1455.0 L 301.1 1455.0 C 301.1 1385.7 114.7 1359.3 114.7 1290.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 296.7 1785.0 C 296.7 1883.7 97.1 1921.3 97.1 2020.0 L 114.7 2020.0 C 114.7 1921.3 314.3 1883.7 314.3 1785.0 Z" fill="#1b57c4" fill-opacity="0.82"/>
+<path d="M 117.4 630.0 C 117.4 699.3 366.7 725.7 366.7 795.0 L 383.2 795.0 C 383.2 725.7 133.9 699.3 133.9 630.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 366.7 795.0 C 366.7 864.3 117.4 890.7 117.4 960.0 L 133.9 960.0 C 133.9 890.7 383.2 864.3 383.2 795.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 117.4 960.0 C 117.4 1029.3 117.4 1055.7 117.4 1125.0 L 133.9 1125.0 C 133.9 1055.7 133.9 1029.3 133.9 960.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 117.4 1125.0 C 117.4 1194.3 117.4 1220.7 117.4 1290.0 L 133.9 1290.0 C 133.9 1220.7 133.9 1194.3 133.9 1125.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 117.4 1290.0 C 117.4 1359.3 303.9 1385.7 303.9 1455.0 L 320.4 1455.0 C 320.4 1385.7 133.9 1359.3 133.9 1290.0 Z" fill="#d0316a" fill-opacity="0.82"/>
+<path d="M 237.9 960.0 C 237.9 1029.3 284.5 1055.7 284.5 1125.0 L 297.7 1125.0 C 297.7 1055.7 251.1 1029.3 251.1 960.0 Z" fill="#6e9078" fill-opacity="0.82"/>
+<path d="M 284.5 1125.0 C 284.5 1194.3 250.4 1220.7 250.4 1290.0 L 263.6 1290.0 C 263.6 1220.7 297.7 1194.3 297.7 1125.0 Z" fill="#6e9078" fill-opacity="0.82"/>
+<path d="M 317.1 1785.0 C 317.1 1883.7 301.7 1921.3 301.7 2020.0 L 314.9 2020.0 C 314.9 1921.3 330.3 1883.7 330.3 1785.0 Z" fill="#6e9078" fill-opacity="0.82"/>
+<path d="M 368.8 630.0 C 368.8 699.3 114.9 725.7 114.9 795.0 L 125.9 795.0 C 125.9 725.7 379.8 699.3 379.8 630.0 Z" fill="#9c6552" fill-opacity="0.82"/>
+<path d="M 329.1 960.0 C 329.1 1029.3 300.4 1055.7 300.4 1125.0 L 309.2 1125.0 C 309.2 1055.7 337.9 1029.3 337.9 960.0 Z" fill="#8d7fa8" fill-opacity="0.82"/>
+<path d="M 300.4 1125.0 C 300.4 1194.3 266.3 1220.7 266.3 1290.0 L 275.1 1290.0 C 275.1 1220.7 309.2 1194.3 309.2 1125.0 Z" fill="#8d7fa8" fill-opacity="0.82"/>
+<path d="M 346.0 465.0 C 346.0 534.3 382.5 560.7 382.5 630.0 L 390.2 630.0 C 390.2 560.7 353.7 534.3 353.7 465.0 Z" fill="#6f8f96" fill-opacity="0.82"/>
+<path d="M 382.5 630.0 C 382.5 699.3 128.7 725.7 128.7 795.0 L 136.4 795.0 C 136.4 725.7 390.2 699.3 390.2 630.0 Z" fill="#6f8f96" fill-opacity="0.82"/>
+<path d="M 128.7 795.0 C 128.7 864.3 418.7 890.7 418.7 960.0 L 426.4 960.0 C 426.4 890.7 136.4 864.3 136.4 795.0 Z" fill="#6f8f96" fill-opacity="0.82"/>
+<path d="M 418.7 960.0 C 418.7 1029.3 407.2 1055.7 407.2 1125.0 L 414.9 1125.0 C 414.9 1055.7 426.4 1029.3 426.4 960.0 Z" fill="#6f8f96" fill-opacity="0.82"/>
+<path d="M 407.2 1125.0 C 407.2 1194.3 406.1 1220.7 406.1 1290.0 L 413.8 1290.0 C 413.8 1220.7 414.9 1194.3 414.9 1125.0 Z" fill="#6f8f96" fill-opacity="0.82"/>
+<path d="M 406.1 1290.0 C 406.1 1359.3 335.8 1385.7 335.8 1455.0 L 343.5 1455.0 C 343.5 1385.7 413.8 1359.3 413.8 1290.0 Z" fill="#6f8f96" fill-opacity="0.82"/>
+<path d="M 335.8 1455.0 C 335.8 1524.3 316.5 1550.7 316.5 1620.0 L 324.2 1620.0 C 324.2 1550.7 343.5 1524.3 343.5 1455.0 Z" fill="#6f8f96" fill-opacity="0.82"/>
+<text x="303.9" y="63" font-size="24.0" font-weight="700" text-anchor="middle" fill="#1b57c4">Rachel</text>
+<text x="323.7" y="103" font-size="23.2" font-weight="700" text-anchor="middle" fill="#d0316a">Nick</text>
+<line x1="303.9" y1="70" x2="303.9" y2="286.0" stroke="#1b57c4" stroke-width="1" opacity="0.28"/>
+<line x1="323.7" y1="110" x2="323.7" y2="286.0" stroke="#d0316a" stroke-width="1" opacity="0.28"/>
+<text x="60" y="2192.0" font-size="13" font-weight="700" letter-spacing="1.1" fill="#9a9086">LANES — label size follows strand width</text>
+<rect x="60" y="2219" width="18" height="15" rx="2" fill="#1b57c4" fill-opacity="0.85"/>
+<text x="84" y="2227" font-size="24.0" font-weight="600" fill="#2b2622">Rachel</text>
+<rect x="187" y="2219" width="16" height="14" rx="2" fill="#d0316a" fill-opacity="0.85"/>
+<text x="209" y="2226" font-size="23.2" font-weight="600" fill="#2b2622">Nick</text>
+<rect x="283" y="2218" width="13" height="13" rx="2" fill="#6e9078" fill-opacity="0.85"/>
+<text x="302" y="2224" font-size="20.8" font-weight="600" fill="#2b2622">Eleanor</text>
+<rect x="405" y="2217" width="11" height="12" rx="2" fill="#9c6552" fill-opacity="0.85"/>
+<text x="422" y="2223" font-size="19.0" font-weight="600" fill="#2b2622">Astrid</text>
+<rect x="508" y="2217" width="10" height="11" rx="2" fill="#b09a4e" fill-opacity="0.85"/>
+<text x="524" y="2222" font-size="18.0" font-weight="600" fill="#2b2622">Peik Lin</text>
+<rect x="627" y="2216" width="9" height="11" rx="2" fill="#8d7fa8" fill-opacity="0.85"/>
+<text x="642" y="2221" font-size="17.0" font-weight="600" fill="#2b2622">Su Yi</text>
+<rect x="711" y="2215" width="8" height="10" rx="2" fill="#6f8f96" fill-opacity="0.85"/>
+<text x="725" y="2220" font-size="15.9" font-weight="600" fill="#2b2622">others</text>
+<text x="60" y="2258" font-size="14" font-style="italic" fill="#8b8377">Hatched lane = off-page. “the mahjong tile” is a thing, not a person.</text>
+<g class="beat-rows">
+<rect class="rowmark" id="chart-01" data-beat="01" x="0" y="222" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-02" data-beat="02" x="0" y="387" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-03" data-beat="03" x="0" y="552" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-04" data-beat="04" x="0" y="717" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-05" data-beat="05" x="0" y="882" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-06" data-beat="06" x="0" y="1047" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-07" data-beat="07" x="0" y="1212" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-08" data-beat="08" x="0" y="1377" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-09" data-beat="09" x="0" y="1542" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-10" data-beat="10" x="0" y="1707" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="chart-11" data-beat="11" x="0" y="1942" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<a class="beat-link" href="#beat-01"><rect class="hit" x="0" y="222" width="1010" height="156" fill="transparent"/><title>FIRST CLASS TO SINGAPORE</title></a>
+<a class="beat-link" href="#beat-02"><rect class="hit" x="0" y="387" width="1010" height="156" fill="transparent"/><title>PEIK LIN'S HOUSE</title></a>
+<a class="beat-link" href="#beat-03"><rect class="hit" x="0" y="552" width="1010" height="156" fill="transparent"/><title>DINNER AT THE YOUNG ESTATE</title></a>
+<a class="beat-link" href="#beat-04"><rect class="hit" x="0" y="717" width="1010" height="156" fill="transparent"/><title>THE PARTIES</title></a>
+<a class="beat-link" href="#beat-05"><rect class="hit" x="0" y="882" width="1010" height="156" fill="transparent"/><title>DUMPLINGS AND THE RING</title></a>
+<a class="beat-link" href="#beat-06"><rect class="hit" x="0" y="1047" width="1010" height="156" fill="transparent"/><title>THE WEDDING</title></a>
+<a class="beat-link" href="#beat-07"><rect class="hit" x="0" y="1212" width="1010" height="156" fill="transparent"/><title>THE RECEPTION</title></a>
+<a class="beat-link" href="#beat-08"><rect class="hit" x="0" y="1377" width="1010" height="156" fill="transparent"/><title>KERRY ARRIVES</title></a>
+<a class="beat-link" href="#beat-09"><rect class="hit" x="0" y="1542" width="1010" height="156" fill="transparent"/><title>ASTRID LEAVES MICHAEL</title></a>
+<a class="beat-link" href="#beat-10"><rect class="hit" x="0" y="1707" width="1010" height="156" fill="transparent"/><title>MAHJONG WITH ELEANOR</title></a>
+<a class="beat-link" href="#beat-11"><rect class="hit" x="0" y="1942" width="1010" height="156" fill="transparent"/><title>THE ENGAGEMENT</title></a>
+</g>
+<line x1="60" y1="2288.4" x2="950" y2="2288.4" stroke="#ded7cb"/>
+<text x="60" y="2322.4" font-family="Georgia, serif" font-size="31" fill="#22201d">Crazy Rich Asians (2018) — the braid</text>
+<text x="60" y="2348.4" font-size="15.5" fill="#6f675c">11 beats, 7 lanes, 147 minutes. Time runs down the page.</text>
+<text x="60" y="2374.4" font-size="14.5" font-style="italic" fill="#9a9086">Row spacing widens before the coda — time passes there.</text>
+<text x="60" y="2400.4" font-size="14.5" font-style="italic" fill="#9a9086">Each beat names the rubric category its shape belongs to.</text>
+<text x="60" y="2426.4" font-size="14.5" font-style="italic" fill="#9a9086">Scored 25/30 on the rubric — chemistry, the bff lane and the mahjong gesture carry it</text>
+</svg>

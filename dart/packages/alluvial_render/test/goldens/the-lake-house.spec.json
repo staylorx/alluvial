@@ -1,0 +1,412 @@
+{
+ "H": 2456,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "alex": [
+    "Alex",
+    32,
+    "#d0316a"
+   ],
+   "kate": [
+    "Kate",
+    34,
+    "#1b57c4"
+   ],
+   "morgan": [
+    "Morgan",
+    24,
+    "#6e9078"
+   ],
+   "simon": [
+    "Simon",
+    18,
+    "#9c6552"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE LETTER IN THE MAILBOX",
+    "cap": [
+     "kate leaves a note in 2006; two years",
+     "earlier, alex finds it and writes back"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — the mailbox introduces them",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "kate",
+     "alex"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "kate"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "alex"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–12 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE PAWPRINTS",
+    "cap": [
+     "alex's dog runs through the wet paint and",
+     "leaves the marks kate's note described"
+    ],
+    "cap_extra": [
+     "▸ STRUCTURE — the house makes the letter true",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "alex"
+      ]
+     ]
+    ],
+    "loc": "≈ 12–20 min",
+    "stubs": []
+   },
+   {
+    "beat": "VALENTINE'S DAY",
+    "cap": [
+     "kate fails to save a stranger struck",
+     "by a car in daley plaza"
+    ],
+    "cap_extra": [
+     "▸ STRUCTURE — a death the film will return to",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "kate"
+      ]
+     ]
+    ],
+    "loc": "≈ 20–30 min",
+    "stubs": []
+   },
+   {
+    "beat": "TWO YEARS APART",
+    "cap": [
+     "the letters cross two years in a day;",
+     "they work out they live in different ones"
+    ],
+    "cap_extra": [
+     "▸ CHEMISTRY — a courtship at the speed of post",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kate"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "alex"
+      ]
+     ]
+    ],
+    "loc": "≈ 30–45 min",
+    "stubs": []
+   },
+   {
+    "beat": "PERSUASION",
+    "cap": [
+     "kate asks alex to find the austen novel",
+     "she left behind at the train station"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — a book carried across two years",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kate"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "alex"
+      ]
+     ]
+    ],
+    "loc": "≈ 45–55 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE ARCHITECTURE WALK",
+    "cap": [
+     "alex maps the chicago buildings he loves;",
+     "kate walks the route two years later"
+    ],
+    "cap_extra": [
+     "▸ CHEMISTRY — a date assembled out of letters",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kate"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "alex"
+      ]
+     ]
+    ],
+    "loc": "≈ 55–68 min",
+    "stubs": []
+   },
+   {
+    "beat": "ALEX'S FATHER",
+    "cap": [
+     "alex's architect father simon is dying,",
+     "while alex restores the lake house"
+    ],
+    "cap_extra": [
+     "▸ STRUCTURE — the family strand the film keeps",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "simon"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "alex",
+       "simon"
+      ]
+     ]
+    ],
+    "loc": "≈ 55–70 min",
+    "stubs": [
+     [
+      "simon",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE BIRTHDAY PARTY",
+    "cap": [
+     "at kate's party, thrown by morgan, alex",
+     "kisses her and says nothing of the letters"
+    ],
+    "cap_extra": [
+     "▸ STRUCTURE — the one night the two years touch",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "morgan"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "kate",
+       "morgan"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "alex"
+      ]
+     ]
+    ],
+    "loc": "≈ 70–80 min",
+    "stubs": [
+     [
+      "morgan",
+      "out",
+      null
+     ]
+    ]
+   },
+   {
+    "beat": "THE MAN SHE SAW",
+    "cap": [
+     "kate realizes the man who died in the",
+     "road was alex, coming to meet her"
+    ],
+    "cap_extra": [
+     "▸ STRUCTURE — she learns what the letters cost",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "kate"
+      ]
+     ]
+    ],
+    "loc": "≈ 80–88 min",
+    "stubs": []
+   },
+   {
+    "beat": "DON'T COME",
+    "cap": [
+     "kate writes to stop alex crossing the",
+     "road; he obeys and waits two years"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — obeying a letter that saves him",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kate"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "alex"
+      ]
+     ]
+    ],
+    "loc": "≈ 88–94 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE LAKE HOUSE, AGAIN",
+    "cap": [
+     "kate comes back to the lake house and",
+     "alex is there, waiting in her own year"
+    ],
+    "cap_extra": [
+     "▸ STRUCTURE — the two timelines finally meet",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "kate",
+       "alex"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "alex": 23.3,
+   "kate": 24.0,
+   "morgan": 20.2,
+   "simon": 17.5
+  },
+  "legend_font": {
+   "alex": 23.3,
+   "kate": 24.0,
+   "morgan": 20.2,
+   "simon": 17.5
+  },
+  "legend_note": "Hatched lane = off-page. “the mailbox” is a thing, not a person.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "kate",
+   "alex",
+   "morgan",
+   "simon"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "The Lake House (2006) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 4 lanes, 99 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 19/30 on the rubric — two letters, one mailbox: the leads share a year only at the end",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

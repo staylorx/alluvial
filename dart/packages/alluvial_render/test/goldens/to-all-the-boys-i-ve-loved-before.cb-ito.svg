@@ -1,0 +1,212 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="1010" height="2669" viewBox="0 0 1010 2669" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="dots-ito" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d8d2c8"/></pattern>
+<pattern id="cb-ito-lara-jean" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#E69F00" fill-opacity="0.95"/>
+</pattern>
+<pattern id="cb-ito-peter" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#56B4E9" fill-opacity="0.867"/>
+<path d="M0,9 L9,0" fill="none" stroke="#3f7c9e" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-kitty" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#009E73" fill-opacity="0.783"/>
+<path d="M0,0 L9,9" fill="none" stroke="#076e52" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-margot" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#F0E442" fill-opacity="0.7"/>
+<path d="M4.5,4.5 m-1.7,0 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0" fill="none" stroke="#a39b32" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-josh" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#0072B2" fill-opacity="0.617"/>
+<path d="M4.5,1 V8 M1,4.5 H8" fill="none" stroke="#07517b" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-gen" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#D55E00" fill-opacity="0.533"/>
+<path d="M1,1 L8,8 M8,1 L1,8" fill="none" stroke="#914407" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-chris" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#CC79A7" fill-opacity="0.45"/>
+<path d="M4.5,1 V8" fill="none" stroke="#8c5674" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+</defs>
+<rect width="1010" height="2669" fill="#faf7f2"/>
+<rect x="0" y="210.0" width="1010" height="2065.0" fill="url(#dots-ito)" opacity="0.55"/>
+<line x1="70" y1="300.0" x2="545.0" y2="300.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="300.0" x2="556.0" y2="300.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="465.0" x2="545.0" y2="465.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="465.0" x2="556.0" y2="465.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="630.0" x2="545.0" y2="630.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="630.0" x2="556.0" y2="630.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="795.0" x2="545.0" y2="795.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="795.0" x2="556.0" y2="795.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="960.0" x2="545.0" y2="960.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="960.0" x2="556.0" y2="960.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1125.0" x2="545.0" y2="1125.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1125.0" x2="556.0" y2="1125.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1290.0" x2="545.0" y2="1290.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1290.0" x2="556.0" y2="1290.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1455.0" x2="545.0" y2="1455.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1455.0" x2="556.0" y2="1455.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1620.0" x2="545.0" y2="1620.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1620.0" x2="556.0" y2="1620.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1785.0" x2="545.0" y2="1785.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1785.0" x2="556.0" y2="1785.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1950.0" x2="545.0" y2="1950.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1950.0" x2="556.0" y2="1950.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="2185.0" x2="545.0" y2="2185.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="2185.0" x2="556.0" y2="2185.0" stroke="#ded7cb" stroke-width="1"/>
+<text x="570.0" y="288.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE HATBOX</text>
+<text x="570.0" y="316.0" font-size="16" fill="#9a9086">≈ 0–8 min</text>
+<text x="570.0" y="346.0" font-size="16.5" font-style="italic" fill="#7d7568">Lara Jean writes five letters and hides</text>
+<text x="570.0" y="369.0" font-size="16.5" font-style="italic" fill="#7d7568">them; Margot ends things with Josh</text>
+<text x="570.0" y="400.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ SET-UP — the letters are written before the</text>
+<text x="570.0" y="422.0" font-size="15.5" font-weight="700" fill="#8a6a1f">story</text>
+<text x="570.0" y="444.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="444.0" font-size="24.0" font-weight="700" fill="#1b57c4">Lara Jean</text>
+<text x="794" y="444.0" font-size="19.3" font-weight="700" fill="#6e9078">Kitty</text>
+<text x="866" y="444.0" font-size="18.4" font-weight="700" fill="#9c6552">Margot</text>
+<text x="946" y="444.0" font-size="17.5" font-weight="700" fill="#b09a4e">Josh</text>
+<text x="570.0" y="453.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">KITTY MAILS THE LETTERS</text>
+<text x="570.0" y="481.0" font-size="16" fill="#9a9086">≈ 8–13 min</text>
+<text x="570.0" y="511.0" font-size="16.5" font-style="italic" fill="#7d7568">Kitty finds the hatbox and mails all five</text>
+<text x="570.0" y="534.0" font-size="16.5" font-style="italic" fill="#7d7568">letters before Lara Jean wakes up</text>
+<text x="570.0" y="565.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ INCITING EVENT — the secret goes in the post</text>
+<text x="570.0" y="618.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE LETTERS ARRIVE</text>
+<text x="570.0" y="646.0" font-size="16" fill="#9a9086">≈ 13–22 min</text>
+<text x="570.0" y="676.0" font-size="16.5" font-style="italic" fill="#7d7568">Peter confronts her with his letter; she</text>
+<text x="570.0" y="699.0" font-size="16.5" font-style="italic" fill="#7d7568">faints, then kisses him to dodge Josh</text>
+<text x="570.0" y="730.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ MEET-CUTE — a panic kiss, staged for an</text>
+<text x="570.0" y="752.0" font-size="15.5" font-weight="700" fill="#8a6a1f">audience</text>
+<text x="570.0" y="774.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="774.0" font-size="23.3" font-weight="700" fill="#d0316a">Peter</text>
+<text x="570.0" y="783.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE DINER AND THE CONTRACT</text>
+<text x="570.0" y="811.0" font-size="16" fill="#9a9086">≈ 22–30 min</text>
+<text x="570.0" y="841.0" font-size="16.5" font-style="italic" fill="#7d7568">Peter follows her to the diner and proposes</text>
+<text x="570.0" y="864.0" font-size="16.5" font-style="italic" fill="#7d7568">fake dating; they write the rules down</text>
+<text x="570.0" y="895.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE DEAL — an arrangement with written terms</text>
+<text x="570.0" y="948.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">PLAYING THE COUPLE</text>
+<text x="570.0" y="976.0" font-size="16" fill="#9a9086">≈ 30–45 min</text>
+<text x="570.0" y="1006.0" font-size="16.5" font-style="italic" fill="#7d7568">months of staged dates convince the school</text>
+<text x="570.0" y="1029.0" font-size="16.5" font-style="italic" fill="#7d7568">and both families; it starts to feel real</text>
+<text x="570.0" y="1060.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CHEMISTRY — the performance gets too good</text>
+<text x="570.0" y="1082.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="1082.0" font-size="15.4" font-weight="700" fill="#6f8f96">Chris</text>
+<text x="570.0" y="1113.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">GEN WANTS HIM BACK</text>
+<text x="570.0" y="1141.0" font-size="16" fill="#9a9086">≈ 45–55 min</text>
+<text x="570.0" y="1171.0" font-size="16.5" font-style="italic" fill="#7d7568">Gen tells Peter she wants him back and he</text>
+<text x="570.0" y="1194.0" font-size="16.5" font-style="italic" fill="#7d7568">stalls; the pair admit they are friends now</text>
+<text x="570.0" y="1225.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BFF — the act turns into an actual friendship</text>
+<text x="570.0" y="1247.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="1247.0" font-size="17.0" font-weight="700" fill="#8d7fa8">Gen</text>
+<text x="570.0" y="1278.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE SKI TRIP HOT TUB</text>
+<text x="570.0" y="1306.0" font-size="16" fill="#9a9086">≈ 55–70 min</text>
+<text x="570.0" y="1336.0" font-size="16.5" font-style="italic" fill="#7d7568">on the school ski trip Peter says he has</text>
+<text x="570.0" y="1359.0" font-size="16.5" font-style="italic" fill="#7d7568">real feelings and they kiss in the hot tub</text>
+<text x="570.0" y="1390.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CHEMISTRY — the kiss nobody staged</text>
+<text x="570.0" y="1443.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">GEN'S LIE</text>
+<text x="570.0" y="1471.0" font-size="16" fill="#9a9086">≈ 70–80 min</text>
+<text x="570.0" y="1501.0" font-size="16.5" font-style="italic" fill="#7d7568">Gen says Peter slept in her room and waves</text>
+<text x="570.0" y="1524.0" font-size="16.5" font-style="italic" fill="#7d7568">his scrunchie; Lara Jean ends it, furious</text>
+<text x="570.0" y="1555.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BREAKUP — a lie finishes what the truth began</text>
+<text x="570.0" y="1608.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE HOUSE ON THE HILL</text>
+<text x="570.0" y="1636.0" font-size="16" fill="#9a9086">≈ 80–88 min</text>
+<text x="570.0" y="1666.0" font-size="16.5" font-style="italic" fill="#7d7568">Margot is back; Peter and Josh both turn</text>
+<text x="570.0" y="1689.0" font-size="16.5" font-style="italic" fill="#7d7568">up; the hot tub video is posted online</text>
+<text x="570.0" y="1720.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE FALLOUT — everyone arrives at once</text>
+<text x="570.0" y="1773.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE SISTERS MAKE UP</text>
+<text x="570.0" y="1801.0" font-size="16" fill="#9a9086">≈ 88–93 min</text>
+<text x="570.0" y="1831.0" font-size="16.5" font-style="italic" fill="#7d7568">Kitty admits she mailed the letters and the</text>
+<text x="570.0" y="1854.0" font-size="16.5" font-style="italic" fill="#7d7568">sisters forgive her; the video comes down</text>
+<text x="570.0" y="1885.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ FAMILY — the letters were never the betrayal</text>
+<text x="570.0" y="1938.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE FALL AFTER CHRISTMAS</text>
+<text x="570.0" y="1966.0" font-size="16" fill="#9a9086">≈ 93–96 min</text>
+<text x="570.0" y="1996.0" font-size="16.5" font-style="italic" fill="#7d7568">Gen admits posting the video, still angry</text>
+<text x="570.0" y="2019.0" font-size="16.5" font-style="italic" fill="#7d7568">about a spin the bottle kiss years back</text>
+<text x="570.0" y="2050.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CONFESSION — the sabotage had a four-year</text>
+<text x="570.0" y="2072.0" font-size="15.5" font-weight="700" fill="#8a6a1f">fuse</text>
+<text x="570.0" y="2173.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">GO SEE HIM</text>
+<text x="570.0" y="2201.0" font-size="16" fill="#9a9086">the coda</text>
+<text x="570.0" y="2231.0" font-size="16.5" font-style="italic" fill="#7d7568">Kitty shows her the notes he wrote all along;</text>
+<text x="570.0" y="2254.0" font-size="16.5" font-style="italic" fill="#7d7568">Peter tells her he loves her and they kiss</text>
+<text x="570.0" y="2285.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ GRAND GESTURE — the notes were the confession</text>
+<path d="M 278.1 960.0 C 278.1 984.4 280.9 993.6 280.9 1018.0 L 282.9 1018.0 C 282.9 993.6 285.8 984.4 285.8 960.0 Z" fill="url(#cb-ito-chris)" fill-opacity="1"/>
+<path d="M 326.2 1785.0 C 326.2 1809.4 330.7 1818.6 330.7 1843.0 L 332.7 1843.0 C 332.7 1818.6 337.2 1809.4 337.2 1785.0 Z" fill="url(#cb-ito-margot)" fill-opacity="1"/>
+<path d="M 121.5 1950.0 C 121.5 1974.4 125.2 1983.6 125.2 2008.0 L 127.2 2008.0 C 127.2 1983.6 130.9 1974.4 130.9 1950.0 Z" fill="url(#cb-ito-gen)" fill-opacity="1"/>
+<path d="M 344.9 1950.0 C 344.9 1974.4 348.9 1983.6 348.9 2008.0 L 350.9 2008.0 C 350.9 1983.6 354.8 1974.4 354.8 1950.0 Z" fill="url(#cb-ito-josh)" fill-opacity="1"/>
+<path d="M 98.7 300.0 C 98.7 369.3 296.7 395.7 296.7 465.0 L 315.4 465.0 C 315.4 395.7 117.4 369.3 117.4 300.0 Z" fill="url(#cb-ito-lara-jean)" fill-opacity="1"/>
+<path d="M 296.7 465.0 C 296.7 534.3 96.0 560.7 96.0 630.0 L 114.7 630.0 C 114.7 560.7 315.4 534.3 315.4 465.0 Z" fill="url(#cb-ito-lara-jean)" fill-opacity="1"/>
+<path d="M 96.0 630.0 C 96.0 699.3 294.0 725.7 294.0 795.0 L 312.7 795.0 C 312.7 725.7 114.7 699.3 114.7 630.0 Z" fill="url(#cb-ito-lara-jean)" fill-opacity="1"/>
+<path d="M 294.0 795.0 C 294.0 864.3 96.0 890.7 96.0 960.0 L 114.7 960.0 C 114.7 890.7 312.7 864.3 312.7 795.0 Z" fill="url(#cb-ito-lara-jean)" fill-opacity="1"/>
+<path d="M 96.0 960.0 C 96.0 1029.3 96.0 1055.7 96.0 1125.0 L 114.7 1125.0 C 114.7 1055.7 114.7 1029.3 114.7 960.0 Z" fill="url(#cb-ito-lara-jean)" fill-opacity="1"/>
+<path d="M 96.0 1125.0 C 96.0 1194.3 294.0 1220.7 294.0 1290.0 L 312.7 1290.0 C 312.7 1220.7 114.7 1194.3 114.7 1125.0 Z" fill="url(#cb-ito-lara-jean)" fill-opacity="1"/>
+<path d="M 294.0 1290.0 C 294.0 1359.3 100.1 1385.7 100.1 1455.0 L 118.8 1455.0 C 118.8 1385.7 312.7 1359.3 312.7 1290.0 Z" fill="url(#cb-ito-lara-jean)" fill-opacity="1"/>
+<path d="M 100.1 1455.0 C 100.1 1524.3 99.3 1550.7 99.3 1620.0 L 118.0 1620.0 C 118.0 1550.7 118.8 1524.3 118.8 1455.0 Z" fill="url(#cb-ito-lara-jean)" fill-opacity="1"/>
+<path d="M 99.3 1620.0 C 99.3 1689.3 289.9 1715.7 289.9 1785.0 L 308.6 1785.0 C 308.6 1715.7 118.0 1689.3 118.0 1620.0 Z" fill="url(#cb-ito-lara-jean)" fill-opacity="1"/>
+<path d="M 289.9 1785.0 C 289.9 1854.3 100.1 1880.7 100.1 1950.0 L 118.8 1950.0 C 118.8 1880.7 308.6 1854.3 308.6 1785.0 Z" fill="url(#cb-ito-lara-jean)" fill-opacity="1"/>
+<path d="M 100.1 1950.0 C 100.1 2048.7 294.0 2086.3 294.0 2185.0 L 312.7 2185.0 C 312.7 2086.3 118.8 2048.7 118.8 1950.0 Z" fill="url(#cb-ito-lara-jean)" fill-opacity="1"/>
+<path d="M 117.4 630.0 C 117.4 699.3 315.4 725.7 315.4 795.0 L 333.0 795.0 C 333.0 725.7 135.0 699.3 135.0 630.0 Z" fill="url(#cb-ito-peter)" fill-opacity="1"/>
+<path d="M 315.4 795.0 C 315.4 864.3 117.4 890.7 117.4 960.0 L 135.0 960.0 C 135.0 890.7 333.0 864.3 333.0 795.0 Z" fill="url(#cb-ito-peter)" fill-opacity="1"/>
+<path d="M 117.4 960.0 C 117.4 1029.3 117.4 1055.7 117.4 1125.0 L 135.0 1125.0 C 135.0 1055.7 135.0 1029.3 135.0 960.0 Z" fill="url(#cb-ito-peter)" fill-opacity="1"/>
+<path d="M 117.4 1125.0 C 117.4 1194.3 315.4 1220.7 315.4 1290.0 L 333.0 1290.0 C 333.0 1220.7 135.0 1194.3 135.0 1125.0 Z" fill="url(#cb-ito-peter)" fill-opacity="1"/>
+<path d="M 315.4 1290.0 C 315.4 1359.3 341.1 1385.7 341.1 1455.0 L 358.7 1455.0 C 358.7 1385.7 333.0 1359.3 333.0 1290.0 Z" fill="url(#cb-ito-peter)" fill-opacity="1"/>
+<path d="M 341.1 1455.0 C 341.1 1524.3 235.7 1550.7 235.7 1620.0 L 253.3 1620.0 C 253.3 1550.7 358.7 1524.3 358.7 1455.0 Z" fill="url(#cb-ito-peter)" fill-opacity="1"/>
+<path d="M 120.2 300.0 C 120.2 369.3 318.2 395.7 318.2 465.0 L 330.3 465.0 C 330.3 395.7 132.3 369.3 132.3 300.0 Z" fill="url(#cb-ito-kitty)" fill-opacity="1"/>
+<path d="M 416.5 1620.0 C 416.5 1689.3 311.3 1715.7 311.3 1785.0 L 323.4 1785.0 C 323.4 1715.7 428.6 1689.3 428.6 1620.0 Z" fill="url(#cb-ito-kitty)" fill-opacity="1"/>
+<path d="M 120.7 1620.0 C 120.7 1689.3 326.2 1715.7 326.2 1785.0 L 337.2 1785.0 C 337.2 1715.7 131.7 1689.3 131.7 1620.0 Z" fill="url(#cb-ito-margot)" fill-opacity="1"/>
+<text x="108.1" y="63" font-size="24.0" font-weight="700" text-anchor="middle" fill="#1b57c4">Lara Jean</text>
+<text x="126.2" y="99" font-size="19.3" font-weight="700" text-anchor="middle" fill="#6e9078">Kitty</text>
+<text x="307.2" y="59" font-size="18.4" font-weight="700" text-anchor="middle" fill="#9c6552">Margot</text>
+<text x="320.4" y="98" font-size="17.5" font-weight="700" text-anchor="middle" fill="#b09a4e">Josh</text>
+<line x1="108.1" y1="70" x2="108.1" y2="286.0" stroke="#1b57c4" stroke-width="1" opacity="0.28"/>
+<line x1="126.2" y1="106" x2="126.2" y2="286.0" stroke="#6e9078" stroke-width="1" opacity="0.28"/>
+<line x1="307.2" y1="66" x2="307.2" y2="286.0" stroke="#9c6552" stroke-width="1" opacity="0.28"/>
+<line x1="320.4" y1="105" x2="320.4" y2="286.0" stroke="#b09a4e" stroke-width="1" opacity="0.28"/>
+<text x="60" y="2379.0" font-size="13" font-weight="700" letter-spacing="1.1" fill="#9a9086">LANES — label size follows strand width, symbol = identity, hue = Okabe–Ito</text>
+<rect x="60" y="2404" width="19" height="19" rx="2" fill="url(#cb-ito-lara-jean)" fill-opacity="1"/>
+<text x="85" y="2414" font-size="24.0" font-weight="600" fill="#2b2622">Lara Jean</text>
+<rect x="228" y="2404" width="18" height="19" rx="2" fill="url(#cb-ito-peter)" fill-opacity="1"/>
+<text x="252" y="2413" font-size="23.3" font-weight="600" fill="#2b2622">Peter</text>
+<rect x="339" y="2402" width="12" height="16" rx="2" fill="url(#cb-ito-kitty)" fill-opacity="1"/>
+<text x="357" y="2410" font-size="19.3" font-weight="600" fill="#2b2622">Kitty</text>
+<rect x="433" y="2402" width="11" height="15" rx="2" fill="url(#cb-ito-margot)" fill-opacity="1"/>
+<text x="450" y="2409" font-size="18.4" font-weight="600" fill="#2b2622">Margot</text>
+<rect x="534" y="2402" width="11" height="14" rx="2" fill="url(#cb-ito-josh)" fill-opacity="1"/>
+<text x="550" y="2409" font-size="17.5" font-weight="600" fill="#2b2622">Josh</text>
+<rect x="611" y="2401" width="11" height="14" rx="2" fill="url(#cb-ito-gen)" fill-opacity="1"/>
+<text x="626" y="2408" font-size="17.0" font-weight="600" fill="#2b2622">Gen</text>
+<rect x="677" y="2401" width="11" height="12" rx="2" fill="url(#cb-ito-chris)" fill-opacity="1"/>
+<text x="691" y="2407" font-size="15.4" font-weight="600" fill="#2b2622">Chris</text>
+<text x="60" y="2445" font-size="14" font-style="italic" fill="#8b8377">Hatched lane = off-page. “the hatbox of unsent letters” is a thing, not a person.</text>
+<g class="beat-rows">
+<rect class="rowmark" id="itochart-01" data-beat="01" x="0" y="222" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-02" data-beat="02" x="0" y="387" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-03" data-beat="03" x="0" y="552" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-04" data-beat="04" x="0" y="717" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-05" data-beat="05" x="0" y="882" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-06" data-beat="06" x="0" y="1047" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-07" data-beat="07" x="0" y="1212" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-08" data-beat="08" x="0" y="1377" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-09" data-beat="09" x="0" y="1542" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-10" data-beat="10" x="0" y="1707" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-11" data-beat="11" x="0" y="1872" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-12" data-beat="12" x="0" y="2107" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<a class="beat-link" href="#beat-01"><rect class="hit" x="0" y="222" width="1010" height="156" fill="transparent"/><title>THE HATBOX</title></a>
+<a class="beat-link" href="#beat-02"><rect class="hit" x="0" y="387" width="1010" height="156" fill="transparent"/><title>KITTY MAILS THE LETTERS</title></a>
+<a class="beat-link" href="#beat-03"><rect class="hit" x="0" y="552" width="1010" height="156" fill="transparent"/><title>THE LETTERS ARRIVE</title></a>
+<a class="beat-link" href="#beat-04"><rect class="hit" x="0" y="717" width="1010" height="156" fill="transparent"/><title>THE DINER AND THE CONTRACT</title></a>
+<a class="beat-link" href="#beat-05"><rect class="hit" x="0" y="882" width="1010" height="156" fill="transparent"/><title>PLAYING THE COUPLE</title></a>
+<a class="beat-link" href="#beat-06"><rect class="hit" x="0" y="1047" width="1010" height="156" fill="transparent"/><title>GEN WANTS HIM BACK</title></a>
+<a class="beat-link" href="#beat-07"><rect class="hit" x="0" y="1212" width="1010" height="156" fill="transparent"/><title>THE SKI TRIP HOT TUB</title></a>
+<a class="beat-link" href="#beat-08"><rect class="hit" x="0" y="1377" width="1010" height="156" fill="transparent"/><title>GEN'S LIE</title></a>
+<a class="beat-link" href="#beat-09"><rect class="hit" x="0" y="1542" width="1010" height="156" fill="transparent"/><title>THE HOUSE ON THE HILL</title></a>
+<a class="beat-link" href="#beat-10"><rect class="hit" x="0" y="1707" width="1010" height="156" fill="transparent"/><title>THE SISTERS MAKE UP</title></a>
+<a class="beat-link" href="#beat-11"><rect class="hit" x="0" y="1872" width="1010" height="156" fill="transparent"/><title>THE FALL AFTER CHRISTMAS</title></a>
+<a class="beat-link" href="#beat-12"><rect class="hit" x="0" y="2107" width="1010" height="156" fill="transparent"/><title>GO SEE HIM</title></a>
+</g>
+<line x1="60" y1="2475.4" x2="950" y2="2475.4" stroke="#ded7cb"/>
+<text x="60" y="2509.4" font-family="Georgia, serif" font-size="31" fill="#22201d">To All the Boys I've Loved Before (2018) — the braid</text>
+<text x="60" y="2535.4" font-size="15.5" fill="#6f675c">12 beats, 7 lanes, 99 minutes. Time runs down the page.</text>
+<text x="60" y="2561.4" font-size="14.5" font-style="italic" fill="#9a9086">Row spacing widens before the coda — time passes there.</text>
+<text x="60" y="2587.4" font-size="14.5" font-style="italic" fill="#9a9086">Each beat names the rubric category its shape belongs to.</text>
+<text x="60" y="2613.4" font-size="14.5" font-style="italic" fill="#9a9086">Scored 24/30 on the rubric — the letters start the plot; after the diner the pair share a lane to the end</text>
+<text x="60" y="2639.4" font-size="14.5" font-style="italic" fill="#9a9086">Ito colour-blind mode: each strand carries its own symbol and an Okabe–Ito hue; the darker the ribbon, the heavier the character.</text>
+</svg>

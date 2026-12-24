@@ -1,0 +1,585 @@
+{
+ "H": 2479,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "bianca": [
+    "Bianca",
+    24,
+    "#6e9078"
+   ],
+   "cameron": [
+    "Cameron",
+    24,
+    "#9c6552"
+   ],
+   "joey": [
+    "Joey",
+    17,
+    "#b09a4e"
+   ],
+   "kat": [
+    "Kat",
+    32,
+    "#d0316a"
+   ],
+   "michael": [
+    "Michael",
+    14,
+    "#8d7fa8"
+   ],
+   "patrick": [
+    "Patrick",
+    32,
+    "#1b57c4"
+   ],
+   "walter": [
+    "Walter",
+    13,
+    "#6f8f96"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE FIRST DAY",
+    "cap": [
+     "Bianca wants to date; Kat wants none of it",
+     "Cameron spots Bianca across the quad"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — Cameron falls for Bianca, not Kat",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "kat",
+     "bianca",
+     "joey",
+     "cameron",
+     "michael"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "kat"
+      ]
+     ],
+     [
+      271.8,
+      [
+       "bianca"
+      ]
+     ],
+     [
+      433.6,
+      [
+       "joey"
+      ]
+     ],
+     [
+      595.4,
+      [
+       "cameron",
+       "michael"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–8 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE DATING RULE",
+    "cap": [
+     "Dad's rule: Bianca dates only if Kat does",
+     "Cameron is smitten; Joey is only competing"
+    ],
+    "cap_extra": [
+     "▸ THE RULE — a father's ban becomes the plot",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "walter"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "walter",
+       "bianca"
+      ]
+     ],
+     [
+      344.6,
+      [
+       "kat"
+      ]
+     ],
+     [
+      506.4,
+      [
+       "cameron"
+      ]
+     ],
+     [
+      668.2,
+      [
+       "joey"
+      ]
+     ]
+    ],
+    "loc": "≈ 8–18 min",
+    "stubs": []
+   },
+   {
+    "beat": "HIRING PATRICK",
+    "cap": [
+     "Cameron pays Patrick to take Kat out",
+     "Joey funds it, for reasons of his own"
+    ],
+    "cap_extra": [
+     [
+      "▸ THE GAMBIT — the romance starts as a",
+      "transaction"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [
+     "patrick"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "cameron",
+       "michael"
+      ]
+     ],
+     [
+      412.6,
+      [
+       "joey"
+      ]
+     ],
+     [
+      621.3,
+      [
+       "patrick"
+      ]
+     ]
+    ],
+    "loc": "≈ 18–28 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE COURTSHIP",
+    "cap": [
+     "Patrick needles Kat; she refuses every approach",
+     "She softens only when he asks about her music"
+    ],
+    "cap_extra": [
+     [
+      "▸ COURTSHIP — the chemistry is real under the",
+      "deal"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "patrick",
+       "kat"
+      ]
+     ],
+     [
+      323.1,
+      [
+       "bianca",
+       "cameron"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "michael"
+      ]
+     ],
+     [
+      683.1,
+      [
+       "joey"
+      ]
+     ]
+    ],
+    "loc": "≈ 28–44 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE SONG",
+    "cap": [
+     "Patrick serenades Kat over the school speakers",
+     "The band joins in; security drags him away"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — a paid stunt that turns sincere",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kat"
+      ]
+     ],
+     [
+      318.7,
+      [
+       "patrick"
+      ]
+     ],
+     [
+      527.4,
+      [
+       "bianca",
+       "cameron"
+      ]
+     ]
+    ],
+    "loc": "≈ 44–54 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE PARTY",
+    "cap": [
+     "Kat drinks too much; Patrick carries her home",
+     "Bianca drinks too and Cameron covers for her"
+    ],
+    "cap_extra": [
+     "▸ THE PARTY — both sisters drop their guard",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kat",
+       "patrick"
+      ]
+     ],
+     [
+      323.1,
+      [
+       "bianca",
+       "cameron"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "joey"
+      ]
+     ],
+     [
+      683.1,
+      [
+       "michael"
+      ]
+     ]
+    ],
+    "loc": "≈ 54–64 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE PROM",
+    "cap": [
+     "Joey admits he bet on Bianca; she hits him",
+     "Cameron stops hiding how he feels about her"
+    ],
+    "cap_extra": [
+     "▸ PROM — the night the bets surface",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "bianca",
+       "cameron"
+      ]
+     ],
+     [
+      323.1,
+      [
+       "joey"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "kat",
+       "patrick"
+      ]
+     ],
+     [
+      683.1,
+      [
+       "michael"
+      ]
+     ]
+    ],
+    "loc": "≈ 64–74 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE PAYOFF SURFACES",
+    "cap": [
+     "Kat learns Cameron paid Patrick to date her",
+     "The whole courtship was somebody's errand"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — she was the assignment",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kat"
+      ]
+     ],
+     [
+      271.8,
+      [
+       "patrick"
+      ]
+     ],
+     [
+      433.6,
+      [
+       "cameron",
+       "michael"
+      ]
+     ],
+     [
+      668.2,
+      [
+       "bianca"
+      ]
+     ]
+    ],
+    "loc": "≈ 74–80 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE POEM",
+    "cap": [
+     "Kat reads her poem aloud in English class",
+     "It lists what she hates; the last line isn't",
+     "hate"
+    ],
+    "cap_extra": [
+     [
+      "▸ CONFESSION — the title, finally said in",
+      "public"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kat"
+      ]
+     ],
+     [
+      318.7,
+      [
+       "patrick"
+      ]
+     ],
+     [
+      527.4,
+      [
+       "bianca",
+       "cameron"
+      ]
+     ]
+    ],
+    "loc": "≈ 80–88 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE GUITAR",
+    "cap": [
+     "Patrick gives Kat the guitar she wanted",
+     "He paid for it with the money Joey gave him"
+    ],
+    "cap_extra": [
+     [
+      "▸ MAKE-GOOD — he buys the truth with the lie's",
+      "cash"
+     ],
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kat",
+       "patrick"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "bianca",
+       "cameron"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "michael"
+      ]
+     ]
+    ],
+    "loc": "≈ 88–94 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE END OF TERM",
+    "cap": [
+     "Kat and Patrick together; Bianca with Cameron",
+     "Dad keeps the rule and lets them date"
+    ],
+    "cap_extra": [
+     "▸ CODA — the house rule finally loosens",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "kat",
+       "patrick"
+      ]
+     ],
+     [
+      377.7,
+      [
+       "bianca",
+       "cameron"
+      ]
+     ],
+     [
+      645.4,
+      [
+       "walter"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "bianca": 20.8,
+   "cameron": 20.8,
+   "joey": 17.5,
+   "kat": 24.0,
+   "michael": 15.9,
+   "patrick": 24.0,
+   "walter": 15.3
+  },
+  "legend_font": {
+   "bianca": 20.8,
+   "cameron": 20.8,
+   "joey": 17.5,
+   "kat": 24.0,
+   "michael": 15.9,
+   "patrick": 24.0,
+   "walter": 15.3
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "patrick",
+   "kat",
+   "bianca",
+   "cameron",
+   "joey",
+   "michael",
+   "walter"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "10 Things I Hate About You (1999) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 7 lanes, 97 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 28/30 on the rubric — top band: the meet, the pairing and the public breakup all fire",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}

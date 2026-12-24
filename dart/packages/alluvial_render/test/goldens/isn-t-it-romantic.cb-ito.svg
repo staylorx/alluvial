@@ -1,0 +1,178 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="1010" height="2482" viewBox="0 0 1010 2482" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="dots-ito" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d8d2c8"/></pattern>
+<pattern id="cb-ito-natalie" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#E69F00" fill-opacity="0.95"/>
+</pattern>
+<pattern id="cb-ito-josh" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#56B4E9" fill-opacity="0.85"/>
+<path d="M0,9 L9,0" fill="none" stroke="#3f7c9e" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-blake" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#009E73" fill-opacity="0.75"/>
+<path d="M0,0 L9,9" fill="none" stroke="#076e52" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-whitney" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#F0E442" fill-opacity="0.65"/>
+<path d="M4.5,4.5 m-1.7,0 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0" fill="none" stroke="#a39b32" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-donny" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#0072B2" fill-opacity="0.55"/>
+<path d="M4.5,1 V8 M1,4.5 H8" fill="none" stroke="#07517b" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-ito-isabella" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#D55E00" fill-opacity="0.45"/>
+<path d="M1,1 L8,8 M8,1 L1,8" fill="none" stroke="#914407" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+</defs>
+<rect width="1010" height="2482" fill="#faf7f2"/>
+<rect x="0" y="210.0" width="1010" height="1900.0" fill="url(#dots-ito)" opacity="0.55"/>
+<line x1="70" y1="300.0" x2="545.0" y2="300.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="300.0" x2="556.0" y2="300.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="465.0" x2="545.0" y2="465.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="465.0" x2="556.0" y2="465.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="630.0" x2="545.0" y2="630.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="630.0" x2="556.0" y2="630.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="795.0" x2="545.0" y2="795.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="795.0" x2="556.0" y2="795.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="960.0" x2="545.0" y2="960.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="960.0" x2="556.0" y2="960.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1125.0" x2="545.0" y2="1125.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1125.0" x2="556.0" y2="1125.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1290.0" x2="545.0" y2="1290.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1290.0" x2="556.0" y2="1290.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1455.0" x2="545.0" y2="1455.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1455.0" x2="556.0" y2="1455.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1620.0" x2="545.0" y2="1620.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1620.0" x2="556.0" y2="1620.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1785.0" x2="545.0" y2="1785.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1785.0" x2="556.0" y2="1785.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="2020.0" x2="545.0" y2="2020.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="2020.0" x2="556.0" y2="2020.0" stroke="#ded7cb" stroke-width="1"/>
+<text x="570.0" y="288.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE LESSON</text>
+<text x="570.0" y="316.0" font-size="16" fill="#9a9086">≈ 0–6 min</text>
+<text x="570.0" y="346.0" font-size="16.5" font-style="italic" fill="#7d7568">a girl is told love is for other people</text>
+<text x="570.0" y="369.0" font-size="16.5" font-style="italic" fill="#7d7568">and grows up believing it</text>
+<text x="570.0" y="400.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ SETUP — where the rule comes from</text>
+<text x="570.0" y="422.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="422.0" font-size="24.0" font-weight="700" fill="#1b57c4">Natalie</text>
+<text x="570.0" y="453.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE ARCHITECT WHO ISN'T</text>
+<text x="570.0" y="481.0" font-size="16" fill="#9a9086">≈ 6–16 min</text>
+<text x="570.0" y="511.0" font-size="16.5" font-style="italic" fill="#7d7568">Natalie draws plans nobody signs,</text>
+<text x="570.0" y="534.0" font-size="16.5" font-style="italic" fill="#7d7568">while Whitney defends the genre</text>
+<text x="570.0" y="565.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ STRUCTURE — the office she can't hold</text>
+<text x="570.0" y="587.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="587.0" font-size="18.4" font-weight="700" fill="#9c6552">Whitney</text>
+<text x="740" y="587.0" font-size="22.5" font-weight="700" fill="#d0316a">Josh</text>
+<text x="570.0" y="618.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE MUGGING</text>
+<text x="570.0" y="646.0" font-size="16" fill="#9a9086">≈ 16–24 min</text>
+<text x="570.0" y="676.0" font-size="16.5" font-style="italic" fill="#7d7568">a stranger flirts; she is knocked out</text>
+<text x="570.0" y="699.0" font-size="16.5" font-style="italic" fill="#7d7568">and wakes up inside a rom-com</text>
+<text x="570.0" y="730.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ STRUCTURE — the fall into the trope</text>
+<text x="570.0" y="783.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">WAKING UP IN THE PENTHOUSE</text>
+<text x="570.0" y="811.0" font-size="16" fill="#9a9086">≈ 24–32 min</text>
+<text x="570.0" y="841.0" font-size="16.5" font-style="italic" fill="#7d7568">she wakes in a penthouse and a billionaire</text>
+<text x="570.0" y="864.0" font-size="16.5" font-style="italic" fill="#7d7568">is already in love with her</text>
+<text x="570.0" y="895.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ MEET-CUTE — the genre hands her a man</text>
+<text x="570.0" y="917.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="917.0" font-size="20.2" font-weight="700" fill="#6e9078">Blake</text>
+<text x="570.0" y="948.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE GAY BEST FRIEND NEXT DOOR</text>
+<text x="570.0" y="976.0" font-size="16" fill="#9a9086">≈ 32–40 min</text>
+<text x="570.0" y="1006.0" font-size="16.5" font-style="italic" fill="#7d7568">Donny, once a misogynist, is now</text>
+<text x="570.0" y="1029.0" font-size="16.5" font-style="italic" fill="#7d7568">the best friend with all the advice</text>
+<text x="570.0" y="1060.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BFF — the trope supplies a confidant</text>
+<text x="570.0" y="1082.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="1082.0" font-size="17.5" font-weight="700" fill="#b09a4e">Donny</text>
+<text x="570.0" y="1113.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">JOSH IS ENGAGED</text>
+<text x="570.0" y="1141.0" font-size="16" fill="#9a9086">≈ 40–48 min</text>
+<text x="570.0" y="1171.0" font-size="16.5" font-style="italic" fill="#7d7568">Josh is engaged to Isabella, and</text>
+<text x="570.0" y="1194.0" font-size="16.5" font-style="italic" fill="#7d7568">Natalie finds she wanted him</text>
+<text x="570.0" y="1225.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CHEMISTRY — she finally sees her friend</text>
+<text x="570.0" y="1247.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="1247.0" font-size="15.4" font-weight="700" fill="#8d7fa8">Isabella</text>
+<text x="570.0" y="1278.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">BLAKE'S COURTSHIP</text>
+<text x="570.0" y="1306.0" font-size="16" fill="#9a9086">≈ 48–58 min</text>
+<text x="570.0" y="1336.0" font-size="16.5" font-style="italic" fill="#7d7568">Blake stages the courtship in songs and</text>
+<text x="570.0" y="1359.0" font-size="16.5" font-style="italic" fill="#7d7568">slow motion; she feels nothing</text>
+<text x="570.0" y="1390.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ STRUCTURE — a seduction with no substance</text>
+<text x="570.0" y="1443.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE FANTASY BREAKS</text>
+<text x="570.0" y="1471.0" font-size="16" fill="#9a9086">≈ 58–68 min</text>
+<text x="570.0" y="1501.0" font-size="16.5" font-style="italic" fill="#7d7568">the fantasy sours; she sends Blake</text>
+<text x="570.0" y="1524.0" font-size="16.5" font-style="italic" fill="#7d7568">away and stops believing it</text>
+<text x="570.0" y="1555.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BREAKUP — the trope turns on her</text>
+<text x="570.0" y="1608.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">BACK IN THE REAL WORLD</text>
+<text x="570.0" y="1636.0" font-size="16" fill="#9a9086">≈ 68–78 min</text>
+<text x="570.0" y="1666.0" font-size="16.5" font-style="italic" fill="#7d7568">she wakes with the nerve she never</text>
+<text x="570.0" y="1689.0" font-size="16.5" font-style="italic" fill="#7d7568">had and pitches her own plan</text>
+<text x="570.0" y="1720.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ STRUCTURE — the fantasy lets go</text>
+<text x="570.0" y="1773.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE REFLECTION</text>
+<text x="570.0" y="1801.0" font-size="16" fill="#9a9086">≈ 78–85 min</text>
+<text x="570.0" y="1831.0" font-size="16.5" font-style="italic" fill="#7d7568">Josh was never watching the billboard;</text>
+<text x="570.0" y="1854.0" font-size="16.5" font-style="italic" fill="#7d7568">he was watching her reflection</text>
+<text x="570.0" y="1885.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ GESTURE — the confession she can hear</text>
+<text x="570.0" y="2008.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE SONG</text>
+<text x="570.0" y="2036.0" font-size="16" fill="#9a9086">the coda</text>
+<text x="570.0" y="2066.0" font-size="16.5" font-style="italic" fill="#7d7568">the cast admits they have been inside</text>
+<text x="570.0" y="2089.0" font-size="16.5" font-style="italic" fill="#7d7568">a romantic comedy the whole time</text>
+<text x="570.0" y="2120.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ EBERT — the film names its own machine</text>
+<path d="M 282.9 1125.0 C 282.9 1149.4 285.8 1158.6 285.8 1183.0 L 287.8 1183.0 C 287.8 1158.6 290.6 1149.4 290.6 1125.0 Z" fill="url(#cb-ito-isabella)" fill-opacity="1"/>
+<path d="M 304.1 300.0 C 304.1 369.3 106.1 395.7 106.1 465.0 L 124.8 465.0 C 124.8 395.7 322.9 369.3 322.9 300.0 Z" fill="url(#cb-ito-natalie)" fill-opacity="1"/>
+<path d="M 106.1 465.0 C 106.1 534.3 304.1 560.7 304.1 630.0 L 322.9 630.0 C 322.9 560.7 124.8 534.3 124.8 465.0 Z" fill="url(#cb-ito-natalie)" fill-opacity="1"/>
+<path d="M 304.1 630.0 C 304.1 699.3 296.2 725.7 296.2 795.0 L 314.9 795.0 C 314.9 725.7 322.9 699.3 322.9 630.0 Z" fill="url(#cb-ito-natalie)" fill-opacity="1"/>
+<path d="M 296.2 795.0 C 296.2 864.3 106.1 890.7 106.1 960.0 L 124.8 960.0 C 124.8 890.7 314.9 864.3 314.9 795.0 Z" fill="url(#cb-ito-natalie)" fill-opacity="1"/>
+<path d="M 106.1 960.0 C 106.1 1029.3 106.1 1055.7 106.1 1125.0 L 124.8 1125.0 C 124.8 1055.7 124.8 1029.3 124.8 960.0 Z" fill="url(#cb-ito-natalie)" fill-opacity="1"/>
+<path d="M 106.1 1125.0 C 106.1 1194.3 296.2 1220.7 296.2 1290.0 L 314.9 1290.0 C 314.9 1220.7 124.8 1194.3 124.8 1125.0 Z" fill="url(#cb-ito-natalie)" fill-opacity="1"/>
+<path d="M 296.2 1290.0 C 296.2 1359.3 106.1 1385.7 106.1 1455.0 L 124.8 1455.0 C 124.8 1385.7 314.9 1359.3 314.9 1290.0 Z" fill="url(#cb-ito-natalie)" fill-opacity="1"/>
+<path d="M 106.1 1455.0 C 106.1 1524.3 106.1 1550.7 106.1 1620.0 L 124.8 1620.0 C 124.8 1550.7 124.8 1524.3 124.8 1455.0 Z" fill="url(#cb-ito-natalie)" fill-opacity="1"/>
+<path d="M 106.1 1620.0 C 106.1 1689.3 294.5 1715.7 294.5 1785.0 L 313.2 1785.0 C 313.2 1715.7 124.8 1689.3 124.8 1620.0 Z" fill="url(#cb-ito-natalie)" fill-opacity="1"/>
+<path d="M 294.5 1785.0 C 294.5 1883.7 96.5 1921.3 96.5 2020.0 L 115.2 2020.0 C 115.2 1921.3 313.2 1883.7 313.2 1785.0 Z" fill="url(#cb-ito-natalie)" fill-opacity="1"/>
+<path d="M 316.0 1785.0 C 316.0 1883.7 118.0 1921.3 118.0 2020.0 L 134.5 2020.0 C 134.5 1921.3 332.5 1883.7 332.5 1785.0 Z" fill="url(#cb-ito-josh)" fill-opacity="1"/>
+<path d="M 317.6 1290.0 C 317.6 1359.3 306.9 1385.7 306.9 1455.0 L 320.1 1455.0 C 320.1 1385.7 330.8 1359.3 330.8 1290.0 Z" fill="url(#cb-ito-blake)" fill-opacity="1"/>
+<path d="M 306.9 1455.0 C 306.9 1524.3 240.9 1550.7 240.9 1620.0 L 254.1 1620.0 C 254.1 1550.7 320.1 1524.3 320.1 1455.0 Z" fill="url(#cb-ito-blake)" fill-opacity="1"/>
+<text x="313.5" y="63" font-size="24.0" font-weight="700" text-anchor="middle" fill="#1b57c4">Natalie</text>
+<line x1="313.5" y1="70" x2="313.5" y2="286.0" stroke="#1b57c4" stroke-width="1" opacity="0.28"/>
+<text x="60" y="2192.0" font-size="13" font-weight="700" letter-spacing="1.1" fill="#9a9086">LANES — label size follows strand width, symbol = identity, hue = Okabe–Ito</text>
+<rect x="60" y="2217" width="19" height="19" rx="2" fill="url(#cb-ito-natalie)" fill-opacity="1"/>
+<text x="85" y="2227" font-size="24.0" font-weight="600" fill="#2b2622">Natalie</text>
+<rect x="201" y="2217" width="16" height="18" rx="2" fill="url(#cb-ito-josh)" fill-opacity="1"/>
+<text x="223" y="2226" font-size="22.5" font-weight="600" fill="#2b2622">Josh</text>
+<rect x="295" y="2216" width="13" height="16" rx="2" fill="url(#cb-ito-blake)" fill-opacity="1"/>
+<text x="314" y="2224" font-size="20.2" font-weight="600" fill="#2b2622">Blake</text>
+<rect x="393" y="2215" width="11" height="15" rx="2" fill="url(#cb-ito-whitney)" fill-opacity="1"/>
+<text x="410" y="2222" font-size="18.4" font-weight="600" fill="#2b2622">Whitney</text>
+<rect x="504" y="2215" width="11" height="14" rx="2" fill="url(#cb-ito-donny)" fill-opacity="1"/>
+<text x="520" y="2222" font-size="17.5" font-weight="600" fill="#2b2622">Donny</text>
+<rect x="591" y="2214" width="11" height="12" rx="2" fill="url(#cb-ito-isabella)" fill-opacity="1"/>
+<text x="605" y="2220" font-size="15.4" font-weight="600" fill="#2b2622">Isabella</text>
+<text x="60" y="2258" font-size="14" font-style="italic" fill="#8b8377">Hatched lane = off-page.</text>
+<g class="beat-rows">
+<rect class="rowmark" id="itochart-01" data-beat="01" x="0" y="222" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-02" data-beat="02" x="0" y="387" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-03" data-beat="03" x="0" y="552" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-04" data-beat="04" x="0" y="717" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-05" data-beat="05" x="0" y="882" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-06" data-beat="06" x="0" y="1047" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-07" data-beat="07" x="0" y="1212" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-08" data-beat="08" x="0" y="1377" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-09" data-beat="09" x="0" y="1542" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-10" data-beat="10" x="0" y="1707" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="itochart-11" data-beat="11" x="0" y="1942" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<a class="beat-link" href="#beat-01"><rect class="hit" x="0" y="222" width="1010" height="156" fill="transparent"/><title>THE LESSON</title></a>
+<a class="beat-link" href="#beat-02"><rect class="hit" x="0" y="387" width="1010" height="156" fill="transparent"/><title>THE ARCHITECT WHO ISN'T</title></a>
+<a class="beat-link" href="#beat-03"><rect class="hit" x="0" y="552" width="1010" height="156" fill="transparent"/><title>THE MUGGING</title></a>
+<a class="beat-link" href="#beat-04"><rect class="hit" x="0" y="717" width="1010" height="156" fill="transparent"/><title>WAKING UP IN THE PENTHOUSE</title></a>
+<a class="beat-link" href="#beat-05"><rect class="hit" x="0" y="882" width="1010" height="156" fill="transparent"/><title>THE GAY BEST FRIEND NEXT DOOR</title></a>
+<a class="beat-link" href="#beat-06"><rect class="hit" x="0" y="1047" width="1010" height="156" fill="transparent"/><title>JOSH IS ENGAGED</title></a>
+<a class="beat-link" href="#beat-07"><rect class="hit" x="0" y="1212" width="1010" height="156" fill="transparent"/><title>BLAKE'S COURTSHIP</title></a>
+<a class="beat-link" href="#beat-08"><rect class="hit" x="0" y="1377" width="1010" height="156" fill="transparent"/><title>THE FANTASY BREAKS</title></a>
+<a class="beat-link" href="#beat-09"><rect class="hit" x="0" y="1542" width="1010" height="156" fill="transparent"/><title>BACK IN THE REAL WORLD</title></a>
+<a class="beat-link" href="#beat-10"><rect class="hit" x="0" y="1707" width="1010" height="156" fill="transparent"/><title>THE REFLECTION</title></a>
+<a class="beat-link" href="#beat-11"><rect class="hit" x="0" y="1942" width="1010" height="156" fill="transparent"/><title>THE SONG</title></a>
+</g>
+<line x1="60" y1="2288.4" x2="950" y2="2288.4" stroke="#ded7cb"/>
+<text x="60" y="2322.4" font-family="Georgia, serif" font-size="31" fill="#22201d">Isn't It Romantic (2019) — the braid</text>
+<text x="60" y="2348.4" font-size="15.5" fill="#6f675c">11 beats, 6 lanes, 88 minutes. Time runs down the page.</text>
+<text x="60" y="2374.4" font-size="14.5" font-style="italic" fill="#9a9086">Row spacing widens before the coda — time passes there.</text>
+<text x="60" y="2400.4" font-size="14.5" font-style="italic" fill="#9a9086">Each beat names the rubric category its shape belongs to.</text>
+<text x="60" y="2426.4" font-size="14.5" font-style="italic" fill="#9a9086">Scored 21/30 on the rubric — the parody earns the categories it is taking apart</text>
+<text x="60" y="2452.4" font-size="14.5" font-style="italic" fill="#9a9086">Ito colour-blind mode: each strand carries its own symbol and an Okabe–Ito hue; the darker the ribbon, the heavier the character.</text>
+</svg>

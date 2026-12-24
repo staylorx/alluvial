@@ -1,0 +1,199 @@
+<svg class="chart" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" width="1010" height="2647" viewBox="0 0 1010 2647" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="dots-alt" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#d8d2c8"/></pattern>
+<pattern id="cb-alt-pat" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#1b57c4" fill-opacity="0.95"/>
+</pattern>
+<pattern id="cb-alt-tiffany" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#d0316a" fill-opacity="0.867"/>
+<path d="M0,9 L9,0" fill="none" stroke="#8e274c" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-alt-patsr" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#6e9078" fill-opacity="0.783"/>
+<path d="M0,0 L9,9" fill="none" stroke="#4e6555" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-alt-dolores" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#9c6552" fill-opacity="0.7"/>
+<path d="M4.5,4.5 m-1.7,0 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0" fill="none" stroke="#6c493c" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-alt-cliff" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#b09a4e" fill-opacity="0.617"/>
+<path d="M4.5,1 V8 M1,4.5 H8" fill="none" stroke="#796b3a" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-alt-ronnie" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#8d7fa8" fill-opacity="0.533"/>
+<path d="M1,1 L8,8 M8,1 L1,8" fill="none" stroke="#635a74" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+<pattern id="cb-alt-danny" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#6f8f96" fill-opacity="0.45"/>
+<path d="M4.5,1 V8" fill="none" stroke="#4f6468" stroke-width="1.3" stroke-linecap="round" opacity="0.92"/>
+</pattern>
+</defs>
+<rect width="1010" height="2647" fill="#faf7f2"/>
+<rect x="0" y="210.0" width="1010" height="2065.0" fill="url(#dots-alt)" opacity="0.55"/>
+<line x1="70" y1="300.0" x2="545.0" y2="300.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="300.0" x2="556.0" y2="300.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="465.0" x2="545.0" y2="465.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="465.0" x2="556.0" y2="465.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="630.0" x2="545.0" y2="630.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="630.0" x2="556.0" y2="630.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="795.0" x2="545.0" y2="795.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="795.0" x2="556.0" y2="795.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="960.0" x2="545.0" y2="960.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="960.0" x2="556.0" y2="960.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1125.0" x2="545.0" y2="1125.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1125.0" x2="556.0" y2="1125.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1290.0" x2="545.0" y2="1290.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1290.0" x2="556.0" y2="1290.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1455.0" x2="545.0" y2="1455.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1455.0" x2="556.0" y2="1455.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1620.0" x2="545.0" y2="1620.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1620.0" x2="556.0" y2="1620.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1785.0" x2="545.0" y2="1785.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1785.0" x2="556.0" y2="1785.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="1950.0" x2="545.0" y2="1950.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="1950.0" x2="556.0" y2="1950.0" stroke="#ded7cb" stroke-width="1"/>
+<line x1="70" y1="2185.0" x2="545.0" y2="2185.0" stroke="#c9c2b6" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="545.0" y1="2185.0" x2="556.0" y2="2185.0" stroke="#ded7cb" stroke-width="1"/>
+<text x="570.0" y="288.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">OUT OF THE FACILITY</text>
+<text x="570.0" y="316.0" font-size="16" fill="#9a9086">≈ 0–10 min</text>
+<text x="570.0" y="346.0" font-size="16.5" font-style="italic" fill="#7d7568">Pat comes home after eight months; Nikki</text>
+<text x="570.0" y="369.0" font-size="16.5" font-style="italic" fill="#7d7568">has a restraining order and he has a plan</text>
+<text x="570.0" y="400.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ OPENING — a man rebuilding on a broken plan</text>
+<text x="570.0" y="422.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="422.0" font-size="24.0" font-weight="700" fill="#1b57c4">Pat</text>
+<text x="705" y="422.0" font-size="17.5" font-weight="700" fill="#9c6552">Dolores</text>
+<text x="793" y="422.0" font-size="20.2" font-weight="700" fill="#6e9078">Pat Sr.</text>
+<text x="570.0" y="453.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">CLIFF'S OFFICE</text>
+<text x="570.0" y="481.0" font-size="16" fill="#9a9086">≈ 10–18 min</text>
+<text x="570.0" y="511.0" font-size="16.5" font-style="italic" fill="#7d7568">His therapist Cliff wants him back on the</text>
+<text x="570.0" y="534.0" font-size="16.5" font-style="italic" fill="#7d7568">medication; Pat insists that he is fine</text>
+<text x="570.0" y="565.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ ROUTINE — the help he keeps refusing</text>
+<text x="570.0" y="587.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="587.0" font-size="16.5" font-weight="700" fill="#b09a4e">Cliff</text>
+<text x="570.0" y="618.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">DINNER AT RONNIE'S</text>
+<text x="570.0" y="646.0" font-size="16" fill="#9a9086">≈ 20–28 min</text>
+<text x="570.0" y="676.0" font-size="16.5" font-style="italic" fill="#7d7568">At his best friend's dinner Pat meets</text>
+<text x="570.0" y="699.0" font-size="16.5" font-style="italic" fill="#7d7568">Tiffany, a widow, and they swap diagnoses</text>
+<text x="570.0" y="730.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ MEET-CUTE — two griefs comparing notes</text>
+<text x="570.0" y="752.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="752.0" font-size="23.3" font-weight="700" fill="#d0316a">Tiffany</text>
+<text x="761" y="752.0" font-size="15.9" font-weight="700" fill="#8d7fa8">Ronnie</text>
+<text x="570.0" y="783.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE DEAL</text>
+<text x="570.0" y="811.0" font-size="16" fill="#9a9086">≈ 28–38 min</text>
+<text x="570.0" y="841.0" font-size="16.5" font-style="italic" fill="#7d7568">Tiffany offers to carry letters to Nikki if</text>
+<text x="570.0" y="864.0" font-size="16.5" font-style="italic" fill="#7d7568">Pat trains with her for a dance contest</text>
+<text x="570.0" y="895.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ THE DEAL — a favour that is really a bet</text>
+<text x="570.0" y="948.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE STUDIO</text>
+<text x="570.0" y="976.0" font-size="16" fill="#9a9086">≈ 38–58 min</text>
+<text x="570.0" y="1006.0" font-size="16.5" font-style="italic" fill="#7d7568">They rehearse the routine after hours; he</text>
+<text x="570.0" y="1029.0" font-size="16.5" font-style="italic" fill="#7d7568">reads Nikki's letters and starts to change</text>
+<text x="570.0" y="1060.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ TRAINING — the two of them, getting better</text>
+<text x="570.0" y="1113.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">DANNY TURNS UP</text>
+<text x="570.0" y="1141.0" font-size="16" fill="#9a9086">≈ 58–66 min</text>
+<text x="570.0" y="1171.0" font-size="16.5" font-style="italic" fill="#7d7568">Danny, his friend from the ward, shows up</text>
+<text x="570.0" y="1194.0" font-size="16.5" font-style="italic" fill="#7d7568">at the house and pushes him to keep going</text>
+<text x="570.0" y="1225.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ BEST FRIEND — the one who got out first</text>
+<text x="570.0" y="1247.0" font-size="14.5" fill="#9a9086">new lanes ▸</text>
+<text x="648" y="1247.0" font-size="15.4" font-weight="700" fill="#6f8f96">Danny</text>
+<text x="570.0" y="1278.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">PAT SR.'S PARLAY</text>
+<text x="570.0" y="1306.0" font-size="16" fill="#9a9086">≈ 66–78 min</text>
+<text x="570.0" y="1336.0" font-size="16.5" font-style="italic" fill="#7d7568">Pat's father bets the family money on the</text>
+<text x="570.0" y="1359.0" font-size="16.5" font-style="italic" fill="#7d7568">Eagles and on his son's dance score</text>
+<text x="570.0" y="1390.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ SUBPLOT — the father's superstition and debt</text>
+<text x="570.0" y="1443.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE SUNDAY BLOW-UP</text>
+<text x="570.0" y="1471.0" font-size="16" fill="#9a9086">≈ 78–90 min</text>
+<text x="570.0" y="1501.0" font-size="16.5" font-style="italic" fill="#7d7568">Game day ends in shouting between Pat and</text>
+<text x="570.0" y="1524.0" font-size="16.5" font-style="italic" fill="#7d7568">his father; Tiffany walks out of the house</text>
+<text x="570.0" y="1555.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ FIGHT — everyone convinced they are right</text>
+<text x="570.0" y="1608.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE LETTER</text>
+<text x="570.0" y="1636.0" font-size="16" fill="#9a9086">≈ 90–98 min</text>
+<text x="570.0" y="1666.0" font-size="16.5" font-style="italic" fill="#7d7568">Cliff points out that the letter signed by</text>
+<text x="570.0" y="1689.0" font-size="16.5" font-style="italic" fill="#7d7568">Nikki is Tiffany's handwriting and work</text>
+<text x="570.0" y="1720.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ REVEAL — the letters were Tiffany's all along</text>
+<text x="570.0" y="1773.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">PAT RUNS</text>
+<text x="570.0" y="1801.0" font-size="16" fill="#9a9086">≈ 98–104 min</text>
+<text x="570.0" y="1831.0" font-size="16.5" font-style="italic" fill="#7d7568">Pat runs through the streets looking for</text>
+<text x="570.0" y="1854.0" font-size="16.5" font-style="italic" fill="#7d7568">Tiffany, who has gone missing since the row</text>
+<text x="570.0" y="1885.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ GESTURE — the first thing he has chased</text>
+<text x="570.0" y="1938.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">FIVE POINTS</text>
+<text x="570.0" y="1966.0" font-size="16" fill="#9a9086">≈ 104–118 min</text>
+<text x="570.0" y="1996.0" font-size="16.5" font-style="italic" fill="#7d7568">They perform the routine; the judges hold</text>
+<text x="570.0" y="2019.0" font-size="16.5" font-style="italic" fill="#7d7568">up a 5, and the parlay comes down to it</text>
+<text x="570.0" y="2050.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ CLIMAX — the number that settles the bet</text>
+<text x="570.0" y="2173.0" font-size="20" font-weight="700" fill="#2b2622" letter-spacing="1.1">THE SILVER LINING</text>
+<text x="570.0" y="2201.0" font-size="16" fill="#9a9086">the coda</text>
+<text x="570.0" y="2231.0" font-size="16.5" font-style="italic" fill="#7d7568">Pat stops trying to win Nikki back and</text>
+<text x="570.0" y="2254.0" font-size="16.5" font-style="italic" fill="#7d7568">stays with Tiffany; the bet pays off</text>
+<text x="570.0" y="2285.0" font-size="15.5" font-weight="700" fill="#8a6a1f">▸ ENDING — the silver lining chosen out loud</text>
+<path d="M 99.8 300.0 C 99.8 369.3 298.4 395.7 298.4 465.0 L 317.1 465.0 C 317.1 395.7 118.5 369.3 118.5 300.0 Z" fill="url(#cb-alt-pat)" fill-opacity="1"/>
+<path d="M 298.4 465.0 C 298.4 534.3 100.6 560.7 100.6 630.0 L 119.3 630.0 C 119.3 560.7 317.1 534.3 317.1 465.0 Z" fill="url(#cb-alt-pat)" fill-opacity="1"/>
+<path d="M 100.6 630.0 C 100.6 699.3 294.0 725.7 294.0 795.0 L 312.7 795.0 C 312.7 725.7 119.3 699.3 119.3 630.0 Z" fill="url(#cb-alt-pat)" fill-opacity="1"/>
+<path d="M 294.0 795.0 C 294.0 864.3 294.0 890.7 294.0 960.0 L 312.7 960.0 C 312.7 890.7 312.7 864.3 312.7 795.0 Z" fill="url(#cb-alt-pat)" fill-opacity="1"/>
+<path d="M 294.0 960.0 C 294.0 1029.3 298.9 1055.7 298.9 1125.0 L 317.6 1125.0 C 317.6 1055.7 312.7 1029.3 312.7 960.0 Z" fill="url(#cb-alt-pat)" fill-opacity="1"/>
+<path d="M 298.9 1125.0 C 298.9 1194.3 340.5 1220.7 340.5 1290.0 L 359.2 1290.0 C 359.2 1220.7 317.6 1194.3 317.6 1125.0 Z" fill="url(#cb-alt-pat)" fill-opacity="1"/>
+<path d="M 340.5 1290.0 C 340.5 1359.3 96.0 1385.7 96.0 1455.0 L 114.7 1455.0 C 114.7 1385.7 359.2 1359.3 359.2 1290.0 Z" fill="url(#cb-alt-pat)" fill-opacity="1"/>
+<path d="M 96.0 1455.0 C 96.0 1524.3 298.4 1550.7 298.4 1620.0 L 317.1 1620.0 C 317.1 1550.7 114.7 1524.3 114.7 1455.0 Z" fill="url(#cb-alt-pat)" fill-opacity="1"/>
+<path d="M 298.4 1620.0 C 298.4 1689.3 304.1 1715.7 304.1 1785.0 L 322.9 1785.0 C 322.9 1715.7 317.1 1689.3 317.1 1620.0 Z" fill="url(#cb-alt-pat)" fill-opacity="1"/>
+<path d="M 304.1 1785.0 C 304.1 1854.3 96.0 1880.7 96.0 1950.0 L 114.7 1950.0 C 114.7 1880.7 322.9 1854.3 322.9 1785.0 Z" fill="url(#cb-alt-pat)" fill-opacity="1"/>
+<path d="M 96.0 1950.0 C 96.0 2048.7 294.0 2086.3 294.0 2185.0 L 312.7 2185.0 C 312.7 2086.3 114.7 2048.7 114.7 1950.0 Z" fill="url(#cb-alt-pat)" fill-opacity="1"/>
+<path d="M 341.1 630.0 C 341.1 699.3 315.4 725.7 315.4 795.0 L 333.0 795.0 C 333.0 725.7 358.7 699.3 358.7 630.0 Z" fill="url(#cb-alt-tiffany)" fill-opacity="1"/>
+<path d="M 315.4 795.0 C 315.4 864.3 315.4 890.7 315.4 960.0 L 333.0 960.0 C 333.0 890.7 333.0 864.3 333.0 795.0 Z" fill="url(#cb-alt-tiffany)" fill-opacity="1"/>
+<path d="M 117.4 1950.0 C 117.4 2048.7 315.4 2086.3 315.4 2185.0 L 333.0 2185.0 C 333.0 2086.3 135.0 2048.7 135.0 1950.0 Z" fill="url(#cb-alt-tiffany)" fill-opacity="1"/>
+<path d="M 102.6 1290.0 C 102.6 1359.3 300.6 1385.7 300.6 1455.0 L 313.8 1455.0 C 313.8 1385.7 115.8 1359.3 115.8 1290.0 Z" fill="url(#cb-alt-patsr)" fill-opacity="1"/>
+<path d="M 118.5 1290.0 C 118.5 1359.3 316.5 1385.7 316.5 1455.0 L 326.4 1455.0 C 326.4 1385.7 128.4 1359.3 128.4 1290.0 Z" fill="url(#cb-alt-dolores)" fill-opacity="1"/>
+<text x="109.2" y="63" font-size="24.0" font-weight="700" text-anchor="middle" fill="#1b57c4">Pat</text>
+<text x="349.9" y="60" font-size="20.2" font-weight="700" text-anchor="middle" fill="#6e9078">Pat Sr.</text>
+<text x="126.2" y="98" font-size="17.5" font-weight="700" text-anchor="middle" fill="#9c6552">Dolores</text>
+<line x1="109.2" y1="70" x2="109.2" y2="286.0" stroke="#1b57c4" stroke-width="1" opacity="0.28"/>
+<line x1="349.9" y1="67" x2="349.9" y2="286.0" stroke="#6e9078" stroke-width="1" opacity="0.28"/>
+<line x1="126.2" y1="105" x2="126.2" y2="286.0" stroke="#9c6552" stroke-width="1" opacity="0.28"/>
+<text x="60" y="2357.0" font-size="13" font-weight="700" letter-spacing="1.1" fill="#9a9086">LANES — label size follows strand width, symbol = identity, darkness = weight</text>
+<rect x="60" y="2382" width="19" height="19" rx="2" fill="url(#cb-alt-pat)" fill-opacity="1"/>
+<text x="85" y="2392" font-size="24.0" font-weight="600" fill="#2b2622">Pat</text>
+<rect x="147" y="2382" width="18" height="19" rx="2" fill="url(#cb-alt-tiffany)" fill-opacity="1"/>
+<text x="171" y="2391" font-size="23.3" font-weight="600" fill="#2b2622">Tiffany</text>
+<rect x="285" y="2381" width="13" height="16" rx="2" fill="url(#cb-alt-patsr)" fill-opacity="1"/>
+<text x="304" y="2389" font-size="20.2" font-weight="600" fill="#2b2622">Pat Sr.</text>
+<rect x="405" y="2380" width="11" height="14" rx="2" fill="url(#cb-alt-dolores)" fill-opacity="1"/>
+<text x="421" y="2387" font-size="17.5" font-weight="600" fill="#2b2622">Dolores</text>
+<rect x="511" y="2379" width="11" height="13" rx="2" fill="url(#cb-alt-cliff)" fill-opacity="1"/>
+<text x="526" y="2386" font-size="16.5" font-weight="600" fill="#2b2622">Cliff</text>
+<rect x="595" y="2379" width="11" height="13" rx="2" fill="url(#cb-alt-ronnie)" fill-opacity="1"/>
+<text x="609" y="2385" font-size="15.9" font-weight="600" fill="#2b2622">Ronnie</text>
+<rect x="684" y="2379" width="11" height="12" rx="2" fill="url(#cb-alt-danny)" fill-opacity="1"/>
+<text x="698" y="2385" font-size="15.4" font-weight="600" fill="#2b2622">Danny</text>
+<text x="60" y="2423" font-size="14" font-style="italic" fill="#8b8377">Hatched lane = off-page.</text>
+<g class="beat-rows">
+<rect class="rowmark" id="cbchart-01" data-beat="01" x="0" y="222" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-02" data-beat="02" x="0" y="387" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-03" data-beat="03" x="0" y="552" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-04" data-beat="04" x="0" y="717" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-05" data-beat="05" x="0" y="882" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-06" data-beat="06" x="0" y="1047" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-07" data-beat="07" x="0" y="1212" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-08" data-beat="08" x="0" y="1377" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-09" data-beat="09" x="0" y="1542" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-10" data-beat="10" x="0" y="1707" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-11" data-beat="11" x="0" y="1872" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<rect class="rowmark" id="cbchart-12" data-beat="12" x="0" y="2107" width="1010" height="156" fill="transparent" pointer-events="none"/>
+<a class="beat-link" href="#beat-01"><rect class="hit" x="0" y="222" width="1010" height="156" fill="transparent"/><title>OUT OF THE FACILITY</title></a>
+<a class="beat-link" href="#beat-02"><rect class="hit" x="0" y="387" width="1010" height="156" fill="transparent"/><title>CLIFF'S OFFICE</title></a>
+<a class="beat-link" href="#beat-03"><rect class="hit" x="0" y="552" width="1010" height="156" fill="transparent"/><title>DINNER AT RONNIE'S</title></a>
+<a class="beat-link" href="#beat-04"><rect class="hit" x="0" y="717" width="1010" height="156" fill="transparent"/><title>THE DEAL</title></a>
+<a class="beat-link" href="#beat-05"><rect class="hit" x="0" y="882" width="1010" height="156" fill="transparent"/><title>THE STUDIO</title></a>
+<a class="beat-link" href="#beat-06"><rect class="hit" x="0" y="1047" width="1010" height="156" fill="transparent"/><title>DANNY TURNS UP</title></a>
+<a class="beat-link" href="#beat-07"><rect class="hit" x="0" y="1212" width="1010" height="156" fill="transparent"/><title>PAT SR.'S PARLAY</title></a>
+<a class="beat-link" href="#beat-08"><rect class="hit" x="0" y="1377" width="1010" height="156" fill="transparent"/><title>THE SUNDAY BLOW-UP</title></a>
+<a class="beat-link" href="#beat-09"><rect class="hit" x="0" y="1542" width="1010" height="156" fill="transparent"/><title>THE LETTER</title></a>
+<a class="beat-link" href="#beat-10"><rect class="hit" x="0" y="1707" width="1010" height="156" fill="transparent"/><title>PAT RUNS</title></a>
+<a class="beat-link" href="#beat-11"><rect class="hit" x="0" y="1872" width="1010" height="156" fill="transparent"/><title>FIVE POINTS</title></a>
+<a class="beat-link" href="#beat-12"><rect class="hit" x="0" y="2107" width="1010" height="156" fill="transparent"/><title>THE SILVER LINING</title></a>
+</g>
+<line x1="60" y1="2453.4" x2="950" y2="2453.4" stroke="#ded7cb"/>
+<text x="60" y="2487.4" font-family="Georgia, serif" font-size="31" fill="#22201d">Silver Linings Playbook (2012) — the braid</text>
+<text x="60" y="2513.4" font-size="15.5" fill="#6f675c">12 beats, 7 lanes, 122 minutes. Time runs down the page.</text>
+<text x="60" y="2539.4" font-size="14.5" font-style="italic" fill="#9a9086">Row spacing widens before the coda — time passes there.</text>
+<text x="60" y="2565.4" font-size="14.5" font-style="italic" fill="#9a9086">Each beat names the rubric category its shape belongs to.</text>
+<text x="60" y="2591.4" font-size="14.5" font-style="italic" fill="#9a9086">Scored 26/30 on the rubric</text>
+<text x="60" y="2617.4" font-size="14.5" font-style="italic" fill="#9a9086">Colour-blind mode: each strand carries its own symbol; the darker the ribbon, the heavier the character. Hue is decoration only.</text>
+</svg>

@@ -1,0 +1,455 @@
+{
+ "H": 2621,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "cliff": [
+    "Cliff",
+    16,
+    "#b09a4e"
+   ],
+   "danny": [
+    "Danny",
+    14,
+    "#6f8f96"
+   ],
+   "dolores": [
+    "Dolores",
+    18,
+    "#9c6552"
+   ],
+   "pat": [
+    "Pat",
+    34,
+    "#1b57c4"
+   ],
+   "patsr": [
+    "Pat Sr.",
+    24,
+    "#6e9078"
+   ],
+   "ronnie": [
+    "Ronnie",
+    15,
+    "#8d7fa8"
+   ],
+   "tiffany": [
+    "Tiffany",
+    32,
+    "#d0316a"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "OUT OF THE FACILITY",
+    "cap": [
+     "Pat comes home after eight months; Nikki",
+     "has a restraining order and he has a plan"
+    ],
+    "cap_extra": [
+     "▸ OPENING — a man rebuilding on a broken plan",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "pat",
+     "dolores",
+     "patsr"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "pat",
+       "dolores"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "patsr"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–10 min",
+    "stubs": []
+   },
+   {
+    "beat": "CLIFF'S OFFICE",
+    "cap": [
+     "His therapist Cliff wants him back on the",
+     "medication; Pat insists that he is fine"
+    ],
+    "cap_extra": [
+     "▸ ROUTINE — the help he keeps refusing",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "cliff"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "pat",
+       "cliff"
+      ]
+     ]
+    ],
+    "loc": "≈ 10–18 min",
+    "stubs": []
+   },
+   {
+    "beat": "DINNER AT RONNIE'S",
+    "cap": [
+     "At his best friend's dinner Pat meets",
+     "Tiffany, a widow, and they swap diagnoses"
+    ],
+    "cap_extra": [
+     "▸ MEET-CUTE — two griefs comparing notes",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "tiffany",
+     "ronnie"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "pat",
+       "ronnie"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "tiffany"
+      ]
+     ]
+    ],
+    "loc": "≈ 20–28 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE DEAL",
+    "cap": [
+     "Tiffany offers to carry letters to Nikki if",
+     "Pat trains with her for a dance contest"
+    ],
+    "cap_extra": [
+     "▸ THE DEAL — a favour that is really a bet",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "pat",
+       "tiffany"
+      ]
+     ]
+    ],
+    "loc": "≈ 28–38 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE STUDIO",
+    "cap": [
+     "They rehearse the routine after hours; he",
+     "reads Nikki's letters and starts to change"
+    ],
+    "cap_extra": [
+     "▸ TRAINING — the two of them, getting better",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "pat",
+       "tiffany"
+      ]
+     ]
+    ],
+    "loc": "≈ 38–58 min",
+    "stubs": []
+   },
+   {
+    "beat": "DANNY TURNS UP",
+    "cap": [
+     "Danny, his friend from the ward, shows up",
+     "at the house and pushes him to keep going"
+    ],
+    "cap_extra": [
+     "▸ BEST FRIEND — the one who got out first",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "danny"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "pat",
+       "danny"
+      ]
+     ]
+    ],
+    "loc": "≈ 58–66 min",
+    "stubs": []
+   },
+   {
+    "beat": "PAT SR.'S PARLAY",
+    "cap": [
+     "Pat's father bets the family money on the",
+     "Eagles and on his son's dance score"
+    ],
+    "cap_extra": [
+     "▸ SUBPLOT — the father's superstition and debt",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "patsr",
+       "dolores"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "pat"
+      ]
+     ]
+    ],
+    "loc": "≈ 66–78 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE SUNDAY BLOW-UP",
+    "cap": [
+     "Game day ends in shouting between Pat and",
+     "his father; Tiffany walks out of the house"
+    ],
+    "cap_extra": [
+     "▸ FIGHT — everyone convinced they are right",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "pat",
+       "tiffany"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "patsr",
+       "dolores"
+      ]
+     ]
+    ],
+    "loc": "≈ 78–90 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE LETTER",
+    "cap": [
+     "Cliff points out that the letter signed by",
+     "Nikki is Tiffany's handwriting and work"
+    ],
+    "cap_extra": [
+     "▸ REVEAL — the letters were Tiffany's all along",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "pat",
+       "cliff"
+      ]
+     ]
+    ],
+    "loc": "≈ 90–98 min",
+    "stubs": []
+   },
+   {
+    "beat": "PAT RUNS",
+    "cap": [
+     "Pat runs through the streets looking for",
+     "Tiffany, who has gone missing since the row"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — the first thing he has chased",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "pat"
+      ]
+     ]
+    ],
+    "loc": "≈ 98–104 min",
+    "stubs": []
+   },
+   {
+    "beat": "FIVE POINTS",
+    "cap": [
+     "They perform the routine; the judges hold",
+     "up a 5, and the parlay comes down to it"
+    ],
+    "cap_extra": [
+     "▸ CLIMAX — the number that settles the bet",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "pat",
+       "tiffany"
+      ]
+     ],
+     [
+      470.0,
+      [
+       "patsr",
+       "dolores"
+      ]
+     ]
+    ],
+    "loc": "≈ 104–118 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE SILVER LINING",
+    "cap": [
+     "Pat stops trying to win Nikki back and",
+     "stays with Tiffany; the bet pays off"
+    ],
+    "cap_extra": [
+     "▸ ENDING — the silver lining chosen out loud",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "pat",
+       "tiffany"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "cliff": 16.5,
+   "danny": 15.4,
+   "dolores": 17.5,
+   "pat": 24.0,
+   "patsr": 20.2,
+   "ronnie": 15.9,
+   "tiffany": 23.3
+  },
+  "legend_font": {
+   "cliff": 16.5,
+   "danny": 15.4,
+   "dolores": 17.5,
+   "pat": 24.0,
+   "patsr": 20.2,
+   "ronnie": 15.9,
+   "tiffany": 23.3
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "pat",
+   "tiffany",
+   "patsr",
+   "dolores",
+   "cliff",
+   "ronnie",
+   "danny"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "Silver Linings Playbook (2012) — the braid",
+    "title"
+   ],
+   [
+    "12 beats, 7 lanes, 122 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 26/30 on the rubric",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   1950.0,
+   2185.0
+  ]
+ }
+}

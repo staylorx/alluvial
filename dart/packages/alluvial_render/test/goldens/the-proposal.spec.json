@@ -1,0 +1,428 @@
+{
+ "H": 2456,
+ "lane_overlaps": [],
+ "legend_rows": 1,
+ "spec": {
+  "CAPX": 570.0,
+  "LANE_HI": 545.0,
+  "W": 1010,
+  "bands": [],
+  "cb_safe": false,
+  "char": {
+   "andrew": [
+    "Andrew",
+    32,
+    "#d0316a"
+   ],
+   "annie": [
+    "Annie",
+    16,
+    "#b09a4e"
+   ],
+   "bob": [
+    "Bob",
+    12,
+    "#6f8f96"
+   ],
+   "gertrude": [
+    "Gertrude",
+    13,
+    "#8d7fa8"
+   ],
+   "grace": [
+    "Grace",
+    16,
+    "#9c6552"
+   ],
+   "joe": [
+    "Joe",
+    18,
+    "#6e9078"
+   ],
+   "margaret": [
+    "Margaret",
+    34,
+    "#1b57c4"
+   ]
+  },
+  "cols": [
+   {
+    "beat": "THE DEPORTATION PROBLEM",
+    "cap": [
+     "Margaret, a Canadian editor, faces",
+     "deportation and forces Andrew to marry her"
+    ],
+    "cap_extra": [
+     "▸ SETUP — a sham marriage is proposed",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "margaret",
+     "andrew",
+     "bob"
+    ],
+    "groups": [
+     [
+      110.0,
+      [
+       "margaret",
+       "andrew"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "bob"
+      ]
+     ]
+    ],
+    "loc": "≈ 0–12 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE REHEARSAL",
+    "cap": [
+     "they memorise how they met and the proposal;",
+     "the immigration interview is days away"
+    ],
+    "cap_extra": [
+     "▸ PLAN — the lie gets a script",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "margaret",
+       "andrew"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "bob"
+      ]
+     ]
+    ],
+    "loc": "≈ 12–22 min",
+    "stubs": []
+   },
+   {
+    "beat": "FLIGHT TO SITKA",
+    "cap": [
+     "Andrew takes Margaret to Alaska for his",
+     "grandmother's 90th birthday"
+    ],
+    "cap_extra": [
+     "▸ ARRIVAL — the lie meets the family",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "joe",
+     "grace",
+     "annie"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "margaret",
+       "andrew",
+       "joe",
+       "grace",
+       "annie"
+      ]
+     ]
+    ],
+    "loc": "≈ 22–32 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE ENGAGEMENT DINNER",
+    "cap": [
+     "Margaret announces the engagement; Annie is",
+     "delighted and the family is stunned"
+    ],
+    "cap_extra": [
+     "▸ THE FAMILY — a bear hug, not a handshake",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "margaret",
+       "andrew",
+       "joe",
+       "grace",
+       "annie"
+      ]
+     ]
+    ],
+    "loc": "≈ 32–44 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE FOREST",
+    "cap": [
+     "they bump into each other naked in the",
+     "woods; the lie starts to feel real"
+    ],
+    "cap_extra": [
+     "▸ ATTRACTION — the first crack",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "margaret",
+       "andrew"
+      ]
+     ]
+    ],
+    "loc": "≈ 44–54 min",
+    "stubs": []
+   },
+   {
+    "beat": "JOE AND ANDREW",
+    "cap": [
+     "Joe presses Andrew to stay in Sitka;",
+     "father and son argue"
+    ],
+    "cap_extra": [
+     "▸ TENSION — the town he fled",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "andrew",
+       "joe",
+       "grace"
+      ]
+     ]
+    ],
+    "loc": "≈ 54–64 min",
+    "stubs": []
+   },
+   {
+    "beat": "GERTRUDE ARRIVES",
+    "cap": [
+     "Andrew's ex Gertrude turns up and Margaret",
+     "must play the jealous fiancee"
+    ],
+    "cap_extra": [
+     "▸ COMPLICATION — the old flame",
+     "#8a6a1f"
+    ],
+    "enter": [
+     "gertrude"
+    ],
+    "groups": [
+     [
+      470.0,
+      [
+       "margaret",
+       "andrew",
+       "gertrude",
+       "grace",
+       "annie"
+      ]
+     ]
+    ],
+    "loc": "≈ 64–72 min",
+    "stubs": []
+   },
+   {
+    "beat": "GRACE AND MARGARET",
+    "cap": [
+     "Grace warms to Margaret and the family",
+     "begins to treat the couple as real"
+    ],
+    "cap_extra": [
+     "▸ WARMTH — she starts to belong",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "margaret",
+       "grace",
+       "annie"
+      ]
+     ]
+    ],
+    "loc": "≈ 72–80 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE INTERVIEW",
+    "cap": [
+     "the immigration officer catches them out;",
+     "Andrew confesses the scheme"
+    ],
+    "cap_extra": [
+     "▸ BREAKUP — the lie collapses",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "margaret",
+       "andrew"
+      ]
+     ]
+    ],
+    "loc": "≈ 80–90 min",
+    "stubs": []
+   },
+   {
+    "beat": "THE AIRPORT CHASE",
+    "cap": [
+     "Andrew races to the airport and asks",
+     "Margaret to stay; she says yes"
+    ],
+    "cap_extra": [
+     "▸ GESTURE — he goes public",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      110.0,
+      [
+       "margaret",
+       "andrew"
+      ]
+     ],
+     [
+      536.1,
+      [
+       "bob"
+      ]
+     ]
+    ],
+    "loc": "≈ 90–100 min",
+    "stubs": []
+   },
+   {
+    "beat": "CODA",
+    "cap": [
+     "the arrangement becomes real; Margaret",
+     "and Andrew stay together in New York"
+    ],
+    "cap_extra": [
+     "▸ PAYOFF — the merger is a marriage",
+     "#8a6a1f"
+    ],
+    "enter": [],
+    "groups": [
+     [
+      470.0,
+      [
+       "margaret",
+       "andrew"
+      ]
+     ]
+    ],
+    "loc": "the coda",
+    "stubs": []
+   }
+  ],
+  "dashed": {},
+  "extra_gap": 22,
+  "fonts": {
+   "band": 14,
+   "beat": 20,
+   "cap": 16.5,
+   "hard": 16.5,
+   "legend_title": 13,
+   "loc": 16,
+   "sub": 15.5,
+   "sub2": 14.5,
+   "title": 31
+  },
+  "label_font": {
+   "andrew": 23.3,
+   "annie": 16.5,
+   "bob": 14.3,
+   "gertrude": 14.8,
+   "grace": 16.5,
+   "joe": 17.5,
+   "margaret": 24.0
+  },
+  "legend_font": {
+   "andrew": 23.3,
+   "annie": 16.5,
+   "bob": 14.3,
+   "gertrude": 14.8,
+   "grace": 16.5,
+   "joe": 17.5,
+   "margaret": 24.0
+  },
+  "legend_note": "Hatched lane = off-page.",
+  "legend_title": "LANES — label size follows strand width",
+  "line_cap": 23,
+  "mirror": false,
+  "order": [
+   "margaret",
+   "andrew",
+   "joe",
+   "grace",
+   "annie",
+   "gertrude",
+   "bob"
+  ],
+  "origin": 330.0,
+  "pattern_prefix": "",
+  "rowmark_prefix": "chart",
+  "scale": 0.55,
+  "spine_old": 500.0,
+  "tiers": 4,
+  "title": [
+   [
+    "The Proposal (2009) — the braid",
+    "title"
+   ],
+   [
+    "11 beats, 7 lanes, 107 minutes. Time runs down the page.",
+    "sub"
+   ],
+   [
+    "Row spacing widens before the coda — time passes there.",
+    "note"
+   ],
+   [
+    "Each beat names the rubric category its shape belongs to.",
+    "note"
+   ],
+   [
+    "Scored 24/30 on the rubric",
+    "note"
+   ]
+  ],
+  "ys": [
+   300.0,
+   465.0,
+   630.0,
+   795.0,
+   960.0,
+   1125.0,
+   1290.0,
+   1455.0,
+   1620.0,
+   1785.0,
+   2020.0
+  ]
+ }
+}
