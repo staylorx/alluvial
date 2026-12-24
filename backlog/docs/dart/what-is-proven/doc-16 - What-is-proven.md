@@ -1,11 +1,10 @@
 ---
 id: doc-16
 title: What is proven
-type: other
 created_date: '2026-11-08T18:54:00Z'
+updated_date: '2026-12-24T22:24:02Z'
+type: other
 ---
-
-
 ## What is proven
 
 Measured against the real store. The figures below were taken when it held 30
@@ -23,11 +22,16 @@ counts have moved by one — see ALL-34 for the stale assertions.
 - **Write cycle** — `format --apply` over a copy of the whole store writes 33
   stories, refuses 2, creates no file, loses none, and leaves 34/35 files
   byte-identical to the originals.
-- **Byte-identity gate** — the reference corpus is rendered by the Python pipeline
-  itself (`python dart/tool/render_reference.py <dir>`): each braid work × the
-  three treatments the pages embed, plus every two-clock chart, with the spec JSON
-  beside each — 98 artifacts at 36 works. Dart reproduces them; the gate is
-  byte-identity with the Python engine, not "looks right".
+- **Byte-identity gate** — the reference corpus the retired Python pipeline
+  rendered is committed as goldens at
+  `dart/packages/alluvial_render/test/goldens/` with a manifest that counts and
+  hashes every file: 133 SVG artifacts at today's 37 stories (each braid × the
+  four treatments the pages embed, plus every two-clock chart), the spec JSON
+  beside each default, and CPython's own `numbers.tsv`. Dart reproduces them
+  byte for byte; the gate needs no interpreter and cannot skip. RETIRED
+  2026-12-24 (ALL-81): the Python generator `dart/tool/render_reference.py` is
+  gone — a deliberate refresh is `dart run tool/render_goldens.dart`, which
+  reproduces the frozen bytes exactly.
 - **Gate status** — `dart pub get` resolves (3 packages currently have newer
   versions outside constraints); `dart analyze --fatal-infos --fatal-warnings` is
   clean (zero diagnostics); `dart build cli` builds
@@ -42,5 +46,5 @@ counts have moved by one — see ALL-34 for the stale assertions.
 - **Known divergence — resolved 2026-11-27.** `hamlet` used to be the one real
   content divergence (`hamlet.svg`, `hamlet.cb.svg` differed in one `<text`
   span) because the Dart builder hardcoded the film subtitle for every form; it
-  now follows the story's `expression` like the reference does. All 98 reference
+  now follows the story's `expression` like the reference does. All reference
   artifacts are byte-identical.
