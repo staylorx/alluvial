@@ -4,9 +4,10 @@ slug: notting-hill
 title: "Notting Hill"
 year: 1999
 runtime_min: 124
+rubric: romcom-27
 rubric_score: 27
-chart_path: /movies/notting-hill/
-data_source: hermes/projects/alluvial/films/notting-hill.json
+score_note: "27 points on the rubric"
+chart_path: /stories/notting-hill/
 lanes: 7
 beats: 11
 layout: computed
@@ -18,12 +19,12 @@ order:
   - max
   - bella
   - bernie
-score_note: "27 points on the rubric"
+note_hash: a90e35f972611efaf2b6aba403f7ef15
 ---
 
 # Notting Hill (1999) — beat skeleton
 
-**11 beats · 7 lanes · rubric score 27**  ·  page: ``  ·  from `films/notting-hill.json`
+**11 beats · 7 lanes · rubric score 27**  ·  page: `/stories/notting-hill/`  ·  from `stories/notting-hill.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -100,6 +101,7 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 - **at:** ≈ 45–55 min
 - **on screen:** Will | Anna | Spike
 - **off page:** Honey, Max, Bella, Bernie
+- **exiting:** 
 - **rubric:** —
 - **caption:** he hears a man in her suite
 - **caption:** and leaves without knocking
@@ -179,7 +181,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

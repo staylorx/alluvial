@@ -4,9 +4,10 @@ slug: isn-t-it-romantic
 title: "Isn't It Romantic"
 year: 2019
 runtime_min: 88
+rubric: romcom-27
 rubric_score: 21
-chart_path: /movies/isn-t-it-romantic/
-data_source: hermes/projects/alluvial/films/isn-t-it-romantic.json
+score_note: "the parody earns the categories it is taking apart"
+chart_path: /stories/isn-t-it-romantic/
 lanes: 6
 beats: 11
 layout: computed
@@ -17,12 +18,12 @@ order:
   - whitney
   - donny
   - isabella
-score_note: "the parody earns the categories it is taking apart"
+note_hash: f878a12790ee926438883e99e3a2fa81
 ---
 
 # Isn't It Romantic (2019) — beat skeleton
 
-**11 beats · 6 lanes · rubric score 21**  ·  page: ``  ·  from `films/isn-t-it-romantic.json`
+**11 beats · 6 lanes · rubric score 21**  ·  page: `/stories/isn-t-it-romantic/`  ·  from `stories/isn-t-it-romantic.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -183,7 +184,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

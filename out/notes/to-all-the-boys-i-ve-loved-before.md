@@ -4,9 +4,11 @@ slug: to-all-the-boys-i-ve-loved-before
 title: "To All the Boys I've Loved Before"
 year: 2018
 runtime_min: 99
+rubric: romcom-27
 rubric_score: 24
-chart_path: /movies/to-all-the-boys-i-ve-loved-before/
-data_source: hermes/projects/alluvial/films/to-all-the-boys-i-ve-loved-before.json
+score_note: "the letters start the plot; after the diner the pair share a lane to the end"
+legend_object: "the hatbox of unsent letters"
+chart_path: /stories/to-all-the-boys-i-ve-loved-before/
 lanes: 7
 beats: 12
 layout: computed
@@ -18,13 +20,12 @@ order:
   - josh
   - gen
   - chris
-score_note: "the letters start the plot; after the diner the pair share a lane to the end"
-legend_object: "the hatbox of unsent letters"
+note_hash: 1366ab9273b369b299b4d3cef3ef1dff
 ---
 
 # To All the Boys I've Loved Before (2018) — beat skeleton
 
-**12 beats · 7 lanes · rubric score 24**  ·  page: ``  ·  from `films/to-all-the-boys-i-ve-loved-before.json`
+**12 beats · 7 lanes · rubric score 24**  ·  page: `/stories/to-all-the-boys-i-ve-loved-before/`  ·  from `stories/to-all-the-boys-i-ve-loved-before.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -200,7 +201,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

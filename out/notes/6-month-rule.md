@@ -4,9 +4,10 @@ slug: 6-month-rule
 title: "6 Month Rule"
 year: 2011
 runtime_min: 100
+rubric: romcom-27
 rubric_score: 19
-chart_path: /movies/6-month-rule/
-data_source: hermes/projects/alluvial/films/6-month-rule.json
+score_note: "a small indie comedy about the rules of not committing"
+chart_path: /stories/6-month-rule/
 lanes: 6
 beats: 12
 layout: computed
@@ -17,12 +18,12 @@ order:
   - julian
   - wendy
   - claire
-score_note: "a small indie comedy about the rules of not committing"
+note_hash: 79d9af9a7848b660099b1c13f4be2336
 ---
 
 # 6 Month Rule (2011) — beat skeleton
 
-**12 beats · 6 lanes · rubric score 19**  ·  page: ``  ·  from `films/6-month-rule.json`
+**12 beats · 6 lanes · rubric score 19**  ·  page: `/stories/6-month-rule/`  ·  from `stories/6-month-rule.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -195,7 +196,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

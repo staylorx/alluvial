@@ -4,9 +4,10 @@ slug: anyone-but-you
 title: "Anyone But You"
 year: 2023
 runtime_min: 103
+rubric: romcom-27
 rubric_score: 20
-chart_path: /movies/anyone-but-you/
-data_source: hermes/projects/alluvial/films/anyone-but-you.json
+score_note: "a fake-dating machine, run at full speed"
+chart_path: /stories/anyone-but-you/
 lanes: 7
 beats: 11
 layout: computed
@@ -18,12 +19,12 @@ order:
   - claudia
   - margaret
   - jonathan
-score_note: "a fake-dating machine, run at full speed"
+note_hash: 3e9afe9cd8ee47ea5ecb1d44ad036c85
 ---
 
 # Anyone But You (2023) — beat skeleton
 
-**11 beats · 7 lanes · rubric score 20**  ·  page: ``  ·  from `films/anyone-but-you.json`
+**11 beats · 7 lanes · rubric score 20**  ·  page: `/stories/anyone-but-you/`  ·  from `stories/anyone-but-you.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -184,7 +185,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

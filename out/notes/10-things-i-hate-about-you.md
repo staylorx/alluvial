@@ -4,9 +4,10 @@ slug: 10-things-i-hate-about-you
 title: "10 Things I Hate About You"
 year: 1999
 runtime_min: 97
+rubric: romcom-27
 rubric_score: 28
-chart_path: /movies/10-things-i-hate-about-you/
-data_source: hermes/projects/alluvial/films/10-things-i-hate-about-you.json
+score_note: "top band: the meet, the pairing and the public breakup all fire"
+chart_path: /stories/10-things-i-hate-about-you/
 lanes: 7
 beats: 11
 layout: computed
@@ -18,12 +19,12 @@ order:
   - joey
   - michael
   - walter
-score_note: "top band: the meet, the pairing and the public breakup all fire"
+note_hash: fcce37bc6716e78fda0f544786d4a066
 ---
 
 # 10 Things I Hate About You (1999) — beat skeleton
 
-**11 beats · 7 lanes · rubric score 28**  ·  page: ``  ·  from `films/10-things-i-hate-about-you.json`
+**11 beats · 7 lanes · rubric score 28**  ·  page: `/stories/10-things-i-hate-about-you/`  ·  from `stories/10-things-i-hate-about-you.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -182,7 +183,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

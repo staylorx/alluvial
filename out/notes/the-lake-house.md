@@ -4,9 +4,11 @@ slug: the-lake-house
 title: "The Lake House"
 year: 2006
 runtime_min: 99
+rubric: romcom-27
 rubric_score: 19
-chart_path: /movies/the-lake-house/
-data_source: hermes/projects/alluvial/films/the-lake-house.json
+score_note: "two letters, one mailbox: the leads share a year only at the end"
+legend_object: "the mailbox"
+chart_path: /stories/the-lake-house/
 lanes: 4
 beats: 11
 layout: computed
@@ -15,13 +17,12 @@ order:
   - alex
   - morgan
   - simon
-score_note: "two letters, one mailbox: the leads share a year only at the end"
-legend_object: "the mailbox"
+note_hash: 41c8547eed324f86407c02de26ff51e2
 ---
 
 # The Lake House (2006) — beat skeleton
 
-**11 beats · 4 lanes · rubric score 19**  ·  page: ``  ·  from `films/the-lake-house.json`
+**11 beats · 4 lanes · rubric score 19**  ·  page: `/stories/the-lake-house/`  ·  from `stories/the-lake-house.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -181,7 +182,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

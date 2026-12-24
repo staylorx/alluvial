@@ -4,9 +4,9 @@ slug: love-actually
 title: "Love Actually"
 year: 2003
 runtime_min: 135
+rubric: romcom-27
 rubric_score: 19
-chart_path: /movies/love-actually/
-data_source: hermes/projects/alluvial/films/love-actually.json
+chart_path: /stories/love-actually/
 lanes: 8
 beats: 12
 layout: computed
@@ -19,11 +19,12 @@ order:
   - harry
   - aurelia
   - others
+note_hash: 850c6b641fe26286dc8c920ebbbc4b40
 ---
 
 # Love Actually (2003) — beat skeleton
 
-**12 beats · 8 lanes · rubric score 19**  ·  page: ``  ·  from `films/love-actually.json`
+**12 beats · 8 lanes · rubric score 19**  ·  page: `/stories/love-actually/`  ·  from `stories/love-actually.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -200,9 +201,9 @@ An ensemble gets one shared lane on the chart, so the individual threads live he
 | Daniel & Sam (& Joanna) | Daniel, Sam | 6, 8, 11, 12 | widower and stepson; drums for the concert; the airport run |
 | Harry & Karen (& Mia) | Harry, Karen | 7, 10 | the necklace, the Joni Mitchell CD, and a marriage that does not end on screen |
 | Mark, Juliet & Peter | others | 9 | the wedding video, the cue cards, and a confession that asks for nothing |
-| Sarah & Karl (& Michael) | others | — | NO BEAT OF ITS OWN. She keeps choosing her brother on the phone; the thread ends unresolved |
-| John & Judy — the stand-ins | others | — | NO BEAT OF ITS OWN. Two body doubles who fake intimacy all day and cannot manage it for real |
-| Colin in Milwaukee | others | — | NO BEAT OF ITS OWN. The accent sells; the broadest joke in the film |
+| Sarah & Karl (& Michael) | others |  | NO BEAT OF ITS OWN. She keeps choosing her brother on the phone; the thread ends unresolved |
+| John & Judy — the stand-ins | others |  | NO BEAT OF ITS OWN. Two body doubles who fake intimacy all day and cannot manage it for real |
+| Colin in Milwaukee | others |  | NO BEAT OF ITS OWN. The accent sells; the broadest joke in the film |
 
 ## 4 · Provenance and limits
 
@@ -211,7 +212,6 @@ An ensemble gets one shared lane on the chart, so the individual threads live he
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

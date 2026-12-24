@@ -4,9 +4,9 @@ slug: the-proposal
 title: "The Proposal"
 year: 2009
 runtime_min: 107
+rubric: romcom-27
 rubric_score: 24
-chart_path: /movies/the-proposal/
-data_source: hermes/projects/alluvial/films/the-proposal.json
+chart_path: /stories/the-proposal/
 lanes: 7
 beats: 11
 layout: computed
@@ -18,11 +18,12 @@ order:
   - annie
   - gertrude
   - bob
+note_hash: 80e7ea703c1ecbff062e9e65be155161
 ---
 
 # The Proposal (2009) — beat skeleton
 
-**11 beats · 7 lanes · rubric score 24**  ·  page: ``  ·  from `films/the-proposal.json`
+**11 beats · 7 lanes · rubric score 24**  ·  page: `/stories/the-proposal/`  ·  from `stories/the-proposal.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -179,7 +180,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

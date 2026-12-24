@@ -4,9 +4,10 @@ slug: knocked-up
 title: "Knocked Up"
 year: 2007
 runtime_min: 129
+rubric: romcom-27
 rubric_score: 22
-chart_path: /movies/knocked-up/
-data_source: hermes/projects/alluvial/films/knocked-up.json
+score_note: "the rare comedy that keeps the marriage in frame"
+chart_path: /stories/knocked-up/
 lanes: 5
 beats: 11
 layout: computed
@@ -16,12 +17,12 @@ order:
   - debbie
   - pete
   - friends
-score_note: "the rare comedy that keeps the marriage in frame"
+note_hash: 35de40d3d12c22b5e85f98de72f905c4
 ---
 
 # Knocked Up (2007) — beat skeleton
 
-**11 beats · 5 lanes · rubric score 22**  ·  page: ``  ·  from `films/knocked-up.json`
+**11 beats · 5 lanes · rubric score 22**  ·  page: `/stories/knocked-up/`  ·  from `stories/knocked-up.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -179,7 +180,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

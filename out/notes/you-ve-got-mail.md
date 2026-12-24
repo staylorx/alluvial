@@ -4,9 +4,10 @@ slug: you-ve-got-mail
 title: "You've Got Mail"
 year: 1998
 runtime_min: 119
+rubric: romcom-27
 rubric_score: 24
-chart_path: /movies/you-ve-got-mail/
-data_source: hermes/projects/alluvial/films/you-ve-got-mail.json
+score_note: "the chemistry lives in the inbox, not the room"
+chart_path: /stories/you-ve-got-mail/
 lanes: 8
 beats: 11
 layout: computed
@@ -19,12 +20,12 @@ order:
   - birdie
   - george
   - christina
-score_note: "the chemistry lives in the inbox, not the room"
+note_hash: d385fc1d705c88c13ab36babd985d3cb
 ---
 
 # You've Got Mail (1998) — beat skeleton
 
-**11 beats · 8 lanes · rubric score 24**  ·  page: ``  ·  from `films/you-ve-got-mail.json`
+**11 beats · 8 lanes · rubric score 24**  ·  page: `/stories/you-ve-got-mail/`  ·  from `stories/you-ve-got-mail.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -185,7 +186,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

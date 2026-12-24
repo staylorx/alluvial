@@ -4,9 +4,10 @@ slug: about-time
 title: "About Time"
 year: 2013
 runtime_min: 123
+rubric: romcom-27
 rubric_score: 27
-chart_path: /movies/about-time/
-data_source: hermes/projects/alluvial/films/about-time.json
+score_note: "a wistful 27; the rubric cannot hear the jokes"
+chart_path: /stories/about-time/
 lanes: 7
 beats: 11
 layout: computed
@@ -18,12 +19,12 @@ order:
   - charlotte
   - harry
   - jay
-score_note: "a wistful 27; the rubric cannot hear the jokes"
+note_hash: 8dcc0c1d3d45fe5d21db14b95559f3df
 ---
 
 # About Time (2013) — beat skeleton
 
-**11 beats · 7 lanes · rubric score 27**  ·  page: ``  ·  from `films/about-time.json`
+**11 beats · 7 lanes · rubric score 27**  ·  page: `/stories/about-time/`  ·  from `stories/about-time.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -145,6 +146,7 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 - **at:** ≈ 88–98 min
 - **on screen:** Tim + Dad | Mary + Kit Kat | Jay
 - **off page:** Charlotte, Harry
+- **exiting:** Dad
 - **rubric:** breakup (5)
 - **caption:** he keeps going back to the beach
 - **caption:** because going back is all that is left
@@ -156,7 +158,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 - **at:** ≈ 98–108 min
 - **on screen:** Tim + Mary | Kit Kat | Jay
 - **off page:** Dad, Charlotte, Harry
-- **exiting:** Dad
 - **rubric:** —
 - **caption:** a third child means never seeing Dad
 - **caption:** again, and he chooses the living
@@ -181,7 +182,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

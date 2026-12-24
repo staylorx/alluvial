@@ -4,9 +4,9 @@ slug: silver-linings-playbook
 title: "Silver Linings Playbook"
 year: 2012
 runtime_min: 122
+rubric: romcom-27
 rubric_score: 26
-chart_path: /movies/silver-linings-playbook/
-data_source: hermes/projects/alluvial/films/silver-linings-playbook.json
+chart_path: /stories/silver-linings-playbook/
 lanes: 7
 beats: 12
 layout: computed
@@ -18,11 +18,12 @@ order:
   - cliff
   - ronnie
   - danny
+note_hash: 808ca9a4be426065eb3933fedb4bff35
 ---
 
 # Silver Linings Playbook (2012) — beat skeleton
 
-**12 beats · 7 lanes · rubric score 26**  ·  page: ``  ·  from `films/silver-linings-playbook.json`
+**12 beats · 7 lanes · rubric score 26**  ·  page: `/stories/silver-linings-playbook/`  ·  from `stories/silver-linings-playbook.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -191,7 +192,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

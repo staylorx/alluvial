@@ -4,9 +4,11 @@ slug: bridget-jones-s-diary
 title: "Bridget Jones's Diary"
 year: 2001
 runtime_min: 96
+rubric: romcom-27
 rubric_score: 27
-chart_path: /movies/bridget-jones-s-diary/
-data_source: hermes/projects/alluvial/films/bridget-jones-s-diary.json
+score_note: "27 points on the rubric"
+legend_object: "the diary"
+chart_path: /stories/bridget-jones-s-diary/
 lanes: 8
 beats: 11
 layout: computed
@@ -19,13 +21,12 @@ order:
   - shazzer
   - jude
   - tom
-score_note: "27 points on the rubric"
-legend_object: "the diary"
+note_hash: 4baa120e96df48b81b024f604cdeef5c
 ---
 
 # Bridget Jones's Diary (2001) — beat skeleton
 
-**11 beats · 8 lanes · rubric score 27**  ·  page: ``  ·  from `films/bridget-jones-s-diary.json`
+**11 beats · 8 lanes · rubric score 27**  ·  page: `/stories/bridget-jones-s-diary/`  ·  from `stories/bridget-jones-s-diary.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -188,7 +189,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

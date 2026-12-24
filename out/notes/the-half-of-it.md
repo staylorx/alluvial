@@ -4,9 +4,10 @@ slug: the-half-of-it
 title: "The Half of It"
 year: 2020
 runtime_min: 104
+rubric: romcom-27
 rubric_score: 25
-chart_path: /movies/the-half-of-it/
-data_source: hermes/projects/alluvial/films/the-half-of-it.json
+score_note: "chemistry in the letters, a bff turn and two gestures"
+chart_path: /stories/the-half-of-it/
 lanes: 6
 beats: 11
 layout: computed
@@ -17,12 +18,12 @@ order:
   - trig
   - edwin
   - others
-score_note: "chemistry in the letters, a bff turn and two gestures"
+note_hash: c37806f38890f60146f2dfb72e54be10
 ---
 
 # The Half of It (2020) — beat skeleton
 
-**11 beats · 6 lanes · rubric score 25**  ·  page: ``  ·  from `films/the-half-of-it.json`
+**11 beats · 6 lanes · rubric score 25**  ·  page: `/stories/the-half-of-it/`  ·  from `stories/the-half-of-it.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -179,7 +180,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

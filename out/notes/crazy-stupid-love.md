@@ -4,9 +4,10 @@ slug: crazy-stupid-love
 title: "Crazy, Stupid, Love"
 year: 2011
 runtime_min: 118
+rubric: romcom-27
 rubric_score: 24
-chart_path: /movies/crazy-stupid-love/
-data_source: hermes/projects/alluvial/films/crazy-stupid-love.json
+score_note: "the ensemble keeps splitting into pairs that then collide"
+chart_path: /stories/crazy-stupid-love/
 lanes: 6
 beats: 10
 layout: computed
@@ -17,12 +18,12 @@ order:
   - hannah
   - robbie
   - jessica
-score_note: "the ensemble keeps splitting into pairs that then collide"
+note_hash: f8ae905c43066b19301bac7ef036ab79
 ---
 
 # Crazy, Stupid, Love (2011) — beat skeleton
 
-**10 beats · 6 lanes · rubric score 24**  ·  page: ``  ·  from `films/crazy-stupid-love.json`
+**10 beats · 6 lanes · rubric score 24**  ·  page: `/stories/crazy-stupid-love/`  ·  from `stories/crazy-stupid-love.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -166,7 +167,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

@@ -4,9 +4,10 @@ slug: 50-first-dates
 title: "50 First Dates"
 year: 2004
 runtime_min: 99
+rubric: romcom-27
 rubric_score: 26
-chart_path: /movies/50-first-dates/
-data_source: hermes/projects/alluvial/films/50-first-dates.json
+score_note: "the loop is worldbuilding, which is the whole thesis"
+chart_path: /stories/50-first-dates/
 lanes: 7
 beats: 9
 layout: computed
@@ -18,12 +19,12 @@ order:
   - doug
   - uyla
   - alexa
-score_note: "the loop is worldbuilding, which is the whole thesis"
+note_hash: 37d15756c7847e2c6045ff70715213f8
 ---
 
 # 50 First Dates (2004) — beat skeleton
 
-**9 beats · 7 lanes · rubric score 26**  ·  page: ``  ·  from `films/50-first-dates.json`
+**9 beats · 7 lanes · rubric score 26**  ·  page: `/stories/50-first-dates/`  ·  from `stories/50-first-dates.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -122,7 +123,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 - **at:** ≈ 72–84 min
 - **on screen:** Lucy | Henry | Marlin | Doug | Ula
 - **off page:** Alexa, their girl
-- **exiting:** Henry
 - **rubric:** breakup (5)
 - **caption:** she ends it because she cannot
 - **caption:** give him a life; he leaves Hawaii
@@ -134,7 +134,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 - **at:** ≈ 84–93 min
 - **on screen:** Henry + Lucy | Marlin | Doug
 - **off page:** Alexa, Ula, their girl
-- **entering:** Henry
 - **rubric:** grand gesture (2)
 - **caption:** he comes back to find she kept
 - **caption:** every one of the fifty days
@@ -159,7 +158,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

@@ -4,9 +4,11 @@ slug: crazy-rich-asians
 title: "Crazy Rich Asians"
 year: 2018
 runtime_min: 147
+rubric: romcom-27
 rubric_score: 25
-chart_path: /movies/crazy-rich-asians/
-data_source: hermes/projects/alluvial/films/crazy-rich-asians.json
+score_note: "chemistry, the bff lane and the mahjong gesture carry it"
+legend_object: "the mahjong tile"
+chart_path: /stories/crazy-rich-asians/
 lanes: 7
 beats: 11
 layout: computed
@@ -18,13 +20,12 @@ order:
   - peiklin
   - suyi
   - others
-score_note: "chemistry, the bff lane and the mahjong gesture carry it"
-legend_object: "the mahjong tile"
+note_hash: 694ee598cecaecead6bec0cfc0c5f3c6
 ---
 
 # Crazy Rich Asians (2018) — beat skeleton
 
-**11 beats · 7 lanes · rubric score 25**  ·  page: ``  ·  from `films/crazy-rich-asians.json`
+**11 beats · 7 lanes · rubric score 25**  ·  page: `/stories/crazy-rich-asians/`  ·  from `stories/crazy-rich-asians.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -185,7 +186,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

@@ -4,9 +4,11 @@ slug: the-lovebirds
 title: "The Lovebirds"
 year: 2020
 runtime_min: 87
+rubric: romcom-27
 rubric_score: 19
-chart_path: /movies/the-lovebirds/
-data_source: hermes/projects/alluvial/films/the-lovebirds.json
+score_note: "a mid-table rom-com carried by its two leads"
+never_separate_ok: "Jibran and Leilani are already a couple and the film handcuffs them together for one night; there is no separation to chart."
+chart_path: /stories/the-lovebirds/
 lanes: 6
 beats: 12
 layout: computed
@@ -17,13 +19,12 @@ order:
   - edie
   - brett
   - bicycle
-score_note: "a mid-table rom-com carried by its two leads"
-never_separate_ok: "Jibran and Leilani are already a couple and the film handcuffs them together for one night; there is no separation to chart."
+note_hash: 9d291613509e5ef22fd24f78327b437a
 ---
 
 # The Lovebirds (2020) — beat skeleton
 
-**12 beats · 6 lanes · rubric score 19**  ·  page: ``  ·  from `films/the-lovebirds.json`
+**12 beats · 6 lanes · rubric score 19**  ·  page: `/stories/the-lovebirds/`  ·  from `stories/the-lovebirds.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -196,7 +197,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

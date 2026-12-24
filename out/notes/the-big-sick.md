@@ -4,9 +4,9 @@ slug: the-big-sick
 title: "The Big Sick"
 year: 2017
 runtime_min: 120
+rubric: romcom-27
 rubric_score: 26
-chart_path: /movies/the-big-sick/
-data_source: hermes/projects/alluvial/films/the-big-sick.json
+chart_path: /stories/the-big-sick/
 lanes: 8
 beats: 11
 layout: computed
@@ -19,11 +19,12 @@ order:
   - sharmeen
   - naveed
   - others
+note_hash: 4d0fe0a1ad49482619e60219aa155060
 ---
 
 # The Big Sick (2017) — beat skeleton
 
-**11 beats · 8 lanes · rubric score 26**  ·  page: ``  ·  from `films/the-big-sick.json`
+**11 beats · 8 lanes · rubric score 26**  ·  page: `/stories/the-big-sick/`  ·  from `stories/the-big-sick.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -181,7 +182,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

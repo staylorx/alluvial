@@ -4,9 +4,10 @@ slug: when-harry-met-sally
 title: "When Harry Met Sally..."
 year: 1989
 runtime_min: 96
+rubric: romcom-27
 rubric_score: 29
-chart_path: /movies/when-harry-met-sally/
-data_source: hermes/projects/alluvial/films/when-harry-met-sally.json
+score_note: "29 — ties Always Be My Maybe at the top of the table"
+chart_path: /stories/when-harry-met-sally/
 lanes: 4
 beats: 11
 layout: computed
@@ -15,12 +16,12 @@ order:
   - sally
   - jess
   - marie
-score_note: "29 — ties Always Be My Maybe at the top of the table"
+note_hash: f0791281711d8bf01949ee00f6665a79
 ---
 
 # When Harry Met Sally... (1989) — beat skeleton
 
-**11 beats · 4 lanes · rubric score 29**  ·  page: ``  ·  from `films/when-harry-met-sally.json`
+**11 beats · 4 lanes · rubric score 29**  ·  page: `/stories/when-harry-met-sally/`  ·  from `stories/when-harry-met-sally.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -175,7 +176,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

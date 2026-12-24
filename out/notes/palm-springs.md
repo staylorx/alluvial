@@ -4,9 +4,10 @@ slug: palm-springs
 title: "Palm Springs"
 year: 2020
 runtime_min: 90
+rubric: romcom-27
 rubric_score: 28
-chart_path: /movies/palm-springs/
-data_source: hermes/projects/alluvial/films/palm-springs.json
+score_note: "top band: the meet, the pairing and the split all fire in one day"
+chart_path: /stories/palm-springs/
 lanes: 7
 beats: 11
 layout: computed
@@ -18,12 +19,12 @@ order:
   - tala
   - howard
   - abe
-score_note: "top band: the meet, the pairing and the split all fire in one day"
+note_hash: 25f745a5d858788542cf18ba3daf7cc6
 ---
 
 # Palm Springs (2020) — beat skeleton
 
-**11 beats · 7 lanes · rubric score 28**  ·  page: ``  ·  from `films/palm-springs.json`
+**11 beats · 7 lanes · rubric score 28**  ·  page: `/stories/palm-springs/`  ·  from `stories/palm-springs.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -181,7 +182,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

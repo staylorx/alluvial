@@ -4,9 +4,10 @@ slug: the-tao-of-steve
 title: "The Tao of Steve"
 year: 2000
 runtime_min: 87
+rubric: romcom-27
 rubric_score: 
-chart_path: /movies/the-tao-of-steve/
-data_source: hermes/projects/alluvial/films/the-tao-of-steve.json
+score_note: "nominated; score not yet taken"
+chart_path: /stories/the-tao-of-steve/
 lanes: 6
 beats: 11
 layout: computed
@@ -17,12 +18,12 @@ order:
   - rick
   - maggie
   - beth
-score_note: "nominated; score not yet taken"
+note_hash: 0dac706d07fe5f353659766a46671d42
 ---
 
 # The Tao of Steve (2000) — beat skeleton
 
-**11 beats · 6 lanes · rubric score None**  ·  page: ``  ·  from `films/the-tao-of-steve.json`
+**11 beats · 6 lanes · rubric score —**  ·  page: `/stories/the-tao-of-steve/`  ·  from `stories/the-tao-of-steve.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -181,7 +182,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

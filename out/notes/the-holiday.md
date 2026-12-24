@@ -4,9 +4,10 @@ slug: the-holiday
 title: "The Holiday"
 year: 2006
 runtime_min: 136
+rubric: romcom-27
 rubric_score: 21
-chart_path: /movies/the-holiday/
-data_source: hermes/projects/alluvial/films/the-holiday.json
+score_note: "two romances, half the screen time each"
+chart_path: /stories/the-holiday/
 lanes: 6
 beats: 11
 layout: computed
@@ -17,12 +18,12 @@ order:
   - miles
   - arthur
   - jasper
-score_note: "two romances, half the screen time each"
+note_hash: c5baf08c4d5dc4d88c0537c9eaec1768
 ---
 
 # The Holiday (2006) — beat skeleton
 
-**11 beats · 6 lanes · rubric score 21**  ·  page: ``  ·  from `films/the-holiday.json`
+**11 beats · 6 lanes · rubric score 21**  ·  page: `/stories/the-holiday/`  ·  from `stories/the-holiday.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -183,7 +184,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

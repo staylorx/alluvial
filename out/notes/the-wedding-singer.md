@@ -4,9 +4,9 @@ slug: the-wedding-singer
 title: "The Wedding Singer"
 year: 1998
 runtime_min: 96
+rubric: romcom-27
 rubric_score: 25
-chart_path: /movies/the-wedding-singer/
-data_source: hermes/projects/alluvial/films/the-wedding-singer.json
+chart_path: /stories/the-wedding-singer/
 lanes: 8
 beats: 11
 layout: computed
@@ -19,11 +19,12 @@ order:
   - george
   - rosie
   - holly
+note_hash: b37cc8245e625934e09fa8c7d7a3b295
 ---
 
 # The Wedding Singer (1998) — beat skeleton
 
-**11 beats · 8 lanes · rubric score 25**  ·  page: ``  ·  from `films/the-wedding-singer.json`
+**11 beats · 8 lanes · rubric score 25**  ·  page: `/stories/the-wedding-singer/`  ·  from `stories/the-wedding-singer.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -182,7 +183,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

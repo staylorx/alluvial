@@ -4,9 +4,10 @@ slug: set-it-up
 title: "Set It Up"
 year: 2018
 runtime_min: 105
+rubric: romcom-27
 rubric_score: 22
-chart_path: /movies/set-it-up/
-data_source: hermes/projects/alluvial/films/set-it-up.json
+score_note: "the lead chemistry is the engine; the bosses' romance is the plot"
+chart_path: /stories/set-it-up/
 lanes: 7
 beats: 12
 layout: computed
@@ -18,12 +19,12 @@ order:
   - suze
   - becca
   - creepy-tim
-score_note: "the lead chemistry is the engine; the bosses' romance is the plot"
+note_hash: da3244a4970cbf3845a98ec85410b1cb
 ---
 
 # Set It Up (2018) — beat skeleton
 
-**12 beats · 7 lanes · rubric score 22**  ·  page: ``  ·  from `films/set-it-up.json`
+**12 beats · 7 lanes · rubric score 22**  ·  page: `/stories/set-it-up/`  ·  from `stories/set-it-up.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -198,7 +199,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

@@ -129,6 +129,21 @@ changes — belong here.
 
 ### Changed
 
+- **`out/notes/*.md` are the notes the loop writes** (ALL-79): the committed
+  notes were films-era artifacts — no `rubric:` row, `chart_path: /movies/…`,
+  `data_source:` pointing at the removed `stories/*.json` store, and no
+  `note_hash` (so the guard refused to touch them). All 29 notes the loop can
+  carry are REGENERATED from `stories/*.yaml` through `alluvial note --out-dir
+  out/notes --force` (the guard's documented override for a pre-guard note):
+  every one now carries `rubric: romcom-27` beside its score, the `/stories/`
+  path, and its `note_hash` over the body. `out/notes/27-dresses.md` is REMOVED,
+  not patched: the story's eleven beats carry a hand-tuned `groups` layout, so
+  the note loop refuses it by design (ALL-60 — edit the store directly), and the
+  committed note was in any case wrong (it showed an empty `on screen` for every
+  beat because it predated `groups`), so its directory now holds exactly what
+  the loop emits. An `alluvial_cli` test regenerates every note into a scratch
+  dir and byte-compares it with `out/notes/`, so a stale note fails the gate
+  instead of sitting there.
 - The braid **lane ceiling is 16**, raised from 8 (ALL-83). The chart's own
   legible band is 6–11 lanes; above it a cast is read with **focus mode** on the
   page, so the store now HOLDS the whole cast rather than folding the remainder

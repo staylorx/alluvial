@@ -4,9 +4,10 @@ slug: rye-lane
 title: "Rye Lane"
 year: 2023
 runtime_min: 82
+rubric: romcom-27
 rubric_score: 26
-chart_path: /movies/rye-lane/
-data_source: hermes/projects/alluvial/films/rye-lane.json
+score_note: "one day, two breakups, and a walk that never leaves the pair's side of the page"
+chart_path: /stories/rye-lane/
 lanes: 7
 beats: 10
 layout: computed
@@ -18,12 +19,12 @@ order:
   - eric
   - nathan
   - mona
-score_note: "one day, two breakups, and a walk that never leaves the pair's side of the page"
+note_hash: c607db72efc06d7076de82b404cd036a
 ---
 
 # Rye Lane (2023) — beat skeleton
 
-**10 beats · 7 lanes · rubric score 26**  ·  page: ``  ·  from `films/rye-lane.json`
+**10 beats · 7 lanes · rubric score 26**  ·  page: `/stories/rye-lane/`  ·  from `stories/rye-lane.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -176,7 +177,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

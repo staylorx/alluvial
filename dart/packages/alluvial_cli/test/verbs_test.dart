@@ -668,4 +668,48 @@ void main() {
       result.exitCode.should.be(64);
     },
   );
+
+  test(
+    'Given the committed notes, when the repo store is rendered, then every '
+    'note is one the loop writes — no stale note survives (ALL-79)',
+    () async {
+      // The repo root sits three levels up from this package, the same
+      // convention the render suite's corpus_paths.dart uses for `stories/`.
+      final repo = Directory('${Directory.current.path}/../../..');
+      final repoStore = Directory('${repo.path}/stories');
+      final committed = Directory('${repo.path}/out/notes');
+      if (!repoStore.existsSync() || !committed.existsSync()) {
+        markTestSkipped('repo store or notes directory not present');
+        return;
+      }
+
+      final fresh = await Directory.systemTemp.createTemp('alluvial_notes_');
+      addTearDown(() async {
+        if (fresh.existsSync()) await fresh.delete(recursive: true);
+      });
+      final result = await drive([
+        'note',
+        '--out-dir',
+        fresh.path,
+        '--store',
+        repoStore.path,
+        '--force',
+      ]);
+      result.exitCode.should.be(0);
+
+      Map<String, String> notesIn(Directory dir) => {
+        for (final entry in dir.listSync().whereType<File>())
+          entry.uri.pathSegments.last: entry.readAsStringSync(),
+      };
+
+      final expected = notesIn(fresh);
+      final actual = notesIn(committed);
+      (actual.keys.toList()..sort()).should.be(expected.keys.toList()..sort());
+      for (final entry in expected.entries) {
+        if (actual[entry.key] != entry.value) {
+          fail('out/notes/${entry.key} is not what `alluvial note` writes');
+        }
+      }
+    },
+  );
 }

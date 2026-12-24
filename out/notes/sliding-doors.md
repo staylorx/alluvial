@@ -4,9 +4,10 @@ slug: sliding-doors
 title: "Sliding Doors"
 year: 1998
 runtime_min: 99
+rubric: romcom-27
 rubric_score: 25
-chart_path: /movies/sliding-doors/
-data_source: hermes/projects/alluvial/films/sliding-doors.json
+score_note: "the premise is the structure: the tube doors ARE the meet-cute"
+chart_path: /stories/sliding-doors/
 lanes: 5
 beats: 10
 layout: computed
@@ -16,12 +17,12 @@ order:
   - james
   - lydia
   - anna
-score_note: "the premise is the structure: the tube doors ARE the meet-cute"
+note_hash: 81af67767e0e4d3004b771d8f0b4fac5
 ---
 
 # Sliding Doors (1998) — beat skeleton
 
-**10 beats · 5 lanes · rubric score 25**  ·  page: ``  ·  from `films/sliding-doors.json`
+**10 beats · 5 lanes · rubric score 25**  ·  page: `/stories/sliding-doors/`  ·  from `stories/sliding-doors.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -164,7 +165,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_

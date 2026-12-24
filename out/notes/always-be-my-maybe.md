@@ -4,9 +4,10 @@ slug: always-be-my-maybe
 title: "Always Be My Maybe"
 year: 2019
 runtime_min: 101
+rubric: romcom-27
 rubric_score: 29
-chart_path: /movies/always-be-my-maybe/
-data_source: hermes/projects/alluvial/films/always-be-my-maybe.json
+score_note: "29 — ties When Harry Met Sally at the top of the table"
+chart_path: /stories/always-be-my-maybe/
 lanes: 7
 beats: 10
 layout: computed
@@ -18,12 +19,12 @@ order:
   - jenny
   - dad
   - keanu
-score_note: "29 — ties When Harry Met Sally at the top of the table"
+note_hash: 7e3cdbaa949f9f830d97af3bb7604647
 ---
 
 # Always Be My Maybe (2019) — beat skeleton
 
-**10 beats · 7 lanes · rubric score 29**  ·  page: ``  ·  from `films/always-be-my-maybe.json`
+**10 beats · 7 lanes · rubric score 29**  ·  page: `/stories/always-be-my-maybe/`  ·  from `stories/always-be-my-maybe.yaml`
 
 > The chart is drawn from a table, and this is that table.
 > Lines marked **bold** are the machine fields the chart builder reads.
@@ -174,7 +175,6 @@ Keep the house palette so the charts look like a set: lead A `#1b57c4`, lead B `
 
 ## 5 · Free notes
 
-> Prose goes here. Nothing below this line is read by the builder, so
-> write as loosely as you like.
+> Prose goes here. Nothing below this line is read by the builder, so write as loosely as you like.
 
 _nothing yet_
